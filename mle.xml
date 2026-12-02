@@ -6,440 +6,410 @@
     <description>jobs</description>
     
     <item>
-        <title>Machine Learning Engineer - SAP</title>
-        <link>https://www.indeed.com/viewjob?jk=64edade71a7626b8</link>
-        <description>**Company Description**
+        <title>Senior Machine Learning Engineer – Ads Signals Intelligence &amp; Information Retrieval - Apple</title>
+        <link>https://www.indeed.com/viewjob?jk=b28026043c40bad4</link>
+        <description>Summary
+  
+  
+At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses! Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, and MLS Season Pass. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes—from small app developers to big, global brands. Because when advertising is done right, it benefits everyone!
+  
+  
+Description
+  
+  
+Apple’s Ads Signals Intelligence team is seeking a hands-on and experienced Machine Learning Engineer to develop the next generation of ML-driven signal platforms that power retrieval, prediction, and relevance across Apple’s advertising ecosystem—including the App Store and Apple News. This role focuses on building content understanding systems and large-scale infrastructure capable of delivering near real-time signal updates, enabling smarter, privacy-aware decision-making throughout the ad delivery stack. This role focuses on developing rich semantic signals from a variety of sources—including queries, creatives, metadata, and user interactions—to support scalable ad retrieval, creative ranking, and marketplace optimization. You'll work at the forefront of LLM fine-tuning, knowledge graph construction, semantic search, and multimodal representation learning to extract structured intelligence from unstructured data. While ad tech knowledge is a strong bonus, the core of the role is building high-quality, privacy-centric signals that fuel some of Apple’s most advanced machine learning systems. As part of the Ads Signals Intelligence team, you’ll be shaping the foundation of Apple’s ad ranking and relevance systems through world-class signal understanding. You’ll work on problems at the cutting edge of retrieval, multimodal learning, LLMs, and content intelligence—while contributing to Apple’s mission to deliver high-performing, privacy-first advertising experiences at scale.
+  
+  
+Minimum Qualifications  
+  
+  
 
-At SAP, you will be part of a global environment that values shared learning, collaboration, and continuous improvement. You will work across international teams, exchange knowledge openly, and develop alongside colleagues committed to advancing machine learning engineering practices. SAP's culture encourages curiosity, inclusion, and growth, giving you opportunities to contribute meaningfully no matter your level.
+* 4+ years of experience in machine learning or applied research, with a focus on retrieval, ranking, NLP, or content understanding
+* Deep understanding of information retrieval, semantic search, and query-document matching
+* Strong hands-on experience with LLM fine-tuning, knowledge graph construction, and entity-centric modeling
+* Experience working with multimodal models, including text, vision, metadata, or audio-based representations
+* Proficiency in Python, and experience with one or more of ML frameworks like PyTorch, TensorFlow
+* Background in statistical modeling, optimization, and ML theory
+* Exposure to ad tech domains such as auction modeling, targeting, attribution, or creative optimization is a plus
+* Demonstrated ability to deliver high-impact ML solutions in production environments
+* Master's in Computer Science, Machine Learning, Information Retrieval, NLP, or a related field.
 
- **Job Description**
+  
+  
+  
+Preferred Qualifications  
+  
+  
 
-**What you'll bring**  
-You have hands-on experience building and operating ML systems in production, with solid skills in Python, data pipelines, and ranking or retrieval systems.
+* PhD in Computer Science, Machine Learning, Information Retrieval, NLP, or a related field.
 
-* Python proficiency and hands-on experience with ML frameworks such as PyTorch or scikit-learn.
-* Experience building or maintaining data pipelines at scale. Spark, Databricks, Delta Lake, or equivalent.
-* Solid knowledge of ranking, retrieval, or recommendation systems; experience with multi-signal fusion or semantic search is a plus.
-* SQL fluency and comfort working with large-scale columnar data stores.
-* End-to-end ML ownership across training, evaluation, serving, and monitoring; experience with A/B experimentation is a plus.
-* Degree not required for this role.
+  
+  
+  
+At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $184,700 and $277,600, and your base pay will depend on your skills, qualifications, experience, and location.  
+  
+Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
+  
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.  
+  
+  
 
-We also look for people who build trust naturally, communicate with clarity, keep the customer at the centre of what they do, and bring emotional intelligence and genuine problem-solving ability to the challenges they face.
+Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics. Learn more about your EEO rights as an applicant
 
-In addition to the skills and experience specific to this role, all positions at SAP require candidates to be comfortable using AI tools, including agentic AI. Candidates should be able to create effective inputs. They must automate routine tasks and evaluate the quality of AI-generated outputs. Additionally, they should promote the adoption of AI practices within their teams.
+  
+  
+  
 
-**What you'll build**  
-You will build and maintain ML systems that power personalized learning experiences for enterprise employees, covering offline pipelines, online ranking, and feedback loops.
+At Apple, we believe accessibility is a fundamental human right. You’ll find that idea reflected in everything here — in our culture, our benefits and our digital tools. By welcoming as many perspectives as possible, we help you build a career where you feel like you belong.  
+  
+Learn about accessibility in Apple’s workplace  
+  
+Learn about reasonable accommodations for job applicants
 
-* Build and maintain offline ML pipelines for signal extraction, feature engineering, and candidate generation.
-* Contribute to request-time ranking logic that fuses signals from multiple ML routes into a personalized result.
-* Extract and transform employee signals; skills, proficiency, and learning history, into reusable, scenario-agnostic feature snapshots.
-* Design and maintain quality gates that validate ML pipeline outputs before they reach the serving layer.
-* Build the experimentation infrastructure. This includes A/B schemas, offline evaluation, and ablation testing. These tools will help measure improvements accurately and thoroughly.
-* Collaborate with Data Scientists, Architects, and Product to refine algorithms and ship end-to-end ML systems.
+  
+  
+  
 
-**Where you belong**  
-You will join a small, high-ownership pod building personalized learning experiences for enterprise employees at scale. The team runs offline ML pipelines, online ranking, and feedback loops in production, processing signals from millions of employees. You will work directly alongside Data Scientists, Architects, and Product from day one, shipping end-to-end ML systems.
-
- **Additional Information**
-
-All your information will be kept confidential according to EEO guidelines.
-
-About SAP  
-With a global network of customers, partners, employees, and thought leaders, SAP helps the world run better and improves people’s lives.  
-As a leader in enterprise applications and business AI, SAP stands at the nexus of business and technology. For over 50 years, organizations have trusted SAP to bring out their best by uniting business-critical operations spanning finance, procurement, HR, supply chain, and customer experience.
-
-We win with inclusion  
-SAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone – regardless of background – feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our employees to inspire confidence and help everyone realize their full potential. We ultimately believe in unleashing all talent and creating a better world.  
-SAP is committed to the values of Equal Employment Opportunity and provides accessibility accommodations to applicants with physical and/or mental disabilities. If you are interested in applying for employment with SAP and are in need of accommodation or special assistance to navigate our website or to complete your application, please send an e-mail with your request to Recruiting Operations Team: Careers@sap.com.  
-For SAP employees: Only permanent roles are eligible for the SAP Employee Referral Program, according to the eligibility rules set in the SAP Referral Policy. Specific conditions may apply for roles in Vocational Training.  
-Qualified applicants will receive consideration for employment without regard to their age, race, religion, national origin, ethnicity, age, gender (including pregnancy, childbirth, et al), sexual orientation, gender identity or expression, protected veteran status, or disability.
-
-Compensation Range Transparency  
-SAP believes pay transparency is essential to fostering an honest, supportive, and inclusive culture and is an important part of our commitment to pay equity. The salary range for this position is included in the job posting. The actual compensation offered to the successful candidate will fall within that range and will depend on factors such as education, skills, experience, location, and scope of the role, as determined through the selection process. Where applicable, SAP may also provide variable incentive opportunities and additional benefits, subject to the terms of the relevant plans and policies. Any variable incentive amount is target-based, with actual payouts dependent on company and individual performance. Please reference this link for a summary of SAP benefits and eligibility requirements: SAP North America Benefits.
-
-AI Usage in the Recruitment Process  
-For information on the responsible use of AI in our recruitment process, please refer to our Guidelines for Ethical Usage of AI in the Recruiting Process.  
-Please note that any violation of these guidelines may result in disqualification from the hiring process.</description>
-        <pubDate>2026-11-24</pubDate>
+Apple accepts applications to this posting on an ongoing basis.</description>
+        <pubDate>2026-12-01</pubDate>
     </item>
     
     <item>
-        <title>Sr Machine Learning Engineer - PayPal</title>
-        <link>https://www.indeed.com/viewjob?jk=1f9d16d0991889a8</link>
-        <description>**The Company**
+        <title>Machine Learning Engineer, Applied AI - Whatnot</title>
+        <link>https://www.indeed.com/viewjob?jk=9b865a9bd3a6ffab</link>
+        <description>**Join the Future of Commerce with Whatnot!**
+---------------------------------------------
 
-PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.
+Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the things you love. Whether it's trading cards, fashion, electronics, or live plants, our sellers are building real businesses across hundreds of categories. We're building live commerce at a scale that's never been done in the West, and there's no playbook to copy. The people here are shaping how an entirely new industry develops.
 
-We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.
+As a remote co-located team, we're inspired by our values and anchored in hubs across the US, UK, Ireland, Poland, Germany, and Australia. We move fast, stay close to our users, and focus on the work that drives the most impact.
 
-We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade.
+We're one of the fastest growing marketplaces and were recently named the #1 Best Startup Employer in America by Forbes. Check out the latest Whatnot updates on our news and engineering blogs and join us as we enable anyone to turn their passion into a business and bring people together through commerce.
 
-Our beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities.
+**Role**
+--------
 
-**Job Summary:**
+* Join Applied AI, Whatnot's central machine learning team, to build and ship the models that decide what each buyer sees across our feeds, search and notifications.
+* Build the foundational models that understand Whatnot’s users, livestreams and marketplace dynamics.
+* Take your work from research idea to production. Validating experiments as you go and working with partner teams to productionize.
+* Work in one or more of four areas, based on your strengths and where the impact is: content understanding, user understanding, retrieval, and ranking.
+* Partner with our ML Platform team on training, serving and features for the models you ship
 
-This job will design, develop, and implement machine learning models and algorithms to solve complex problems. You will work closely with data scientists, software engineers, and product teams to enhance services through innovative AI/ML solutions. Your role will involve building scalable ML pipelines, ensuring data quality, and deploying models into production environments to drive business insights and improve customer experiences.
+Team members in this role are required to be within commuting distance of one of our US hubs. New York City is preferred.
 
-**Job Description:**
+**You**
+-------
 
-**Essential Responsibilities:**
+Curious about who thrives at Whatnot? We’ve found that embodying a low ego, growth mindset, and high-impact drive goes a long way here. As our next Machine Learning Engineer you should have:
 
-  
-* Develop and optimize machine learning models for various applications.
-  
-  
-* Preprocess and analyze large datasets to extract meaningful insights.
-  
-  
-* Deploy ML solutions into production environments using appropriate tools and frameworks.
-  
-  
-* Collaborate with cross-functional teams to integrate ML models into products and services.
-  
-  
-* Monitor and evaluate the performance of deployed models.
-  
-  
+* 3+ years of industry experience building ML models and shipping them to production, or a PhD in a related field plus 1+ years in industry
+* Hands-on experience in at least one of: recommendation systems, search and retrieval, representation learning (text, image or video encoders), or sequence modeling
+* Experience analyzing A/B tests for models you built, and an understanding of why offline metrics and online results can disagree
+* Strong proficiency in Python and PyTorch, working SQL, and experience training models on large datasets with GPUs
+* Daily use of coding agents, and the ability to run several experiments in parallel
+* Clear written and verbal communication, and experience working with partner engineering teams
+* Preferred Qualifications:
 
-**Minimum Qualifications:**
+  + Experience at a two-sided marketplace, an ads system, or a live or short-video product
+  + Experience with transformer-based recommenders, two-tower retrieval, or multimodal encoders
+  + Familiarity with off-policy evaluation or causal inference
+  + Publications or open-source work in recommender systems or representation learning
 
-  
+**Compensation**
+----------------
 
-  
-* 3+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.
-  
-  
-* Experience with ML frameworks like TensorFlow, PyTorch, or scikit-learn.
-  
-  
-* Familiarity with cloud platforms (AWS, Azure, GCP) and tools for data processing and model deployment.
-  
-  
-* Several years of experience in designing, implementing, and deploying machine learning models.
-  
-  
+The salary range may be inclusive of several levels that would be applicable to the position. Final salary will be based on a number of factors including, level, relevant prior experience, skills, and expertise. This range is only inclusive of base salary, not benefits (more details below) or equity.
 
-**Additional Responsibilities &amp; Preferred Qualifications****:**
+**Benefits**
+------------
 
-Preferred Qualifications:
+* Flexible Time off Policy and Company-wide Holidays (including a spring and winter break)
+* Health Insurance options including Medical, Dental, Vision
+* Work From Home Support
 
-* PhD in Computer Science, Machine Learning, Statistics, or a related field, with a dissertation in machine learning
+  + Home office setup allowance
+  + Monthly allowance for cell phone and internet
+* Care benefits
 
-* Strong research record, including first-author publications at highly recognized conferences (for example NeurIPS, ICML, ICLR, KDD, RecSys, ACL or EMNLP)
+  + Monthly allowance for wellness
+  + Annual allowance towards Childcare
+  + Lifetime benefit for family planning, such as adoption or fertility expenses
+* Retirement; 401k offering for Traditional and Roth accounts in the US (employer match up to 4% of base salary) and Pension plans internationally
+* Monthly allowance to dogfood the app
+* Parental Leave
 
-* Deep expertise in at least one of: recommender systems and ranking, foundation models for user-behavior or sequential data, NLP and LLMs, or agentic systems
+  + 16 weeks of paid parental leave + one month gradual return to work \*company leave allowances run concurrently with country leave requirements which take precedence.
 
-* Highly skilled with agentic coding tools and workflows (for example, Claude Code, Cursor or GitHub Copilot) to build, test and ship ML code faster
+**Please note: Whatnot will only contact you through official @whatnot.com email addresses. If you see an email impersonating a Whatnot recruiter, please disregard and report it as spam.**
 
-* Experience designing novel models or methods and validating them with rigorous ablations and evaluation
+**EOE**
+-------
 
-* Hands-on experience with LLMs and agents, such as fine-tuning, retrieval-augmented generation, tool use or building evaluation frameworks and benchmarks
+Whatnot is proud to be an Equal Opportunity Employer. We value diversity, and we do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, parental status, disability status, or any other status protected by local law. We believe that our work is better and our company culture is improved when we encourage, support, and respect the different skills and experiences represented within our workforce.
 
-* Ability to turn research into production systems, shown through internships, applied research or open-source work; familiarity with model serving, containers or cloud ML platforms such as AWS SageMaker
-
-* Experience with PyTorch or JAX and large-scale data tools such as Spark or BigQuery
-
-* Understanding of experiment design, A/B testing and causal inference, and how offline metrics translate to online business outcomes
-
-* Ability to define research directions for open-ended problems and communicate findings clearly to engineering, product and leadership audiences
-
-**Subsidiary:**
-
-PayPal
-
-**Travel Percent:**
-
-0
-
-
-
-The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is:  
-  
-
-**Primary Location | Pay Range:**
-
-San Jose, California: ($159,500.00 - $236,500.00 Annually)  
-  
-  
-
-**Additional Location(s) | Pay Range:**
-
-No other locations are assigned to this requisition currently.
-  
-  
-Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable.
-
-PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us.
-
-For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations.
-
-**Our Benefits:**
-
-At PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health.
-
-**Who We Are:**
-
-  
-
-**Commitment to Diversity and Inclusion**
-
-PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacquisition@paypal.com.
-
-**Belonging at PayPal:**
-
-Our employees are central to advancing </description>
-        <pubDate>2026-11-24</pubDate>
+Compensation Range: $180K - $200K</description>
+        <pubDate>2026-12-01</pubDate>
     </item>
     
     <item>
-        <title>Staff Machine Learning Engineer - PayPal</title>
-        <link>https://www.indeed.com/viewjob?jk=b1bafc010d21e49c</link>
-        <description>**The Company**
-
-PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.
-
-We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.
-
-We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade.
-
-Our beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities.
-
-**Job Summary:**
-
-This job will lead the design, development, and implementation of advanced machine learning models and algorithms to solve complex problems. You will work closely with data scientists, software engineers, and product teams to enhance services through innovative AI/ML solutions. Your role will involve building scalable ML pipelines, ensuring data quality, and deploying models into production environments to drive business insights and improve customer experiences.
-
-**Job Description:**
-
-**Essential Responsibilities:**
-
-  
-* Lead the development and optimization of advanced machine learning models.
+        <title>Staff Machine Learning Engineer – Ads Signals Intelligence &amp; Information Retrieval - Apple</title>
+        <link>https://www.indeed.com/viewjob?jk=454b2b191d64d998</link>
+        <description>Summary
   
   
-* Oversee the preprocessing and analysis of large datasets.
+At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses! Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, and MLS Season Pass. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes—from small app developers to big, global brands. Because when advertising is done right, it benefits everyone!
   
   
-* Deploy and maintain ML solutions in production environments.
+Description
   
   
-* Collaborate with cross-functional teams to integrate ML models into products and services.
+Apple’s Ads Signals Intelligence team is seeking a hands-on and experienced Machine Learning Engineer to develop the next generation of ML-driven signal platforms that power retrieval, prediction, and relevance across Apple’s advertising ecosystem—including the App Store and Apple News. This role focuses on building content understanding systems and large-scale infrastructure capable of delivering near real-time signal updates, enabling smarter, privacy-aware decision-making throughout the ad delivery stack. This role focuses on developing rich semantic signals from a variety of sources—including queries, creatives, metadata, and user interactions—to support scalable ad retrieval, creative ranking, and marketplace optimization. You'll work at the forefront of LLM fine-tuning, knowledge graph construction, semantic search, and multimodal representation learning to extract structured intelligence from unstructured data. While ad tech knowledge is a strong bonus, the core of the role is building high-quality, privacy-centric signals that fuel some of Apple’s most advanced machine learning systems. As part of the Ads Signals Intelligence team, you’ll be shaping the foundation of Apple’s ad ranking and relevance systems through world-class signal understanding. You’ll work on problems at the cutting edge of retrieval, multimodal learning, LLMs, and content intelligence—while contributing to Apple’s mission to deliver high-performing, privacy-first advertising experiences at scale.
   
   
-* Monitor and evaluate the performance of deployed models, making necessary adjustments.
+Minimum Qualifications  
   
   
 
-**Minimum Qualifications:**
+* 8+ years of experience in machine learning or applied research, with a focus on retrieval, ranking, NLP, or content understanding
+* Deep understanding of information retrieval, semantic search, and query-document matching
+* Strong hands-on experience with LLM fine-tuning, knowledge graph construction, and entity-centric modeling
+* Experience working with multimodal models, including text, vision, metadata, or audio-based representations
+* Proficiency in Python, and experience with one or more of ML frameworks like PyTorch, TensorFlow
+* Background in statistical modeling, optimization, and ML theory
+* Exposure to ad tech domains such as auction modeling, targeting, attribution, or creative optimization is a plus
+* Demonstrated ability to deliver high-impact ML solutions in production environments
+* Master's in Computer Science, Machine Learning, Information Retrieval, NLP, or a related field.
 
   
-
-  
-* 5+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.
   
   
-* Extensive experience with ML frameworks like TensorFlow, PyTorch, or scikit-learn.
-  
-  
-* Expertise in cloud platforms (AWS, Azure, GCP) and tools for data processing and model deployment.
-  
-  
-
-**Additional Responsibilities &amp; Preferred Qualifications****:**
-
-Preferred Qualifiations:
-
-* PhD in Computer Science, Machine Learning, Statistics, or a related field, plus 2+ years of industry experience building production ML systems
-
-* Track record of leading ML projects end to end, from problem framing and modeling through deployment, monitoring and measured business impact
-
-* Deep expertise in at least one of: recommender systems and ranking, foundation models for user-behavior or sequential data, or LLMs and agentic systems
-
-* Experience with production ML at scale, including real-time inference, feature stores, model serving and MLOps on cloud platforms such as AWS SageMaker or EKS
-
-* Highly skilled with agentic coding tools and workflows (for example, Claude Code, Cursor or GitHub Copilot) to build, test and ship ML systems faster
-
-* Strong experimentation skills: designing A/B tests, choosing metrics that tie offline gains to online business outcomes, and running rigorous ablations
-
-* Technical leadership without authority: setting technical direction, reviewing designs and code, and mentoring other engineers
-
-* Ability to influence cross-functional partners (product, engineering, data science), negotiate scope and make trade-offs that protect delivery
-
-* Research contributions such as publications, patents or open-source work, with a record of bringing research into production
-
-**Subsidiary:**
-
-PayPal
-
-**Travel Percent:**
-
-0
-
-
-
-The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is:  
-  
-
-**Primary Location | Pay Range:**
-
-San Jose, California: ($196,500.00 - $291,500.00 Annually)  
+Preferred Qualifications  
   
   
 
-**Additional Location(s) | Pay Range:**
-
-No other locations are assigned to this requisition currently.
-  
-  
-Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable.
-
-PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us.
-
-For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations.
-
-**Our Benefits:**
-
-At PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health.
-
-**Who We Are:**
+* PhD in Computer Science, Machine Learning, Information Retrieval, NLP, or a related field.
 
   
+  
+  
+At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $216,200 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location.  
+  
+Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
+  
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.  
+  
+  
 
-**Commitment to Diversity and Inclusion**
+Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics. Learn more about your EEO rights as an applicant
 
-PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacquisition@paypal.com.
+  
+  
+  
 
-**Belonging at PayPal:**
+At Apple, we believe accessibility is a fundamental human right. You’ll find that idea reflected in everything here — in our culture, our benefits and our digital tools. By welcoming as many perspectives as possible, we help you build a career where you feel like you belong.  
+  
+Learn about accessibility in Apple’s workplace  
+  
+Learn about reasonable accommodations for job applicants
 
-Our employees are central to advancing our mission, and we strive to create an environment where everyone can do their best work with a sense of purpose and belonging. Belonging at PayPal means creating a workplace </description>
-        <pubDate>2026-11-24</pubDate>
+  
+  
+  
+
+Apple accepts applications to this posting on an ongoing basis.</description>
+        <pubDate>2026-12-01</pubDate>
     </item>
     
     <item>
-        <title>Machine Learning Engineer - PayPal</title>
-        <link>https://www.indeed.com/viewjob?jk=2ba8231625ac852a</link>
-        <description>**The Company**
+        <title>Staff Machine Learning Engineer - AI Cloud - Rippling</title>
+        <link>https://www.indeed.com/viewjob?jk=3de3b3bf7b9af6c8</link>
+        <description>**About Rippling**
+------------------
 
-PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.
+Rippling gives businesses one place to run HR, IT, and Finance. It brings together all of the workforce systems that are normally scattered across a company, like payroll, expenses, benefits, and computers. For the first time ever, you can manage and automate every part of the employee lifecycle in a single system.
 
-We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.
+Take onboarding, for example. With Rippling, you can hire a new employee anywhere in the world and set up their payroll, corporate card, computer, benefits, and even third-party apps like Slack and Microsoft 365—all within 90 seconds.
 
-We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade.
+Based in San Francisco, CA, Rippling has raised $1.4B+ from the world’s top investors—including Kleiner Perkins, Founders Fund, Sequoia, Greenoaks, and Bedrock—and was named one of America's best startup employers by Forbes.
 
-Our beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities.
+We prioritize candidate safety. Please be aware that all official communication will only be sent from @Rippling.com addresses.
 
-**Job Summary:**
+**About the role**
+------------------
 
-This job will assist in designing, developing, and implementing machine learning models and algorithms to solve complex problems. You will work closely with senior engineers, data scientists, and product teams to enhance services through innovative AI/ML solutions. Your role will involve building scalable ML pipelines, ensuring data quality, and deploying models into production environments to drive business insights and improve customer experiences.
-
-**Job Description:**
-
-**Essential Responsibilities:**
-
+At Rippling, we are not just building AI features, we are building an autonomous operating system for work. We are investing heavily in the next generation of enterprise AI: intelligent background automation, systems that monitor and improve themselves, and a custom intelligence layer built on Rippling's unique data and workflows.  
   
-* Assist in the development and optimization of machine learning models.
+The opportunity is to push the boundaries of what machine learning can do in the enterprise through purpose-built ML systems that learn from Rippling's proprietary data graph to deliver compounding intelligence across every product surface.  
+  
+You will be joining the team that recently launched Rippling AI, the fastest-growing product in Rippling's history. The models and ML systems you build will be the intelligence powering every AI surface at Rippling.  
+  
+As a Staff Machine Learning Engineer, you will own the end-to-end ML lifecycle: problem formulation, data strategy, model development, evaluation, and production deployment. You will lead technical direction for ML initiatives across the AI org and drive the science that makes Rippling's agents reliable, accurate, and continuously improving. This is a deeply hands-on role.
+
+**What you will do**
+--------------------
+
+* Own the end-to-end machine learning lifecycle for high-impact AI initiatives
+* Design and implement novel ML architectures (fine-tuned LLMs, RAG, reward models, multi-agent orchestration) tailored to Rippling's enterprise domain
+* Build robust evaluation and experimentation infrastructure: offline benchmarks, A/B testing, and continuous monitoring of model quality Develop training pipelines and data flywheels that leverage Rippling's structured data graph
+* Lead research-to-production efforts: identify where frontier techniques (RLHF, distillation, structured decoding, tool-use training) unlock step-function improvements
+* Design self-improving systems: feedback loops, active learning, and automated retraining pipelines
+* Partner closely with Product and Platform teams
+* Mentor engineers across the org on ML best practices
+* Track the frontier of ML research and translate breakthroughs into production systems
+
+**What you will need**
+----------------------
+
+* 8+ years of software engineering experience with 5+ years focused on ML, shipping ML systems to production at scale
+* Deep expertise in modern ML: LLMs, transformer architectures, fine-tuning, RLHF, RAG
+* Strong fundamentals in classical ML and statistics
+* Hands-on proficiency with ML frameworks (PyTorch, JAX) and production ML infrastructure
+* Experience building evaluation systems for generative AI
+* Proven ability to lead complex, cross-functional technical initiatives
+* Strong product instincts
+* Clear, precise communication to diverse audiences
+* Comfort with ambiguity and high velocity
+* Publications in top ML venues (NeurIPS, ICML, ACL, EMNLP) are a plus
+* Experience with enterprise data or knowledge graphs is a plus
+
+**Additional Information**
+--------------------------
+
+Rippling is an equal opportunity employer. We are committed to building a diverse and inclusive workforce and do not discriminate based on race, religion, color, national origin, ancestry, physical disability, mental disability, medical condition, genetic information, marital status, sex, gender, gender identity, gender expression, age, sexual orientation, veteran or military status, or any other legally protected characteristics, Rippling is committed to providing reasonable accommodations for candidates with disabilities who need assistance during the hiring process. To request a reasonable accommodation, please email accommodations@rippling.com
+
+Rippling highly values having employees working in-office to foster a collaborative work environment and company culture. For office-based employees (employees who live within a defined radius of a Rippling office), Rippling considers working in the office, at least three days a week under current policy, to be an essential function of the employee's role.
+
+This role will receive a competitive salary + benefits + equity. The salary for US-based employees will be aligned with one of the ranges below based on location; see which tier applies to your location here.
+
+A variety of factors are considered when determining someone’s compensation–including a candidate’s professional background, experience, and location. Final offer amounts may vary from the amounts listed below.
+
+ **The pay range for this role is:**  
+198,000 - 330,000 USD per year(US San Francisco Bay Area)  
+198,000 - 330,000 USD per year(US Tier 1)</description>
+        <pubDate>2026-12-01</pubDate>
+    </item>
+    
+    <item>
+        <title>Machine Learning Engineer- Gen AI - Apple</title>
+        <link>https://www.indeed.com/viewjob?jk=71ce2dfea95c1afa</link>
+        <description>Summary
   
   
-* Preprocess and analyze datasets to ensure data quality.
+At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. At Apple we don’t just create products — we build the kind of wonder that’s revolutionized entire industries. It’s the diversity of our people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple Product Operations and help us leave the world better than we found it!
   
   
-* Collaborate with senior engineers and data scientists on model deployment.
+Description
   
   
-* Conduct experiments and run machine learning tests.
+We are looking for a hands-on Machine Learning Engineer to help develop and scale enterprise AI capabilities, with a focus on Generative AI applications, intelligent agents, and machine learning solutions. In this role, you will work at the intersection of AI innovation, software engineering, and enterprise technology, translating emerging AI technologies and business opportunities into practical, production-ready solutions. You will collaborate closely with manufacturing, engineering, and operation teams to integrate AI capabilities into enterprise workflows, enabling intelligent automation, improving engineering productivity, and supporting smarter, data-driven decision-making. This is an opportunity to work on impactful AI initiatives, explore emerging technologies, and help shape how AI is adopted across the enterprise.
   
   
-* Stay updated with the latest advancements in machine learning.
-  
-  
-
-**Minimum Qualifications:**
-
-  
-
-  
-* 1+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.
-  
-  
-* Familiarity with ML frameworks like TensorFlow or scikit-learn.
-  
-  
-* Strong analytical and problem-solving skills.
-  
-  
-
-**Additional Responsibilities &amp; Preferred Qualifications****:**
-
-Preferred Qualifications:
-
-* Master's degree in Computer Science, Machine Learning, Statistics, or a related field, with coursework or a thesis in machine learning
-
-* Hands-on ML experience through internships, research or substantial projects, shown in a portfolio, GitHub or publications
-
-* Highly skilled with agentic coding tools and workflows (for example, Claude Code, Cursor or GitHub Copilot) to build, test and ship ML code faster
-
-* Experience with PyTorch or TensorFlow; working knowledge of SQL and large-scale data tools such as Spark or BigQuery
-
-* Experience with at least one of: recommender systems and ranking, NLP, or deep learning for sequential or user-behavior data
-
-* Exposure to LLMs and agentic systems, such as retrieval-augmented generation, fine-tuning, prompt design or building LLM evaluations
-
-* Familiarity with taking models toward production: model serving, APIs, containers (Docker) or cloud ML platforms such as AWS SageMaker
-
-* Understanding of experiment design and A/B testing, and how offline metrics relate to online business outcomes
-
-* Publications at highly recognized conferences (for example NeurIPS, ICML, ICLR, KDD, RecSys, ACL or EMNLP); other research contributions such as workshop papers, Kaggle results or open-source work are also valued
-
-* Clear written and verbal communication, and the ability to explain technical trade-offs to non-technical partners
-
-* Curiosity about payments, fintech or consumer products
-
-**Subsidiary:**
-
-PayPal
-
-**Travel Percent:**
-
-0
-
-
-
-The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is:  
-  
-
-**Primary Location | Pay Range:**
-
-San Jose, California: ($129,500.00 - $191,950.00 Annually)  
+Minimum Qualifications  
   
   
 
-**Additional Location(s) | Pay Range:**
-
-No other locations are assigned to this requisition currently.
-  
-  
-Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable.
-
-PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us.
-
-For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations.
-
-**Our Benefits:**
-
-At PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health.
-
-**Who We Are:**
+* 3+ years experience in GenAI applications, machine learning algorithms, software engineering, and data mining models with an emphasis on large language models (LLM) or large multimodal models (LMM).
+* Masters in Artificial intelligence, Machine Learning, Computer Science, Statistics, Operations Research, Physics, Mechanical Engineering, Electrical Engineering or related field.
 
   
+  
+  
+Preferred Qualifications  
+  
+  
 
-**Commitment to Diversity and Inclusion**
+* Proven experience in GenAI application building with agents and agentic workflows. Experience with LLM and LMM development and fine-tuning is a major plus.
+* Proficiency in using cutting-edge GenAI tools, i.e. Claude Code, Roo Code, etc.
+* Familiarity with distributed computing, cloud infrastructure, and orchestration tools, such as Kubernetes, Apache Airflow (DAG), Docker, Conductor, Ray for LLM training and inference at scale is a plus.
+* Hands-on experience with LangChain and LlamaIndex, enabling RAG applications and LLM orchestration.
+* Ability to meaningfully present results of analyses in a clear and impactful manner, breaking down complex ML/LLM concepts for non-technical audiences.
+* Experience applying ML techniques in manufacturing, testing, or hardware optimization is a major plus.
+* Proven experience in leading and mentoring teams is a plus.
 
-PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacquisition@paypal.com.
+  
+  
+  
+At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $150,400 and $225,300, and your base pay will depend on your skills, qualifications, experience, and location.  
+  
+Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
+  
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.  
+  
+  
 
-**Belonging at PayPal:**
+Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics. Learn more about your EEO rights as an applicant
 
-Our employees are central to advancing our mission, and we strive to create an environment where everyone can do their best work with a sense of purpose and belonging. Belonging at PayPal means creating a workplace with a sense of ac</description>
-        <pubDate>2026-11-24</pubDate>
+  
+  
+  
+
+At Apple, we believe accessibility is a fundamental human right. You’ll find that idea reflected in everything here — in our culture, our benefits and our digital tools. By welcoming as many perspectives as possible, we help you build a career where you feel like you belong.  
+  
+Learn about accessibility in Apple’s workplace  
+  
+Learn about reasonable accommodations for job applicants
+
+  
+  
+  
+
+Apple accepts applications to this posting on an ongoing basis.</description>
+        <pubDate>2026-12-01</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Machine Learning Engineer, New Ventures - Socure</title>
+        <link>https://www.indeed.com/viewjob?jk=b0276cabdf866af6</link>
+        <description>**Why Socure?**
+---------------
+
+Socure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day.
+
+We hire people who want that level of responsibility. People who move fast, think critically, act like owners, and care deeply about solving customer problems with precision. If you want predictability or narrow scope, this won’t be your place. If you want to help build the future of identity with a team that holds a high bar for itself — keep reading.
+
+**About the Job**
+=================
+
+Build the models that decide who's real. Every day, Socure helps businesses decide whether to trust the person on the other side of a screen. Our investigation agents get better when the models behind them learn from every resolved case.
+
+As a Staff Machine Learning Engineer on the New Ventures Agentic Investigation bet, you will build and own the models that power investigation agents in RiskOS\_Agents. You will work cross-functionally with AI engineering, RiskOS, Product, and data science.
+
+**What You Will Do**
+====================
+
+* Own the modeling strategy for case triage, evidence ranking, and outcome recommendation.
+* Train, fine-tune, and evaluate models that learn from resolved cases and analyst feedback.
+* Build the evaluation framework that tells us when a model or agent is ready for customers.
+* Take models from prototype to real-time production, with monitoring for drift and quality.
+* Mentor engineers and set the standard for ML practice on the team.
+* Willing to come into our tech hubs in SF, NYC or Seattle twice a week.
+
+**What You Will Bring**
+=======================
+
+* Bachelor's or Master's degree in Computer Science, Data Engineering, or related field
+* 8+ years of experience building ML systems in production
+* Strong Python and ML fundamentals, with depth in LLMs, ranking, or classification
+* Experience with evaluation design, feature pipelines, and model monitoring
+* Background in fraud, risk, or compliance data is a plus
+* A record of technical leadership across teams
+
+**What This Job is Not**
+========================
+
+* Not a notebook-only role. Your models run in production.
+* Not a maintenance role. You are building a new product line.
+* Not a role that stops at accuracy. Explainability and auditability are part of the job.
+
+*Socure is an equal opportunity employer that values diversity in all its forms within our company. We do not discriminate based on race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.*  
+*If you need an accommodation during any stage of the application or hiring process—including interview or onboarding support—please reach out to your Socure recruiting partner directly.*
+
+**Follow Us!**
+
+YouTube | LinkedIn | X (Twitter) | Facebook
+
+Compensation Range: $220K - $260K</description>
+        <pubDate>2026-12-01</pubDate>
     </item>
     
 </channel>
