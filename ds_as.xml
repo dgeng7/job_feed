@@ -79,6 +79,143 @@ This role is at-will and OpenAI reserves the right to modify base pay and other 
     </item>
     
     <item>
+        <title>Senior Data Scientist - Engagement - Intuit</title>
+        <link>https://www.indeed.com/viewjob?jk=3aa82da1fc75b60a</link>
+        <description>**Overview**
+------------
+
+Intuit's Consumer Group is committed to building tools and services that improve our members' financial journeys. At the heart of this mission, the Credit Karma Engagement team builds in-product features and experiences that help members take meaningful action to improve their financial outcomes, from building credit, to saving money, to paying down debt.
+
+The team is seeking a Senior Data Scientist to serve as an analytical partner to our core engagement product team, responsible for using data to improve the member experience around linking accounts, seeking credit guidance &amp; managing their financial journeys. This is a high-impact role where you will bring scientific rigor to product decisions, partner closely with Product and Engineering, and help shape how we measure and grow the value members get from connecting their accounts.
+
+**Responsibilities**
+
+* **Drive analytics strategy for Core Engagement:** Own the analytics agenda for the core engagement, mapping the member journey end to end, from account linking and verification through ongoing engagement. Personalizing credit journeys and customer value delivery by identifying the opportunities that have the highest leverage.
+* **Partner with product leadership:** Combine data insights with business acumen to partner with Product, Engineering, and Design leaders in shaping roadmap and prioritization decisions.
+* **Apply advanced analytical methods:** Apply ML and causal inference techniques to connected accounts-specific problems such as link conversion, drop-off, and engagement with account-based features, adapting existing frameworks or building new ones as needed.
+* **Design and run experiments:** Design and execute experiments (A/B/n, and quasi-experimental designs where testing is constrained) to evaluate changes to the member experience and quantify their impact on member and business outcomes.
+* **Build member segmentation:** Analyze member behavior within Credit Karma Front Door to build segmentation that improves targeting, personalization, and feature relevance.
+* **Contribute to the AI-native roadmap:** Partner with the team to identify opportunities to apply AI/ML within the connected accounts experience, help design measurement plans, and connect model performance to member and business outcomes.
+
+**Qualifications**
+
+Minimum 4 or more years of experience in analytics or data science.
+
+Strong hands-on foundation in SQL and data visualization tools such as Tableau or Looker.
+
+Experience applying advanced analytics and machine learning techniques (for example, Python, ML models, experimentation, LLMs) to real business problems.
+
+Proven ability to design and interpret experiments and to measure incremental impact.
+
+Ability to build analytical frameworks for ambiguous problems and to drive them to a decision.
+
+Strong communication skills and the ability to influence product and business partners without formal authority.
+
+Bachelor's or Master's degree in Statistics, Mathematics, Computer Science, Economics, or a related field.
+
+Experience in fintech or financial services is a plus.
+
+Intuit provides a competitive compensation package with a strong pay for performance rewards approach. This position may be eligible for a cash bonus, equity rewards and benefits, in accordance with our applicable plans and programs (see more about our compensation and benefits at Intuit®: Careers | Benefits). Pay offered is based on factors such as job-related knowledge, skills, experience, and work location. To drive ongoing fair pay for employees, Intuit conducts regular comparisons across categories of ethnicity and gender.
+
+The expected base pay range for this position is:
+  
+Oakland $162,500 - $220,000</description>
+        <pubDate>2026-12-05</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Data Scientist, Expert Products &amp; Experiences - Intuit</title>
+        <link>https://www.indeed.com/viewjob?jk=68d222d9d4823287</link>
+        <description>**Overview**
+------------
+
+The Intuit Customer Success (ICS) Data Science &amp; Analytics team is seeking an exceptional Staff Data Scientist to own the measurement of expert-driven conversion and customer-serving time across our CG expert workforce. You will be the senior technical owner for one business area: how expert behavior, expert tooling, and service guidance on VEP (Virtual Expert Platform) change conversion and customer-serving time. You will frame the questions, design and run the experiments, build the data products, and drive the decisions in that area. You will work across the team's five interlocking areas: expert-driven conversion initiatives, VEP operational capabilities (work item management, scheduling, and appointments), training efficacy and expert upskilling strategy, expert quality and service-guidance adherence, and labor optimization across our Team of Experts.
+
+Collaborating closely with VEP, Expert Network, and Service Design leaders, you will set the causal and measurement standard that other data scientists check their work against. You will also build the agentic analytics systems that let stakeholders run that analysis themselves. Your contributions will be instrumental in shaping the future of customer success at Intuit as we build a service platform to empower our customers beyond core product use. This is your opportunity to join this exciting and transformational journey.
+
+**Responsibilities**
+
+* Own the measurement strategy for expert-driven conversion and customer-serving time across CG's expert service pillars. Frame the right question before any analysis runs, and define the business metrics and causal levers the business area manages to, in close partnership with VEP, Expert Network, and Service Design leaders.
+* Design, launch, and read out expert-level experiments on new VEP tools and workflows end to end: expert randomization and balance checks, metric definitions, outlier rules, pre/post and Bayesian reads, and the final recommendation. Apply causal inference and counterfactual reasoning to isolate what actually moved conversion and customer-serving time.
+* Size FY27 opportunities against business value before they are built. Quantify the expert time burden that new agents and tools (for example, document-readiness and context-gathering agents) could remove, and use that sizing to shape roadmap and investment decisions.
+* Contribute to a cross-signal, causal-graph decision engine that connects expert behavior, quality, and operational signals to size the impact of levers and inform roadmap and investment decisions.
+* Build and maintain the governed data products the business area depends on: metrics pipelines, validated snapshot tables, and daily experiment dashboards. Prototype the data model, pipeline, and surface, then partner with engineering to harden what sticks.
+* Automate the team's analytical bottlenecks into done-for-you agentic systems that stakeholders run independently, such as pre-launch expert randomization and assignment for experiments. Own the agent context (knowledge, semantics, business logic) and the evaluation and monitoring that keep those systems trustworthy.
+* Build AI evaluation for AI-native expert experiences (golden datasets, LLM-as-judge calibration, synthetic testbeds) to certify non-deterministic experiences and diagnose improvement.
+* Partner with cross-functional business leaders (e.g., VEP, Expert Network, Service Design, Service Delivery, Operations, Learning &amp; Development, Expert Engagement) to shape strategy, investment priorities, and reporting cadence (e.g., WBR, Redzone).
+* Raise the technical bar of the team without formal authority. Mentor data scientists and senior data scientists on experiment design, causal methods, and agentic analytics, and set the reusable patterns others adopt.
+* Drive analytics rigor by inspecting and improving experimentation methodologies and techniques, and creating a learning culture.
+* Role-model "win-together" while challenging the status quo and driving change across teams, regardless of organizational structure.
+
+**Qualifications**
+
+* 7+ years of diverse analytics and data science experience, including product analytics and customer/expert experience analytics.
+* Proven record of self-directed ownership of a business area's measurement: framing the question, driving the analysis, and landing the decision with senior stakeholders.
+* Strong passion for uncovering strategic opportunities and solving business problems.
+* Deep hands-on expertise in advanced statistical analysis, controlled experimentation (including A/B testing of hierarchical mixed effects and expert- or cluster-level randomization), Bayesian methods, and applied data science.
+* Deep hands-on expertise in Causal Inference methods (Propensity Score, DiD, Synthetic Control, etc.), with a command of identification strong enough that others check their designs against it.
+* Experience designing conversion, efficiency, and quality metrics (e.g., customer-serving time, NPS-style scores, quality scorecards) and connecting them to business KPIs.
+* Expert in SQL and Python, with experience shipping production-grade pipelines and governed tables (e.g., Databricks, Superglue, Git-based workflows).
+* Demonstrated experience building AI/ML and GenAI tools, including agentic analytics systems and LLM evaluation, that stakeholders use without a data scientist in the loop.
+* Experience with data gap assessments, requirements gathering, and infrastructure implementation.
+* Outstanding communication skills with both technical and non-technical colleagues, including executive audiences.
+* Education: Bachelor's or Master's Degree in a quantitative field (e.g., Statistics, Computer Science, Engineering, Economics, Operations Research, etc.).
+
+Intuit provides a competitive compensation package with a strong pay for performance rewards approach. This position may be eligible for a cash bonus, equity rewards and benefits, in accordance with our applicable plans and programs (see more about our compensation and benefits at Intuit®: Careers | Benefits). Pay offered is based on factors such as job-related knowledge, skills, experience, and work location. To drive ongoing fair pay for employees, Intuit conducts regular comparisons across categories of ethnicity and gender.
+
+The expected base pay range for this position is:
+  
+Mountain View $194,000 - $262,500</description>
+        <pubDate>2026-12-05</pubDate>
+    </item>
+    
+    <item>
+        <title>Senior Data Scientist - Intuit Customer Success - Intuit</title>
+        <link>https://www.indeed.com/viewjob?jk=dc51b6fa734c9169</link>
+        <description>**Overview**
+------------
+
+The Intuit Customer Success (ICS) Data Science &amp; Analytics team is seeking an exceptional Senior Data Scientist to measure the impact of expert-driven conversion initiatives across our CG expert workforce. You will own a defined set of team problems end to end: experiments that test new VEP (Virtual Expert Platform) tools and workflows for experts, and the metrics, data products, and readouts that tell the team whether those changes improved conversion and customer-serving time. You will work within the team's broader portfolio, which spans expert-driven conversion initiatives, VEP operational capabilities (work item management, scheduling, and appointments), training efficacy and expert upskilling strategy, expert quality and service-guidance adherence, and labor optimization across our Team of Experts.
+
+Working with limited guidance and in partnership with VEP, Expert Network, and Service Design partners, you will choose the right method for each question, defend it, and carry the analysis through to a decision the team acts on. Your contributions will be instrumental in shaping the future of customer success at Intuit as we build a service platform to empower our customers beyond core product use. This is your opportunity to join this exciting and transformational journey.
+
+**Responsibilities**
+
+* Own measurement for assigned expert-driven conversion initiatives. Frame the right question for each team-level problem with limited guidance, connect it to the conversion and customer-serving time metrics that matter, and drive the analysis through to a decision the team acts on.
+* Design, launch, and read out expert-level experiments on new VEP tools and workflows: run expert randomization and balance checks, define metrics and outlier rules, and deliver the readout. Choose and defend the method (experiment, quasi-experiment, or model), handle the pitfalls, and state the limits of what the result can support.
+* Size the opportunity for assigned initiatives, such as the expert time a new tool or agent could remove, so the team can decide whether to build it.
+* Contribute analyses and signals to the team's cross-signal, causal-graph decision engine that connects expert behavior, quality, and operational signals.
+* Design, build, and run a data product for the team end to end (for example, the metrics pipeline and daily dashboard for an experiment). Automate it, monitor it, and own its quality so the team depends on it without checking the work.
+* Automate a recurring analytical bottleneck on the team into a working agentic system. Own the agent's context so it inherits the team's rigor, and build the evals and monitoring that let the team trust its output.
+* Own measurement for an AI use case on the team end to end: build and maintain its evaluation (golden data, judges, tests) and make a ship-or-iterate recommendation the team acts on despite model imperfection.
+* Partner with product, engineering, and operations counterparts (e.g., VEP, Expert Network, Service Design, Learning &amp; Development) to scope questions, align on success metrics, and support reporting cadence (e.g., WBR, Redzone).
+* Translate complex results into clear visualizations and written readouts that partners can act on.
+* Contribute to analytics rigor through peer review of experiment designs and code, and share reusable methods with the team.
+* Role-model "win-together" while challenging the status quo and driving change across teams, regardless of organizational structure.
+
+**Qualifications**
+
+* 4+ years of diverse analytics and data science experience, including product analytics and customer/expert experience analytics.
+* A track record of taking an ambiguous team-level problem through to a decision the team acted on, with limited guidance.
+* Strong passion for uncovering strategic opportunities and solving business problems.
+* Hands-on experience with advanced statistical analysis, controlled experimentation (including A/B testing of hierarchical mixed effects), and applied data science.
+* Hands-on experience with Causal Inference methods (Propensity Score, DiD, Synthetic Control, etc.), including knowing when to use each one and its limits.
+* Experience designing conversion, efficiency, and quality metrics (e.g., customer-serving time, NPS-style scores, quality scorecards) and connecting them to business KPIs.
+* Advanced proficiency with SQL and Python, with experience building automated, monitored pipelines and dashboards rather than one-off analyses.
+* Experience applying AI/ML and GenAI tools to accelerate analysis and workflows; experience building an agentic analytics tool or LLM evaluation is a plus.
+* Experience with data gap assessments and requirements gathering.
+* Strong communication skills with both technical and non-technical colleagues.
+* Education: Bachelor's or Master's Degree in a quantitative field (e.g., Statistics, Computer Science, Engineering, Economics, Operations Research, etc.)
+
+Intuit provides a competitive compensation package with a strong pay for performance rewards approach. This position may be eligible for a cash bonus, equity rewards and benefits, in accordance with our applicable plans and programs (see more about our compensation and benefits at Intuit®: Careers | Benefits). Pay offered is based on factors such as job-related knowledge, skills, experience, and work location. To drive ongoing fair pay for employees, Intuit conducts regular comparisons across categories of ethnicity and gender.
+
+The expected base pay range for this position is:
+  
+San Diego $149,500 - $202,500</description>
+        <pubDate>2026-12-05</pubDate>
+    </item>
+    
+    <item>
         <title>Staff Product Data Scientist, G1 - Google</title>
         <link>https://www.indeed.com/viewjob?jk=6e729f3cc23856ce</link>
         <description>Applicants in San Francisco: Qualified applications with arrest or conviction records will be considered for employment in accordance with the San Francisco Fair Chance Ordinance for Employers and the California Fair Chance Act.  
@@ -121,6 +258,56 @@ Learn more about benefits at Google.
 * Empower the broader organization ability to make high-quality, data-driven decisions at scale by upleveling experimentation and analytical infrastructure and processes in partnership with analytics engineering.
 
 Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form.</description>
+        <pubDate>2026-12-04</pubDate>
+    </item>
+    
+    <item>
+        <title>Sr. Applied Scientist, Alexa For Shopping - Amazon.com</title>
+        <link>https://www.indeed.com/viewjob?jk=49d6cb2fbd53629e</link>
+        <description>**DESCRIPTION**
+---------------
+
+Are you passionate about solving complex, ambiguous problems with machine learning and artificial intelligence? We are looking for a Senior Applied Scientist to join our team at Amazon, where you will define and execute the scientific strategy for products that directly impact customers at scale. In this role, you will invent new approaches to scientifically challenging problems, design and deploy production-grade models, and serve as a technical leader who raises the bar for your team. You will work across disciplines—combining deep learning, generative AI, and rigorous experimental methodology—to deliver solutions that move from research concept to customer-facing reality. If you thrive in ambiguity, enjoy mentoring others, and want your scientific contributions to shape product direction, this is the role for you.  
+  
+Key job responsibilities  
+
+* Define and own the scientific strategy for your team's product area, identifying new research directions, evaluating emerging techniques, and securing alignment with technical leadership on the path forward.
+* Design, build, and deploy novel machine learning and deep learning models into production systems, writing significant portions of the critical scientific code and ensuring solutions are scalable, maintainable, and extensible.
+* Lead rigorous experimentation and model evaluation using appropriate metrics and methodologies, continuously improving model accuracy and performance to solve real customer and business problems.
+* Collaborate with engineering and product partners to translate scientific innovations into production-ready features, providing system-level design guidance and balancing short-term delivery with long-term technical vision.
+* Mentor and coach scientists and engineers across the organization, contribute to scientific publications and design reviews, and actively participate in the broader research community to attract and develop top talent.
+
+  
+A day in the life  
+You might start your morning reviewing experiment results from a new model architecture you proposed, then meet with engineering partners to discuss how to integrate your latest prototype into a production pipeline. After lunch, you lead a science design review where you help a colleague refine their approach to a tricky generalization problem. Later, you draft an internal research document outlining a new direction for your team's roadmap, before closing the day by mentoring a junior scientist on evaluation best practices.  
+  
+About the team  
+Our team is focused on applying advanced machine learning and AI to build products that create meaningful impact for Amazon's customers. We operate at the intersection of scientific research and engineering, turning ambitious ideas into reliable, production-scale systems. We value collaboration, intellectual curiosity, and a commitment to scientific rigor. As we continue to grow, you will help shape our long-term scientific vision and play a key role in building an inclusive team culture where every voice contributes to our shared mission.
+
+**BASIC QUALIFICATIONS**
+------------------------
+
+* PhD, or Master's degree and 6+ years of applied research experience
+* Experience programming in Java, C++, Python or related language
+
+**PREFERRED QUALIFICATIONS**
+----------------------------
+
+* Experience with modeling tools such as R, scikit-learn, Spark MLLib, MxNet, Tensorflow, numpy, scipy etc.
+* Experience with large scale distributed systems such as Hadoop, Spark etc.
+
+  
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
+  
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+
+  
+USA, CA, Palo Alto - 192,200.00 - 260,000.00 USD annually  
+USA, WA, Seattle - 167,100.00 - 226,100.00 USD annually</description>
         <pubDate>2026-12-04</pubDate>
     </item>
     
@@ -183,56 +370,6 @@ The base salary range for this position is listed below. Your Amazon package wil
 USA, CA, Sunnyvale - 228,700.00 - 309,400.00 USD annually  
 USA, VA, Arlington - 198,900.00 - 269,000.00 USD annually  
 USA, WA, Seattle - 198,900.00 - 269,000.00 USD annually</description>
-        <pubDate>2026-12-04</pubDate>
-    </item>
-    
-    <item>
-        <title>Sr. Applied Scientist, Alexa For Shopping - Amazon.com</title>
-        <link>https://www.indeed.com/viewjob?jk=49d6cb2fbd53629e</link>
-        <description>**DESCRIPTION**
----------------
-
-Are you passionate about solving complex, ambiguous problems with machine learning and artificial intelligence? We are looking for a Senior Applied Scientist to join our team at Amazon, where you will define and execute the scientific strategy for products that directly impact customers at scale. In this role, you will invent new approaches to scientifically challenging problems, design and deploy production-grade models, and serve as a technical leader who raises the bar for your team. You will work across disciplines—combining deep learning, generative AI, and rigorous experimental methodology—to deliver solutions that move from research concept to customer-facing reality. If you thrive in ambiguity, enjoy mentoring others, and want your scientific contributions to shape product direction, this is the role for you.  
-  
-Key job responsibilities  
-
-* Define and own the scientific strategy for your team's product area, identifying new research directions, evaluating emerging techniques, and securing alignment with technical leadership on the path forward.
-* Design, build, and deploy novel machine learning and deep learning models into production systems, writing significant portions of the critical scientific code and ensuring solutions are scalable, maintainable, and extensible.
-* Lead rigorous experimentation and model evaluation using appropriate metrics and methodologies, continuously improving model accuracy and performance to solve real customer and business problems.
-* Collaborate with engineering and product partners to translate scientific innovations into production-ready features, providing system-level design guidance and balancing short-term delivery with long-term technical vision.
-* Mentor and coach scientists and engineers across the organization, contribute to scientific publications and design reviews, and actively participate in the broader research community to attract and develop top talent.
-
-  
-A day in the life  
-You might start your morning reviewing experiment results from a new model architecture you proposed, then meet with engineering partners to discuss how to integrate your latest prototype into a production pipeline. After lunch, you lead a science design review where you help a colleague refine their approach to a tricky generalization problem. Later, you draft an internal research document outlining a new direction for your team's roadmap, before closing the day by mentoring a junior scientist on evaluation best practices.  
-  
-About the team  
-Our team is focused on applying advanced machine learning and AI to build products that create meaningful impact for Amazon's customers. We operate at the intersection of scientific research and engineering, turning ambitious ideas into reliable, production-scale systems. We value collaboration, intellectual curiosity, and a commitment to scientific rigor. As we continue to grow, you will help shape our long-term scientific vision and play a key role in building an inclusive team culture where every voice contributes to our shared mission.
-
-**BASIC QUALIFICATIONS**
-------------------------
-
-* PhD, or Master's degree and 6+ years of applied research experience
-* Experience programming in Java, C++, Python or related language
-
-**PREFERRED QUALIFICATIONS**
-----------------------------
-
-* Experience with modeling tools such as R, scikit-learn, Spark MLLib, MxNet, Tensorflow, numpy, scipy etc.
-* Experience with large scale distributed systems such as Hadoop, Spark etc.
-
-  
-Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
-  
-Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
-  
-Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
-
-The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
-
-  
-USA, CA, Palo Alto - 192,200.00 - 260,000.00 USD annually  
-USA, WA, Seattle - 167,100.00 - 226,100.00 USD annually</description>
         <pubDate>2026-12-04</pubDate>
     </item>
     
@@ -502,6 +639,96 @@ Apple accepts applications to this posting on an ongoing basis.</description>
     </item>
     
     <item>
+        <title>Senior Data Scientist - Strava</title>
+        <link>https://www.indeed.com/viewjob?jk=d2db3130d3cc8fd5</link>
+        <description>**Location**
+------------
+
+Strava SF
+
+**Employment Type**
+-------------------
+
+Full time
+
+**Location Type**
+-----------------
+
+Hybrid
+
+**Department**
+--------------
+
+TechnologyData and Insights
+
+**Compensation**
+----------------
+
+* $205.1K – $225K • Offers Equity
+
+This range reflects base compensation only and does not include equity or benefits. Your recruiter can share more details about the full compensation package during the hiring process.
+
+At Strava, we know our employees are the most important ingredient to our success, and our compensation and total rewards programs reflect that. We take a market-based approach to pay, and pay may vary depending on the department and your location. Salary ranges are categorized into one of three zones based on a cost of labor index for that geographic area. We will determine the candidate’s starting pay based on job-related skills, experience, qualifications, work location, and market conditions. We may modify these ranges in the future.
+
+For more information, please contact your talent partner.
+
+  
+
+**About Strava**
+----------------
+
+Strava is the app for active people. With over 250 million athletes in more than 185 countries, it’s more than tracking workouts—it’s where people make progress together, from new habits to new personal bests. No matter your sport or how you track it, Strava’s got you covered. Find your crew, crush your goals, and make every effort count. Start your journey with Strava today.
+
+Our mission is simple: to motivate people to live their best active lives. We believe in the power of movement to connect and drive people forward.
+
+**About This Role**
+-------------------
+
+The Data Science team at Strava works across the organization to find solutions to the highest-leverage, and often the most challenging, problems facing the business. We use machine learning, causal inference, and measurement systems to synthesize Strava's unique data assets into models, metrics, and recommendations that our leadership team can act on with confidence.
+
+We are looking for a Data Scientist to support the growth of Strava's community and subscribers. You'll own the models that inform how Strava’s understands its subscription business, including customer lifetime value, propensity modeling, and personalization, and apply them to product and marketing experiences for our athlete community. This role partners closely with product, marketing, and finance teams to turn modeling work into decisions that shape how athletes discover Strava and all it has to offer.
+
+***We follow a flexible hybrid model that translates to more than half of your time on-site in our San Francisco office — three days per week.***
+
+**What You'll Do:**
+-------------------
+
+* Lead impactful data science initiatives across Strava’s subscription, acquisition, and retention roadmaps
+* Develop rigorous statistical models, analysis, and measurement methods that can be directly leveraged by business operations and influence company strategy
+* Define how your models are evaluated, including the metrics that determine whether they are working once they influence athlete-facing experiences
+* Provide technical leadership to the data org at large through peer review, mentorship, and cross-functional guidance
+
+**What You'll Bring to the Team:**
+----------------------------------
+
+* 4+ years of experience in data science or a related quantitative domain, with hands-on ownership of predictive models that informed business decisions
+* Strong SQL proficiency and comfort writing Python for statistical modeling and data processing
+* Experience building customer-level models end to end, including target definition, feature design, model selection, and evaluation
+* Fluency in metrics and measurement for consumer software products, and the ability to explain modeling choices and their limitations to non-technical partners
+* Experience with freemium subscription businesses, lifecycle marketing, or experimentation is a plus
+
+  
+
+**Why Join Us?**
+================
+
+Movement brings us together. At Strava, we’re building the world’s largest community of active people, helping them stay motivated and achieve their goals.
+
+Our global team is passionate about making movement fun, meaningful, and accessible to everyone. Whether you’re shaping the technology, growing our community, or driving innovation, your work at Strava makes an impact.
+
+When you join Strava, you’re not just joining a company—you’re joining a movement. If you’re ready to bring your energy, ideas, and drive, let’s build something incredible together.
+
+Strava builds software that makes the best part of our athletes’ days even better. Just as we’re deeply committed to unlocking their potential, we’re dedicated to providing a world-class, inclusive workplace where our employees can grow and thrive, too. We’re backed by Sequoia Capital, TCV, Madrone Partners and Jackson Square Ventures, and we’re expanding in order to exceed the needs of our growing community of global athletes. Our culture reflects our community. We are continuously striving to hire and engage teammates from all backgrounds, experiences and perspectives because we know we are a stronger team together.
+
+Strava is an equal opportunity employer. In keeping with the values of Strava, we make all employment decisions including hiring, evaluation, termination, promotional and training opportunities, without regard to race, religion, color, sex, age, national origin, ancestry, sexual orientation, physical handicap, mental disability, medical condition, disability, gender or identity or expression, pregnancy or pregnancy-related condition, marital status, height and/or weight.
+
+We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment. Please contact us to request accommodation.
+
+Compensation Range: $205.1K - $225K</description>
+        <pubDate>2026-12-03</pubDate>
+    </item>
+    
+    <item>
         <title>(USA) Principal, Data Scientist - Walmart</title>
         <link>https://www.indeed.com/viewjob?jk=6607a701895987b2</link>
         <description>**Position Summary...**
@@ -596,96 +823,6 @@ Data science, machine learning, optimization models, PhD in Machine Learning, Co
 -----------------------
 
 1345 Crossman Ave, Sunnyvale, CA 94089-1114, United States of AmericaWalmart and its subsidiaries are committed to maintaining a drug-free workplace and has a no tolerance policy regarding the use of illegal drugs and alcohol on the job. This policy applies to all employees and aims to create a safe and productive work environment.</description>
-        <pubDate>2026-12-03</pubDate>
-    </item>
-    
-    <item>
-        <title>Senior Data Scientist - Strava</title>
-        <link>https://www.indeed.com/viewjob?jk=d2db3130d3cc8fd5</link>
-        <description>**Location**
-------------
-
-Strava SF
-
-**Employment Type**
--------------------
-
-Full time
-
-**Location Type**
------------------
-
-Hybrid
-
-**Department**
---------------
-
-TechnologyData and Insights
-
-**Compensation**
-----------------
-
-* $205.1K – $225K • Offers Equity
-
-This range reflects base compensation only and does not include equity or benefits. Your recruiter can share more details about the full compensation package during the hiring process.
-
-At Strava, we know our employees are the most important ingredient to our success, and our compensation and total rewards programs reflect that. We take a market-based approach to pay, and pay may vary depending on the department and your location. Salary ranges are categorized into one of three zones based on a cost of labor index for that geographic area. We will determine the candidate’s starting pay based on job-related skills, experience, qualifications, work location, and market conditions. We may modify these ranges in the future.
-
-For more information, please contact your talent partner.
-
-  
-
-**About Strava**
-----------------
-
-Strava is the app for active people. With over 250 million athletes in more than 185 countries, it’s more than tracking workouts—it’s where people make progress together, from new habits to new personal bests. No matter your sport or how you track it, Strava’s got you covered. Find your crew, crush your goals, and make every effort count. Start your journey with Strava today.
-
-Our mission is simple: to motivate people to live their best active lives. We believe in the power of movement to connect and drive people forward.
-
-**About This Role**
--------------------
-
-The Data Science team at Strava works across the organization to find solutions to the highest-leverage, and often the most challenging, problems facing the business. We use machine learning, causal inference, and measurement systems to synthesize Strava's unique data assets into models, metrics, and recommendations that our leadership team can act on with confidence.
-
-We are looking for a Data Scientist to support the growth of Strava's community and subscribers. You'll own the models that inform how Strava’s understands its subscription business, including customer lifetime value, propensity modeling, and personalization, and apply them to product and marketing experiences for our athlete community. This role partners closely with product, marketing, and finance teams to turn modeling work into decisions that shape how athletes discover Strava and all it has to offer.
-
-***We follow a flexible hybrid model that translates to more than half of your time on-site in our San Francisco office — three days per week.***
-
-**What You'll Do:**
--------------------
-
-* Lead impactful data science initiatives across Strava’s subscription, acquisition, and retention roadmaps
-* Develop rigorous statistical models, analysis, and measurement methods that can be directly leveraged by business operations and influence company strategy
-* Define how your models are evaluated, including the metrics that determine whether they are working once they influence athlete-facing experiences
-* Provide technical leadership to the data org at large through peer review, mentorship, and cross-functional guidance
-
-**What You'll Bring to the Team:**
-----------------------------------
-
-* 4+ years of experience in data science or a related quantitative domain, with hands-on ownership of predictive models that informed business decisions
-* Strong SQL proficiency and comfort writing Python for statistical modeling and data processing
-* Experience building customer-level models end to end, including target definition, feature design, model selection, and evaluation
-* Fluency in metrics and measurement for consumer software products, and the ability to explain modeling choices and their limitations to non-technical partners
-* Experience with freemium subscription businesses, lifecycle marketing, or experimentation is a plus
-
-  
-
-**Why Join Us?**
-================
-
-Movement brings us together. At Strava, we’re building the world’s largest community of active people, helping them stay motivated and achieve their goals.
-
-Our global team is passionate about making movement fun, meaningful, and accessible to everyone. Whether you’re shaping the technology, growing our community, or driving innovation, your work at Strava makes an impact.
-
-When you join Strava, you’re not just joining a company—you’re joining a movement. If you’re ready to bring your energy, ideas, and drive, let’s build something incredible together.
-
-Strava builds software that makes the best part of our athletes’ days even better. Just as we’re deeply committed to unlocking their potential, we’re dedicated to providing a world-class, inclusive workplace where our employees can grow and thrive, too. We’re backed by Sequoia Capital, TCV, Madrone Partners and Jackson Square Ventures, and we’re expanding in order to exceed the needs of our growing community of global athletes. Our culture reflects our community. We are continuously striving to hire and engage teammates from all backgrounds, experiences and perspectives because we know we are a stronger team together.
-
-Strava is an equal opportunity employer. In keeping with the values of Strava, we make all employment decisions including hiring, evaluation, termination, promotional and training opportunities, without regard to race, religion, color, sex, age, national origin, ancestry, sexual orientation, physical handicap, mental disability, medical condition, disability, gender or identity or expression, pregnancy or pregnancy-related condition, marital status, height and/or weight.
-
-We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment. Please contact us to request accommodation.
-
-Compensation Range: $205.1K - $225K</description>
         <pubDate>2026-12-03</pubDate>
     </item>
     
@@ -785,49 +922,6 @@ Data science, machine learning, optimization models, PhD in Machine Learning, Co
 -----------------------
 
 1345 Crossman Ave, Sunnyvale, CA 94089-1114, United States of AmericaWalmart and its subsidiaries are committed to maintaining a drug-free workplace and has a no tolerance policy regarding the use of illegal drugs and alcohol on the job. This policy applies to all employees and aims to create a safe and productive work environment.</description>
-        <pubDate>2026-12-03</pubDate>
-    </item>
-    
-    <item>
-        <title>Applied Scientist, Reinforcement Learning, AGI - Amazon.com</title>
-        <link>https://www.indeed.com/viewjob?jk=6b35fb1b150d8140</link>
-        <description>**DESCRIPTION**
----------------
-
-Amazon is looking for an Applied Scientist with a strong deep learning background to help build the training environments that teach large language models to reason, use tools, and complete complex, multi-step tasks.  
-  
-Key job responsibilities  
-You will design, build, and evaluate reinforcement learning environments (RL gyms) for LLM training: realistic, verifiable task environments where models learn through interaction and feedback. This includes defining tasks and reward signals, building the infrastructure to run environments at scale, measuring how well environments transfer into model capability, and developing rigorous methods to verify environment quality and correctness. You will work closely with model training teams to understand where environments are most valuable and iterate based on what the models learn. Your work will directly shape products and services that use generative AI.
-  
-  
-About the team  
-The Foundational AI (FAI) team has a mission to push the envelope in GenAI with LLMs, in order to provide the best-possible experience for our customers.
-
-**BASIC QUALIFICATIONS**
-------------------------
-
-* 3+ years of building models for business application experience
-* PhD, or Master's degree and 4+ years of CS, CE, ML or related field experience
-* Experience programming in Java, C++, Python or related language
-* Experience in any of the following areas: algorithms and data structures, parsing, numerical optimization, data mining, parallel and distributed computing, high-performance computing
-
-**PREFERRED QUALIFICATIONS**
-----------------------------
-
-* Experience using Unix/Linux
-* Experience in professional software development
-
-  
-Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
-  
-Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
-  
-Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
-
-The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
-
-  
-USA, CA, Sunnyvale - 171,600.00 - 222,200.00 USD annually</description>
         <pubDate>2026-12-03</pubDate>
     </item>
     
@@ -948,6 +1042,49 @@ At PayPal, we’re committed to building an equitable and inclusive global econo
 **Commitment to Diversity and Inclusion**
 
 PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacq</description>
+        <pubDate>2026-12-03</pubDate>
+    </item>
+    
+    <item>
+        <title>Applied Scientist, Reinforcement Learning, AGI - Amazon.com</title>
+        <link>https://www.indeed.com/viewjob?jk=6b35fb1b150d8140</link>
+        <description>**DESCRIPTION**
+---------------
+
+Amazon is looking for an Applied Scientist with a strong deep learning background to help build the training environments that teach large language models to reason, use tools, and complete complex, multi-step tasks.  
+  
+Key job responsibilities  
+You will design, build, and evaluate reinforcement learning environments (RL gyms) for LLM training: realistic, verifiable task environments where models learn through interaction and feedback. This includes defining tasks and reward signals, building the infrastructure to run environments at scale, measuring how well environments transfer into model capability, and developing rigorous methods to verify environment quality and correctness. You will work closely with model training teams to understand where environments are most valuable and iterate based on what the models learn. Your work will directly shape products and services that use generative AI.
+  
+  
+About the team  
+The Foundational AI (FAI) team has a mission to push the envelope in GenAI with LLMs, in order to provide the best-possible experience for our customers.
+
+**BASIC QUALIFICATIONS**
+------------------------
+
+* 3+ years of building models for business application experience
+* PhD, or Master's degree and 4+ years of CS, CE, ML or related field experience
+* Experience programming in Java, C++, Python or related language
+* Experience in any of the following areas: algorithms and data structures, parsing, numerical optimization, data mining, parallel and distributed computing, high-performance computing
+
+**PREFERRED QUALIFICATIONS**
+----------------------------
+
+* Experience using Unix/Linux
+* Experience in professional software development
+
+  
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
+  
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+
+  
+USA, CA, Sunnyvale - 171,600.00 - 222,200.00 USD annually</description>
         <pubDate>2026-12-03</pubDate>
     </item>
     
@@ -1631,55 +1768,6 @@ At PayPal, we’re committed to building an equitable and inclusive global econo
     </item>
     
     <item>
-        <title>Applied Scientist III, AGI Responsible AI (RAI) - Amazon.com</title>
-        <link>https://www.indeed.com/viewjob?jk=db2bd6e73ed6fdf3</link>
-        <description>**DESCRIPTION**
----------------
-
-Amazon's Artificial General Intelligence (AGI) organization is seeking an Applied Scientist III to advance the science of Responsible AI for large language models and agentic AI systems. In this role, you will lead research and development of methods to evaluate, red-team, and improve the safety, robustness, and trustworthiness of frontier models and the agents built on them. You will work with large-scale datasets, modern deep learning frameworks, and world-class scientists and engineers to turn research into systems that shape model launch decisions at Amazon scale.  
-  
-Key job responsibilities  
-
-* Lead the design of evaluation and red-teaming methods for responsible AI, including safety, robustness, and adversarial attacks on LLMs and agentic systems.
-* Build scalable automated evaluation pipelines and benchmarks for large language models and agents.
-* Partner with pretraining, post-training, and product teams to translate findings into model improvements and launch decisions.
-* Conduct rigorous experimentation and statistical analysis, and publish research at top venues.
-* Mentor junior scientists and help raise the scientific bar of the team.
-* Champion responsible AI practices across the model development lifecycle.
-
-  
-About the team  
-The AGI Responsible AI (RAI) team builds the science and systems that make Amazon's large language models safe, fair, and trustworthy. We work on problems spanning safety evaluation, red-teaming, content moderation, watermarking, bias mitigation, and alignment. Our team values scientific rigor, customer obsession, and rapid iteration, and we collaborate closely with pretraining, post-training, and product teams across AGI.
-
-**BASIC QUALIFICATIONS**
-------------------------
-
-* 3+ years of building machine learning models for business application experience
-* PhD, or Master's degree and 6+ years of applied research experience
-* Experience programming in Java, C++, Python or related language
-
-**PREFERRED QUALIFICATIONS**
-----------------------------
-
-* Experience with modeling tools such as R, scikit-learn, Spark MLLib, MxNet, Tensorflow, numpy, scipy etc.
-* Experience with large scale distributed systems such as Hadoop, Spark etc.
-
-  
-Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
-  
-Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
-  
-Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
-
-The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
-
-  
-USA, CA, Sunnyvale - 192,200.00 - 260,000.00 USD annually  
-USA, MA, Boston - 167,100.00 - 226,100.00 USD annually</description>
-        <pubDate>2026-11-30</pubDate>
-    </item>
-    
-    <item>
         <title>Senior Data Scientist, Lending - Chime</title>
         <link>https://www.indeed.com/viewjob?jk=ba54dc0950114032</link>
         <description>**About the role**
@@ -1751,6 +1839,55 @@ We know that great work can't be done without a diverse team and inclusive envir
 Chime is proud to be an Equal Opportunity Employer. We consider qualified applicants without regard to race, color, ancestry, religion, sex, national origin, sexual orientation, gender identity, age, marital or family status, disability, genetic information, veteran status, or any other legally protected basis under provincial, federal, state, and local laws, regulations, or ordinances. We will also consider qualified applicants with criminal histories in a manner consistent with the requirements of state and local laws, including the San Francisco Fair Chance Ordinance, Cook County Ordinance, NYC Fair Chance Act, and the LA City Fair Chance Ordinance, and consistent with Canadian provincial and federal laws. If you have a disability or special need that requires accommodation during any stage of the application process, please contact: accommodations@chime.com.
 
 To learn more about how Chime collects and uses your personal information during the application process, please</description>
+        <pubDate>2026-11-30</pubDate>
+    </item>
+    
+    <item>
+        <title>Applied Scientist III, AGI Responsible AI (RAI) - Amazon.com</title>
+        <link>https://www.indeed.com/viewjob?jk=db2bd6e73ed6fdf3</link>
+        <description>**DESCRIPTION**
+---------------
+
+Amazon's Artificial General Intelligence (AGI) organization is seeking an Applied Scientist III to advance the science of Responsible AI for large language models and agentic AI systems. In this role, you will lead research and development of methods to evaluate, red-team, and improve the safety, robustness, and trustworthiness of frontier models and the agents built on them. You will work with large-scale datasets, modern deep learning frameworks, and world-class scientists and engineers to turn research into systems that shape model launch decisions at Amazon scale.  
+  
+Key job responsibilities  
+
+* Lead the design of evaluation and red-teaming methods for responsible AI, including safety, robustness, and adversarial attacks on LLMs and agentic systems.
+* Build scalable automated evaluation pipelines and benchmarks for large language models and agents.
+* Partner with pretraining, post-training, and product teams to translate findings into model improvements and launch decisions.
+* Conduct rigorous experimentation and statistical analysis, and publish research at top venues.
+* Mentor junior scientists and help raise the scientific bar of the team.
+* Champion responsible AI practices across the model development lifecycle.
+
+  
+About the team  
+The AGI Responsible AI (RAI) team builds the science and systems that make Amazon's large language models safe, fair, and trustworthy. We work on problems spanning safety evaluation, red-teaming, content moderation, watermarking, bias mitigation, and alignment. Our team values scientific rigor, customer obsession, and rapid iteration, and we collaborate closely with pretraining, post-training, and product teams across AGI.
+
+**BASIC QUALIFICATIONS**
+------------------------
+
+* 3+ years of building machine learning models for business application experience
+* PhD, or Master's degree and 6+ years of applied research experience
+* Experience programming in Java, C++, Python or related language
+
+**PREFERRED QUALIFICATIONS**
+----------------------------
+
+* Experience with modeling tools such as R, scikit-learn, Spark MLLib, MxNet, Tensorflow, numpy, scipy etc.
+* Experience with large scale distributed systems such as Hadoop, Spark etc.
+
+  
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
+  
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+
+  
+USA, CA, Sunnyvale - 192,200.00 - 260,000.00 USD annually  
+USA, MA, Boston - 167,100.00 - 226,100.00 USD annually</description>
         <pubDate>2026-11-30</pubDate>
     </item>
     
