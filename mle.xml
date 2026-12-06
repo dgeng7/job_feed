@@ -302,6 +302,84 @@ From Fortune. ©2025 Fortune Media IP Limited. All rights reserved. Used under l
     </item>
     
     <item>
+        <title>Senior Staff Machine Learning Engineer - ServiceNow</title>
+        <link>https://www.indeed.com/viewjob?jk=183f83df7135aafa</link>
+        <description>**About us**
+
+It all started in sunny San Diego, California in 2004 when a visionary engineer, Fred Luddy, saw the potential to transform how we work. Fast forward to today — ServiceNow stands as a global market leader, bringing innovative AI-enhanced technology to over 8,100 customers, including 85% of the Fortune 500®. Our intelligent cloud-based platform seamlessly connects people, systems, and processes to empower organizations to find smarter, faster, and better ways to work. But this is just the beginning of our journey. Join us as we pursue our purpose to make the world work better for everyone.
+
+ **The role**
+
+**What you get to do in this role:**
+
+AI Engineering and Delivery is the customer-obsessed engineering group building the agentic AI and enterprise-scale search systems that power Now Assist, AI Agents, and the AI-driven experiences our customers rely on every day. We build AI as foundational platform infrastructure — prioritizing robustness, performance, safety, and real-world customer impact at scale.
+
+**About the Team**
+
+Emerging tech is a small senior group inside AI Engineering and Delivery. We turn early bets on AI and emerging tech into strategic capability for our customers, our people, and ServiceNow. We are working to unlock features that will be helping our platform and products evolve in line with the Fast paced world of Agentic AI — prioritizing robustness, performance, safety, and real-world customer impact at scale. You will design, build, and help build out production-grade agentic AI systems embedded across ServiceNow's platform — autonomous agents that reason over real enterprise data, take action across workflows, and stay safe at Fortune 500 scale.
+
+**Your core focus areas:**
+
+* Agentic architecture. Design and ship multi-agent systems — orchestration, tool use, planning loops, memory, and failure recovery — that operate reliably in production, not in notebooks.
+* Enterprise-grounded reasoning. Build agents that leverage ServiceNow's data layer — CMDB, Workflow Data Fabric, and Knowledge Graph — to make decisions with context no frontier model has on its own.
+* Trust, safety, and governance. Own the guardrails: observability, human-in-the-loop controls, and compliance infrastructure that make autonomous systems safe to deploy at scale.
+* Retrieval and grounding. Work closely with our search team to ensure agents are grounded in accurate, low-latency retrieval — RAG pipelines, hybrid search, re-ranking, and evaluation — as a critical dependency of agentic quality.
+Model integration and evaluation. Integrate frontier models (Anthropic, Google, OpenAI) into the Sense Decide Act* Govern architecture; evaluate trade-offs across cost, latency, and capability for production use cases.
+* Technical leadership and strong bias for action. Set the architectural patterns the group works from. Own the hard design calls, run the design reviews, and raise the bar on agentic design and production AI discipline across engineers and principals.
+* Designing scalable and robust architectures that will support at scale deployment across hyperscalers and our own infrastructure.
+* Work on emerging model capabilities and applying them to real world customer problems on a short timeline
+
+  
+**What you’ll bring**
+
+**To be successful in this role you have:**
+
+* 6+ years of software engineering with strong fundamentals in data structures, algorithms, and distributed systems.
+* Hands-on depth designing, shipping, and operating agentic systems in production — multi-agent orchestration, tool calling, planning loops, memory, and failure recovery. Not prototypes.
+* Production-grade Python. Systems language (Go, Java, or C++) is a plus.
+* Working experience with frontier AI SDKs (Anthropic, Google, or OpenAI) — prompt engineering, structured outputs, and model evaluation in production settings.
+* Familiarity with RAG and retrieval patterns in production — vector stores, hybrid search, and retrieval evaluation metrics.
+* Track record of technical leadership: architecture ownership, code quality bar-raising, and mentoring engineers on production AI practices.
+* Nice to Have
+* Deeper specialization in search and retrieval at scale or MLOps/model observability.
+* Published work or open-source contributions in agentic systems or retrieval.
+* Exposure to LLM fine-tuning or inference optimization in production
+
+**Why join us**
+
+Intelligence is commoditizing. Context and execution are not. With 100B+ workflows, 6.5T transactions a year, and 85% of the Fortune 500 on our platform, we are building the system that makes AI actually work inside the enterprise — Sense, Decide, Act, Govern.
+
+What's shipping as we speak: AI Specialists autonomously resolving cases across IT, CRM, HR, and Security. Action Fabric opening our full system of action to any external agent via MCP — Anthropic's Claude Cowork is the first design partner. Project Arc with NVIDIA bringing governed autonomous desktop agents into production. Build Agent live inside Cursor, Claude Code, and GitHub Copilot. AI Control Tower with kill-switch capabilities and cross-vendor agent governance. These are production systems at Fortune 500 scale, not roadmap slides.
+
+You'd work across multiple problem spaces at the frontier of what we do.
+
+You will build the substrate that connects all four: SENSE (any data) DECIDE (any AI model) ACT (any workflow) GOVERN (identity + governance). The architectural inflection point is now.
+
+For positions in this location, we offer a base pay of **$201,300 - $352,300**, plus equity (when applicable), variable/incentive compensation and benefits. Sales positions generally offer a competitive On Target Earnings (OTE) incentive compensation structure. Please note that the base pay shown is a guideline, and individual total compensation will vary based on factors such as qualifications, skill level, competencies, and work location. We also offer health plans, including flexible spending accounts, a 401(k) Plan with company match, ESPP, matching donations, a flexible time away plan and family leave programs. Compensation is based on the geographic location in which the role is located and is subject to change based on work location.
+
+ **Additional Information**
+
+**Work Personas**
+
+We approach our distributed world of work with flexibility and trust. Work personas (flexible, remote, or required in office) are categories that are assigned to ServiceNow employees depending on the nature of their work and their assigned work location. Learn more here. To determine eligibility for a work persona, ServiceNow may confirm the distance between your primary residence and the closest ServiceNow office using a third-party service.
+
+**Equal Opportunity Employer**
+
+ServiceNow is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, national origin, age, disability, gender identity, veteran status, or any other category protected by law. In addition, all qualified applicants with arrest or conviction records will be considered for employment in accordance with legal requirements.
+
+**Accommodations**
+
+We strive to create an accessible and inclusive experience for all candidates. If you require a reasonable accommodation to complete any part of the application process, or are unable to use this online application and need an alternative method to apply, please contact globaltalentss@servicenow.com for assistance.
+
+**Export Control Regulations**
+
+For positions requiring access to controlled technology subject to export control regulations, including the U.S. Export Administration Regulations (EAR), ServiceNow may be required to obtain export control approval from government authorities for certain individuals. All employment is contingent upon ServiceNow obtaining any export license or other approval that may be required by relevant export control authorities.
+
+From Fortune. ©2026 Fortu</description>
+        <pubDate>2026-12-03</pubDate>
+    </item>
+    
+    <item>
         <title>Machine Learning Engineer - PayPal</title>
         <link>https://www.indeed.com/viewjob?jk=dc3a9a327537a395</link>
         <description>**The Company**
@@ -418,84 +496,6 @@ At PayPal, we’re committed to building an equitable and inclusive global econo
 **Commitment to Diversity and Inclusion**
 
 PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacq</description>
-        <pubDate>2026-12-03</pubDate>
-    </item>
-    
-    <item>
-        <title>Senior Staff Machine Learning Engineer - ServiceNow</title>
-        <link>https://www.indeed.com/viewjob?jk=183f83df7135aafa</link>
-        <description>**About us**
-
-It all started in sunny San Diego, California in 2004 when a visionary engineer, Fred Luddy, saw the potential to transform how we work. Fast forward to today — ServiceNow stands as a global market leader, bringing innovative AI-enhanced technology to over 8,100 customers, including 85% of the Fortune 500®. Our intelligent cloud-based platform seamlessly connects people, systems, and processes to empower organizations to find smarter, faster, and better ways to work. But this is just the beginning of our journey. Join us as we pursue our purpose to make the world work better for everyone.
-
- **The role**
-
-**What you get to do in this role:**
-
-AI Engineering and Delivery is the customer-obsessed engineering group building the agentic AI and enterprise-scale search systems that power Now Assist, AI Agents, and the AI-driven experiences our customers rely on every day. We build AI as foundational platform infrastructure — prioritizing robustness, performance, safety, and real-world customer impact at scale.
-
-**About the Team**
-
-Emerging tech is a small senior group inside AI Engineering and Delivery. We turn early bets on AI and emerging tech into strategic capability for our customers, our people, and ServiceNow. We are working to unlock features that will be helping our platform and products evolve in line with the Fast paced world of Agentic AI — prioritizing robustness, performance, safety, and real-world customer impact at scale. You will design, build, and help build out production-grade agentic AI systems embedded across ServiceNow's platform — autonomous agents that reason over real enterprise data, take action across workflows, and stay safe at Fortune 500 scale.
-
-**Your core focus areas:**
-
-* Agentic architecture. Design and ship multi-agent systems — orchestration, tool use, planning loops, memory, and failure recovery — that operate reliably in production, not in notebooks.
-* Enterprise-grounded reasoning. Build agents that leverage ServiceNow's data layer — CMDB, Workflow Data Fabric, and Knowledge Graph — to make decisions with context no frontier model has on its own.
-* Trust, safety, and governance. Own the guardrails: observability, human-in-the-loop controls, and compliance infrastructure that make autonomous systems safe to deploy at scale.
-* Retrieval and grounding. Work closely with our search team to ensure agents are grounded in accurate, low-latency retrieval — RAG pipelines, hybrid search, re-ranking, and evaluation — as a critical dependency of agentic quality.
-Model integration and evaluation. Integrate frontier models (Anthropic, Google, OpenAI) into the Sense Decide Act* Govern architecture; evaluate trade-offs across cost, latency, and capability for production use cases.
-* Technical leadership and strong bias for action. Set the architectural patterns the group works from. Own the hard design calls, run the design reviews, and raise the bar on agentic design and production AI discipline across engineers and principals.
-* Designing scalable and robust architectures that will support at scale deployment across hyperscalers and our own infrastructure.
-* Work on emerging model capabilities and applying them to real world customer problems on a short timeline
-
-  
-**What you’ll bring**
-
-**To be successful in this role you have:**
-
-* 6+ years of software engineering with strong fundamentals in data structures, algorithms, and distributed systems.
-* Hands-on depth designing, shipping, and operating agentic systems in production — multi-agent orchestration, tool calling, planning loops, memory, and failure recovery. Not prototypes.
-* Production-grade Python. Systems language (Go, Java, or C++) is a plus.
-* Working experience with frontier AI SDKs (Anthropic, Google, or OpenAI) — prompt engineering, structured outputs, and model evaluation in production settings.
-* Familiarity with RAG and retrieval patterns in production — vector stores, hybrid search, and retrieval evaluation metrics.
-* Track record of technical leadership: architecture ownership, code quality bar-raising, and mentoring engineers on production AI practices.
-* Nice to Have
-* Deeper specialization in search and retrieval at scale or MLOps/model observability.
-* Published work or open-source contributions in agentic systems or retrieval.
-* Exposure to LLM fine-tuning or inference optimization in production
-
-**Why join us**
-
-Intelligence is commoditizing. Context and execution are not. With 100B+ workflows, 6.5T transactions a year, and 85% of the Fortune 500 on our platform, we are building the system that makes AI actually work inside the enterprise — Sense, Decide, Act, Govern.
-
-What's shipping as we speak: AI Specialists autonomously resolving cases across IT, CRM, HR, and Security. Action Fabric opening our full system of action to any external agent via MCP — Anthropic's Claude Cowork is the first design partner. Project Arc with NVIDIA bringing governed autonomous desktop agents into production. Build Agent live inside Cursor, Claude Code, and GitHub Copilot. AI Control Tower with kill-switch capabilities and cross-vendor agent governance. These are production systems at Fortune 500 scale, not roadmap slides.
-
-You'd work across multiple problem spaces at the frontier of what we do.
-
-You will build the substrate that connects all four: SENSE (any data) DECIDE (any AI model) ACT (any workflow) GOVERN (identity + governance). The architectural inflection point is now.
-
-For positions in this location, we offer a base pay of **$201,300 - $352,300**, plus equity (when applicable), variable/incentive compensation and benefits. Sales positions generally offer a competitive On Target Earnings (OTE) incentive compensation structure. Please note that the base pay shown is a guideline, and individual total compensation will vary based on factors such as qualifications, skill level, competencies, and work location. We also offer health plans, including flexible spending accounts, a 401(k) Plan with company match, ESPP, matching donations, a flexible time away plan and family leave programs. Compensation is based on the geographic location in which the role is located and is subject to change based on work location.
-
- **Additional Information**
-
-**Work Personas**
-
-We approach our distributed world of work with flexibility and trust. Work personas (flexible, remote, or required in office) are categories that are assigned to ServiceNow employees depending on the nature of their work and their assigned work location. Learn more here. To determine eligibility for a work persona, ServiceNow may confirm the distance between your primary residence and the closest ServiceNow office using a third-party service.
-
-**Equal Opportunity Employer**
-
-ServiceNow is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, national origin, age, disability, gender identity, veteran status, or any other category protected by law. In addition, all qualified applicants with arrest or conviction records will be considered for employment in accordance with legal requirements.
-
-**Accommodations**
-
-We strive to create an accessible and inclusive experience for all candidates. If you require a reasonable accommodation to complete any part of the application process, or are unable to use this online application and need an alternative method to apply, please contact globaltalentss@servicenow.com for assistance.
-
-**Export Control Regulations**
-
-For positions requiring access to controlled technology subject to export control regulations, including the U.S. Export Administration Regulations (EAR), ServiceNow may be required to obtain export control approval from government authorities for certain individuals. All employment is contingent upon ServiceNow obtaining any export license or other approval that may be required by relevant export control authorities.
-
-From Fortune. ©2026 Fortu</description>
         <pubDate>2026-12-03</pubDate>
     </item>
     
@@ -1220,6 +1220,13 @@ Compensation Range: $220K - $260K</description>
     </item>
     
     <item>
+        <title>Staff Machine Learning Engineer, Retrieval &amp; Targeting - Reddit, Inc.</title>
+        <link>https://www.linkedin.com/jobs/view/4483306246</link>
+        <description>None</description>
+        <pubDate>2026-12-06</pubDate>
+    </item>
+    
+    <item>
         <title>Principal Applied Scientist, Prime Video Personalization &amp; Discovery - Amazon</title>
         <link>https://www.linkedin.com/jobs/view/4455900717</link>
         <description>None</description>
@@ -1234,681 +1241,17 @@ Compensation Range: $220K - $260K</description>
     </item>
     
     <item>
-        <title>Principal Applied Scientist, Search &amp; Assistant, Prime Video Personalization and Discovery - Prime Video &amp; Amazon MGM Studios</title>
-        <link>https://www.linkedin.com/jobs/view/4491065892</link>
-        <description>None</description>
-        <pubDate>2026-12-05</pubDate>
-    </item>
-    
-    <item>
-        <title>Staff Machine Learning Engineer, Content Ranking Foundation, Level 6 - Snap Inc.</title>
-        <link>https://www.linkedin.com/jobs/view/4498831671</link>
-        <description>None</description>
-        <pubDate>2026-12-05</pubDate>
-    </item>
-    
-    <item>
-        <title>Staff Machine Learning Engineer - Uber</title>
-        <link>https://www.linkedin.com/jobs/view/4483314548</link>
-        <description>None</description>
-        <pubDate>2026-12-05</pubDate>
-    </item>
-    
-    <item>
-        <title>Senior Staff Machine Learning Engineer, ML Understanding - Reddit, Inc.</title>
-        <link>https://www.linkedin.com/jobs/view/4473909434</link>
-        <description>None</description>
-        <pubDate>2026-12-05</pubDate>
-    </item>
-    
-    <item>
         <title>Principal Applied Scientist, Ads Optimization, Full Funnel Agentic Intelligence and Models - Amazon</title>
         <link>https://www.linkedin.com/jobs/view/4455909471</link>
-        <description>**Description**
-As a Principal Applied Scientist for the Full-Funnel Agentic Campaign optimization team, you will invent the models that jointly allocate budget across sponsored ad products to maximize advertiser outcomes and long-term customer value.
-  
-  
-This is a rare charter to build foundational optimization science where little exists today, spanning campaign recommendation, cross-product budget allocation, incrementality measurement, and long-term-sales modeling. You will set technical direction for a growing team, partner with engineering and product to take models from research to production at Amazon scale, and directly move advertiser ROAS and new-to-brand growth.
-  
-  
-
-* Own the science vision for full-funnel campaign optimization end to end
-* Invent models for joint budget allocation, incrementality, and long-term value
-* Take innovations from prototype to production serving live advertiser campaigns
-* Raise the technical bar across scientists and engineers
-
-Key job responsibilities
-  
-  
-
-* Define the long-term scientific vision for full-funnel campaign optimization, translating ambiguous advertiser needs and competing objectives into a concrete science roadmap.
-* Invent, prototype, and productionize machine learning and optimization solutions for joint budget allocation across sponsored ad products, spanning the shopper journey from awareness to purchase.
-* Develop rigorous approaches to incrementality measurement and long-term-sales modeling that ground optimization in true advertiser value.
-* Design and lead large-scale experiments and analyses to validate hypotheses and guide product direction.
-* Partner closely with engineering and product to define technical contracts, data schemas, and serving systems that carry models into production.
-* Raise the technical bar across science and engineering through mentorship, design reviews, and hands-on collaboration.
-* Grow scientific talent and publish impactful research internally and at top-tier venues.
-
-A day in the life
-  
-  
-You move between deep technical work and org-wide influence. A morning might be spent deriving a budget-allocation formulation with two scientists, then reviewing an incrementality experiment design over an advertiser segment. Afternoons bring roadmap alignment with product and engineering partners, a design review that raises the bar on a teammate's model, and a working session on taking a prototype to production. Your customers are Amazon advertisers and their shoppers; your stakeholders span applied science, engineering, and product leadership across the Ads full-funnel organization.
-  
-  
-**About The Team**
-We build the optimization science behind full-funnel agentic advertising on Amazon: how campaigns are recommended, and how budget is allocated across sponsored ad products to grow advertiser outcomes and long-term customer value. Our mission is to make full-funnel advertising work automatically and measurably for every advertiser, from foundational research through production systems serving live campaigns. We are a science-driven, high-ownership team that values rigorous experimentation, invention where no proven approach exists yet, and close partnership with engineering and product.
-  
-  
-**Basic Qualifications**
-
-* PhD in Electrical Engineering, Computer Science, Mathematics, or a related technical field
-* 5+ years of hands-on experience in predictive modeling and analysis
-* Experience distilling informal customer requirements into problem definitions while dealing with ambiguity and competing objectives
-* Experience programming in Java, C++, Python, or related language
-* Experience leading experienced scientists, as well as a record of developing junior members from academia or industry into a career track in a business environment
-
-**Preferred Qualifications**
-
-* 10+ years of relevant experience in industry or academia
-* Knowledge of problem solving, algorithm design, and complexity analysis
-* Experience creating novel algorithms and advancing the state of the art
-* Peer-reviewed scientific contributions in premier journals and conferences
-
-Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
-  
-  
-Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
-  
-  
-Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
-  
-  
-The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
-  
-  
-USA, CA, Palo Alto - 228,700.00 - 309,400.00 USD annually
-  
-  
-USA, WA, SEATTLE - 198,900.00 - 269,000.00 USD annually
-  
-  
-  
-**Company**
-- Amazon.com Services LLC
-  
-  
-Job ID: A10494784</description>
+        <description>None</description>
         <pubDate>2026-12-04</pubDate>
     </item>
     
     <item>
         <title>Machine Learning Engineer Graduate (Brand Ads) - 2027 Start (PhD) - TikTok</title>
         <link>https://www.linkedin.com/jobs/view/4497377883</link>
-        <description>**Responsibilities**
-The Brand Ads Team builds technologies that unlock business growth potential. This team owns several ads products: reservation ads, auction ads, and innovative content ads that enables advertisers and users to foster more awareness of their brand to attain their business goals. We work on the end-to-end ads delivery tech stack, including ads bidding, ranking, and forecasting.
-  
-  
-We are looking for talented individuals to join our team. As a graduate, you will get opportunities to pursue bold ideas, tackle complex challenges, and unlock limitless growth.
-  
-  
-Successful candidates must be able to commit to an onboarding date by the end of the year. Please state your availability and graduation date clearly in your resume.
-  
-  
-Candidates can apply to a maximum of two positions and will be considered for jobs in the order you apply. The application limit is applicable to our Company and its affiliates' jobs globally. Applications will be reviewed on a rolling basis - we encourage you to apply early.
-  
-  
-**Responsibilities:**
-
-* As a Machine Learning Engineer on the Brand Ads team, you will work on real-world problems such as forecasting available inventory, optimizing auction traffic, and using machine learning to improve delivery quality and efficiency. You will collaborate closely with engineers, product managers, data scientists, and strategy partners to turn ambiguous business challenges into scalable technical solutions.
-* You will work on a brand-facing business where your systems map directly to revenue and to the experience of major advertisers.
-
-**Qualifications**
-Minimum Qualifications
-  
-  
-
-* Individuals who are completing or have recently completed a PhD degree in Computer Science or a related discipline.
-* Solid programming skills in one or more general-purpose programming languages, including but not limited to Go, C/C++, Java, or Python.
-* Familiarity with basic data structures, algorithms, and Linux development environment.
-* Strong coding, debugging, and system design fundamentals.
-* Strong analytical thinking skills and essential knowledge of statistics, probability, and machine learning fundamentals.
-* Good theoretical grounding in machine learning and deep learning concepts and techniques.
-* Familiarity with at least one mainstream machine learning framework, such as TensorFlow, PyTorch, or MXNet.
-* Comfort with ambiguity and the judgment to make clear engineering trade-offs.
-* Strong communication and collaboration skills, with the ability to work effectively in a cross-functional environment.
-
-Preferred Qualifications
-  
-  
-
-* Good understanding of online advertising systems, especially one or more of the following areas: guaranteed delivery, reservation ads, pacing, allocation, inventory forecasting, traffic strategy, brand safety, ads ranking, bidding, or auction systems.
-* Familiarity with advertising concepts such as CPM, CPC, CTR, CVR, campaign, creative, targeting, demand, inventory, budget, pacing, reservation, auction, DSP, or RTB.
-* Experience with large-scale backend systems, recommendation systems, search systems, or advertising systems.
-* Experience with data analysis, experimentation, feature engineering, or model optimization.
-* Experience with distributed computing or large-scale machine learning systems, such as Spark, Flink, TensorFlow, or similar platforms.
-* Relevant internship, project, or research experience in advertising, recommendation, forecasting, optimization, or large-scale machine learning systems.
-
-By submitting an application for this role, you accept and agree to our global applicant privacy policy, which may be accessed here: https://careers.tiktok.com/legal/privacy
-  
-  
-Job Information
-  
-  
-**【For Pay Transparency】Compensation Description (Annually)**
-The base salary range for this position in the selected city is $162000 - $316800 annually.
-  
-  
-Compensation may vary outside of this range depending on a number of factors, including a candidate’s qualifications, skills, competencies and experience, and location. Base pay is one part of the Total Package that is provided to compensate and recognize employees for their work, and this role may be eligible for additional discretionary bonuses/incentives, and restricted stock units.
-  
-  
-Benefits may vary depending on the nature of employment and the country work location. Employees have day one access to medical, dental, and vision insurance, a 401(k) savings plan with company match, paid parental leave, short-term and long-term disability coverage, life insurance, wellbeing benefits, among others. Employees also receive 10 paid holidays per year, 10 paid sick days per year and 17 days of Paid Personal Time (prorated upon hire with increasing accruals by tenure).
-  
-  
-The Company reserves the right to modify or change these benefits programs at any time, with or without notice.
-  
-  
-**For Los Angeles County (unincorporated) Candidates:**
-Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal history may have a direct, adverse and negative relationship on the following job duties, potentially resulting in the withdrawal of the conditional offer of employment:
-  
-  
-
-* Interacting and occasionally having unsupervised contact with internal/external clients and/or colleagues;
-* Appropriately handling and managing confidential information including proprietary and trade secret information and access to information technology systems; and
-* Exercising sound judgment.
-
-**About TikTok**
-TikTok is the leading destination for short-form mobile video. At TikTok, our mission is to inspire creativity and bring joy. TikTok's global headquarters are in Los Angeles and Singapore, and we also have offices in New York City, London, Dublin, Paris, Berlin, Dubai, Jakarta, Seoul, and Tokyo.
-  
-  
-Why Join Us
-  
-  
-Inspiring creativity is at the core of TikTok's mission. Our innovative product is built to help people authentically express themselves, discover and connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and bring joy - a mission we work towards every day.
-  
-  
-We strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company. Every challenge is an opportunity to learn and innovate as one team. We're resilient and embrace challenges as they come. By constantly iterating and fostering an "Always Day 1" mindset, we achieve meaningful breakthroughs for ourselves, our company, and our users. When we create and grow together, the possibilities are limitless. Join us.
-  
-  
-Diversity &amp; Inclusion
-  
-  
-TikTok is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects people from across the globe and so does our workplace. At TikTok, our mission is to inspire creativity and bring joy. To achieve that goal, we are committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope you are too.
-  
-  
-TikTok Accommodation
-  
-  
-TikTok is committed to providing reasonable accommodations in our recruitment processes for candidates with disabilities, pregnancy, sincerely held religious beliefs or other reasons protected by applicable laws. If you need assistance or a reasonable accommodation, please reach out to us at https://tinyurl.com/RA-request</description>
-        <pubDate>2026-12-04</pubDate>
-    </item>
-    
-    <item>
-        <title>Senior Applied Scientist, AWS Elemental - Amazon Web Services (AWS)</title>
-        <link>https://www.linkedin.com/jobs/view/4498298598</link>
         <description>None</description>
         <pubDate>2026-12-04</pubDate>
-    </item>
-    
-    <item>
-        <title>Senior Machine Learning Engineer, Premium Discovery - Scribd, Inc.</title>
-        <link>https://www.linkedin.com/jobs/view/4481623947</link>
-        <description>None</description>
-        <pubDate>2026-12-04</pubDate>
-    </item>
-    
-    <item>
-        <title>Senior Lead Machine Learning Engineer - Klaviyo</title>
-        <link>https://www.linkedin.com/jobs/view/4497533793</link>
-        <description>*At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job requirements. If you’re a close but not exact match with the description, we hope you’ll still consider applying. Want to learn more about life at Klaviyo? Visit klaviyo.com/careers to see how we empower creators to own their own destiny.*
-*Senior Lead Machine Learning Engineer*
-*Palo Alto, CA (Onsite 5x a week)*
-At Klaviyo, we believe the future of software lies not in productivity tools for human users but in software that can run and optimize itself based on outcome or reward metrics. We’ve built the infrastructure and application that serve as the interface between businesses and consumers. We now have over 200,000+ customers, billions of consumer profiles, and hundreds of billions of customer messages and follow-on conversion data. We have a big opportunity to build state-of-the-art AI and machine learning technologies at Klaviyo to power our products and develop AI agents that can automatically create and execute marketing or customer experiences, strategies, and campaigns for any business.
-  
-  
-As a Senior Machine Learning Tech Lead at Klaviyo, you will help build models that extract insights from the massive streams of data that Klaviyo ingests continuously. You will apply cutting-edge techniques from deep learning, language modeling, recommender systems, and more to integrate artificial intelligence into our product and bring customers value. You will be a technical leader within the organization, helping to set the standard for excellence and amplifying your own impact by mentoring other team members on technical skills. You should have broad and in-depth experience in machine learning or data science, especially in the domain of deep learning, recommender systems, NLP, generative AI, or related areas.
-  
-  
-**Things you’ll do &amp; make a difference**
-
-* Develop and execute comprehensive technical strategies that align with Klaviyo's business goals, ensuring products are not only exceptional but also aligned with the broader vision for a reliable and user-friendly AI/ML platform.
-* Build recommendation and content personalization models that can automatically decide which products, offers, and messages each consumer sees, and generate the content to go with them, to maximize customer ROI and demonstrably outperform what our customers would choose on their own.
-* Create decision engines, using reinforcement learning, bandits, and other optimization techniques, that learn from conversion and revenue outcomes to automatically choose the right audience, channel, send time, and frequency for every marketing message, and rigorously prove their lift against human-driven baselines.
-* Build generative AI models that can automatically generate content for marketing given customer input on context, to maximize customer ROI or improve customers’ productivity.
-* Technically lead &amp; coach a diverse team of ML/AI professionals, including machine learning engineers, ML system/platform engineers, and research scientists. Engage with external and internal stakeholders to understand their needs, translating these into AI-driven roadmaps and solutions that add significant value to customers and the business.
-* Stay abreast of emerging ML/AI trends and technologies, identifying and leveraging opportunities for their application within Klaviyo’s ecosystem.
-
-**What We Are Looking For**
-
-* Advanced degree in Computer Science, Artificial Intelligence, Machine Learning, or a related field.
-* 7+ years of experience in AI, machine learning, or related fields, with a track record of successfully leading large-scale AI / machine learning projects launched in products with a significant impact on users / customers.
-* Experience with machine learning frameworks such as Huggingface, PyTorch, Tensorflow, Keras; Experience with distributed training with Spark, Ray, etc.
-* Demonstrated technical leadership in leading high-performing engineering teams and mentoring junior machine learning engineers.
-* Hands-on experience shipping at least one production ML system in recommendations, ranking, personalization, or prediction.
-* Exceptional communication skills, capable of collaborating with stakeholders from various backgrounds to translate the business / product roadmap into AI-driven technical roadmaps &amp; solutions and add significant value to customers and the business.
-* Deep understanding of the latest AI technologies and their application in business contexts, including deep learning, recommendation systems, NLP, generative AI, or related areas. Experience with representation learning and multimodal models is a plus.
-
-**Nice To Have**
-
-* Experience working in B2B businesses and interacting with customers directly
-* Experience collaborating with Product organizations or other cross-functional organizations to develop machine learning solutions that impact the business.
-
-**Massachusetts Applicants**
-It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability.
-  
-  
-Our salary range reflects the cost of labor across various U.S. geographic markets. The range displayed below reflects the minimum and maximum target salaries for the position across all our US locations. The base salary offered for this position is determined by several factors, including the applicant’s job-related skills, relevant experience, education or training, and work location.
-  
-  
-In addition to base salary, our total compensation package may include participation in the company’s annual cash bonus plan, variable compensation (OTE) for sales and customer success roles, equity, sign-on payments, and a comprehensive range of health, welfare, and wellbeing benefits based on eligibility.
-  
-  
-Your recruiter can provide more details about the specific salary/OTE range for your preferred location during the hiring process.
-  
-  
-Base Pay Range For US Locations:
-  
-  
-$280,000—$420,000 USD
-  
-  
-*This role may require up to 10% travel for purposes such as new hire onboarding, client or partner work if applicable, team meetings, and industry events. Travel is coordinated in advance.*
-**Get to Know Klaviyo**
-We’re Klaviyo (pronounced clay-vee-oh). We empower creators to own their destiny by making first-party data accessible and actionable like never before. We see limitless potential for the technology we’re developing to nurture personalized experiences in ecommerce and beyond. To reach our goals, we need our own crew of remarkable creators—ambitious and collaborative teammates who stay focused on our north star: delighting our customers. If you’re ready to do the best work of your career, where you’ll be welcomed as your whole self from day one and supported with generous benefits, we hope you’ll join us.
-  
-  
-*AI fluency at Klaviyo includes responsible use of AI (including privacy, security, bias awareness, and human-in-the-loop). We provide accommodations as needed.*
-*By participating in Klaviyo’s interview process, you acknowledge that you have read, understood, and will adhere to our Guidelines for using AI in the Klaviyo interview Process. For more information about how we process your personal data, see our Job Applicant Privacy Notice.*
-*Klaviyo is committed to a policy of equal opportunity and non-discrimination. We do not discriminate on the basis of race, ethnicity, citizenship, national origin, color, religion or religious creed, age, sex (including pregnancy), gender identity, sexual orientation, physical or mental disability, veteran or active military status, marital status, criminal record, genetics, retaliation, sexual harassment or any other chara</description>
-        <pubDate>2026-12-04</pubDate>
-    </item>
-    
-    <item>
-        <title>Machine Learning Engineer, Recommendations - USDS E-commerce Alliance - TikTok USDS Joint Venture</title>
-        <link>https://www.linkedin.com/jobs/view/4498576450</link>
-        <description>None</description>
-        <pubDate>2026-12-04</pubDate>
-    </item>
-    
-    <item>
-        <title>Applied Scientist II, Community - Twitch</title>
-        <link>https://www.linkedin.com/jobs/view/4497571755</link>
-        <description>None</description>
-        <pubDate>2026-12-04</pubDate>
-    </item>
-    
-    <item>
-        <title>Machine Learning Engineer, Search - TikTok USDS Joint Venture</title>
-        <link>https://www.linkedin.com/jobs/view/4498591010</link>
-        <description>**Responsibilities**
-About the Team
-  
-The Search team is responsible for the machine learning algorithm for TikTok's rapidly growing video search, ecommerce search, local service search and AI search business. We use state-of-the-art large-scale machine learning technology, cutting-edge NLP, CV and multi-modal technology, and generative models (LLM, VLM) to build the industry's top-class search engines to provide the best search experience, for more than 1 billion monthly TikTok users around the world.
-  
-  
-Responsibilities
-  
-- Improve the basic search quality and user experience: Optimize query analysis and text relevance matching. Understand video content and implement multi-modal matching. Improve users' perception of product authority, and deeply participate in the design and implementation of core search products. Comprehensively improve the end-to-end user experience.
-  
-- Design and implement the end-to-end ranking system (recall, first stage ranking, final stage ranking and mixed row): Use massive behavioral data to deeply model users' personalized interests.
-  
-- Promote the development of the ecosystem: From the perspective of technology and businesses, solve challenging problems such as supply and demand matching, business cold start, and sustainable business growth, etc. Think, analyze and adjust the evolution of the system to achieve long-term and sustainable growth of GMV
-  
-- Innovation with Generative Recommendation Systems: Drive the integration of generative recommendation approaches, leveraging LLMs to directly generate personalized content recommendations, moving beyond traditional ranking-based methods. This includes exploring frameworks like GenRec, which utilize LLMs to interpret user contexts and generate relevant recommendations.
-  
-- Cross-functional Collaboration: Work closely with product managers, data scientists, infrastructure engineers, operation teams to enable search personalization strategies with overall product goals.
-  
-  
-**Qualifications**
-Minimum Qualifications
-  
-- Bachelor's or advanced degree in Computer Science, Machine Learning, or a related field.
-  
-- Proficient in machine learning frameworks (e.g., TensorFlow, PyTorch), programming languages (e.g., Python, Java, C++), and deep understanding of data structures and algorithms.
-  
-- 2+ years in developing large-scale search or recommendation systems (feed, search, advertisement, etc). Familiarity with generative recommendation frameworks and their application in large-scale systems is highly desirable.
-  
-Preferred Qualifications
-  
-- Prior experience in search, recommendation, or advertisement algorithms.
-  
-- Publication records in journals or conferences.
-  
-  
-**About USDS**
-TikTok USDS Joint Venture LLC is dedicated to the safety and security of millions of Americans who create, discover, and connect with what they love on the apps we operate. The Joint Venture has been established in compliance with the Executive Order signed by President Trump on September 25, 2025. Our foundation is a comprehensive data privacy and cybersecurity program we operate under defined safeguards to protect national security and secure U.S. user data, apps and the algorithm. We safeguard the U.S. content ecosystem, holding decision-making authority for trust and safety policies and moderation. USDS Joint Venture helps ensure Americans can continue to express their creativity, discover new hobbies and interests, and build thriving communities and businesses on a global scale.​
-  
-​
-  
-On-site presence across teams allows the company to operate with greater speed, alignment, and agility — especially in areas like real-time decision-making, team development, and integrated execution. As such, the company is shifting from a hybrid work model to a fully in-person schedule up to 5 days a week.​
-  
-  
-  
-**Why Join Us**
-Inspiring creativity is at the core of TikTok's mission. Our innovative product is built to help people authentically express themselves, discover and connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and bring joy - a mission we work towards every day.​
-  
-We strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company. Every challenge is an opportunity to learn and innovate as one team. We're resilient and embrace challenges as they come. By constantly iterating and fostering an "Always Day 1" mindset, we achieve meaningful breakthroughs for ourselves, our company, and our users. When we create and grow together, the possibilities are limitless. Join us.​
-  
-​
-  
-Diversity &amp; Inclusion​
-  
-TikTok is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects people from across the globe and so does our workplace. At TikTok, our mission is to inspire creativity and bring joy. To achieve that goal, we are committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope you are too.​
-  
-  
-  
-**USDS Reasonable Accommodation**
-USDS is committed to providing reasonable accommodations in our recruitment processes for candidates with disabilities, pregnancy, sincerely held religious beliefs or other reasons protected by applicable laws. If you need assistance or a reasonable accommodation, please reach out to us at https://tinyurl.com/USDS-RA​
-  
-  
-  
-**Job Information**
-【For Pay Transparency】Compensation Description (Annually)
-  
-The base salary range for this position in the selected city is $162000 - $387600 annually.​
-  
-Compensation may vary outside of this range depending on a number of factors, including a candidate’s qualifications, skills, competencies and experience, and location. Base pay is one part of the Total Package that is provided to compensate and recognize employees for their work, and this role may be eligible for additional discretionary bonuses/incentives, and restricted stock units.​
-  
-Benefits may vary depending on the nature of employment and the country work location. Employees have day one access to medical, dental, and vision insurance, a 401(k) savings plan with company match, paid parental leave, short-term and long-term disability coverage, life insurance, wellbeing benefits, among others. Employees also receive 10 paid holidays per year, 10 paid sick days per year and 17 days of Paid Personal Time (prorated upon hire with increasing accruals by tenure).​
-  
-The Company reserves the right to modify or change these benefits programs at any time, with or without notice.​
-  
-For Los Angeles County (unincorporated) Candidates:​
-  
-Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal history may have a direct, adverse and negative relationship on the following job duties, potentially resulting in the withdrawal of the conditional offer of employment:​
-  
-1. Interacting and occasionally having unsupervised contact with internal/external clients and/or colleagues;​
-  
-2. Appropriately handling and managing confidential information including proprietary and trade secret information and access to information technology systems; and​
-  
-3. Exercising sound judgment.​</description>
-        <pubDate>2026-12-04</pubDate>
-    </item>
-    
-    <item>
-        <title>Machine Learning Engineering Manager, GAI Search Relevance - Moveworks - ServiceNow</title>
-        <link>https://www.linkedin.com/jobs/view/4498162826</link>
-        <description>**About Us**
-It all started in sunny San Diego, California in 2004 when a visionary engineer, Fred Luddy, saw the potential to transform how we work. Fast forward to today — ServiceNow stands as a global market leader, bringing innovative AI-enhanced technology to over 8,100 customers, including 85% of the Fortune 500®. Our intelligent cloud-based platform seamlessly connects people, systems, and processes to empower organizations to find smarter, faster, and better ways to work. But this is just the beginning of our journey. Join us as we pursue our purpose to make the world work better for everyone.
-  
-  
-The role
-  
-  
-**Machine Learning Engineering Manager, GAI Search Relevance**
-As the leader of a team of talented search relevance engineers, your objective will be to measure and improve the ranking and relevance of our AI-powered enterprise search applications. Since these applications also leverage large language models (LLMs), you will also be responsible for measuring and improving RAG-based objectives such as summarization, groundedness of responses, and citation correctness and completeness. You will guide the team to drive end-to-end development of machine-learning models, including data synthesis, feature engineering, experiment design, evaluation and more. Your team will play a pivotal role in improving our search relevance in a systematic and methodical manner as we scale to new customers, new types of data and use-cases, and will ultimately be accountable for the ranking quality of all our enterprise search products.
-  
-  
-Your team's ownership of search quality is crucial to the company's search product lines, with success measured by its enablement capabilities. You will enable your team members by facilitating rapid iteration on model enhancements, allowing them to improve ML metrics with a clear understanding of performance tradeoffs and generalizability.
-  
-  
-You will be responsible for guiding the team's technical direction, managing project timelines, and ensuring the robustness, efficiency, and innovation of our machine learning based search systems. Your team will collaborate closely with search infrastructure and platform engineers, and partner with product, design, and customer success teams to jointly achieve business objectives.
-  
-  
-**What You Will Do**
-
-* Team Leadership:
-
-+ Recruit, hire, and mentor a high-performing team of machine learning engineers.
-+ Maintain a “ranking and relevance” mindset in your team, developing a thought leadership on our long-term relevance roadmap.
-+ Foster a collaborative and inclusive team culture, promoting knowledge sharing and continuous learning.
-+ Set clear goals, provide regular feedback, and promote professional growth and development of team members.
-
-* Project Management:
-
-+ Develop and manage project plans, timelines, and budgets for machine learning initiatives.
-+ Ensure the successful execution of projects, from ideation and prototyping to production deployment.
-+ Collaborate with cross-functional teams to define project requirements and priorities.
-
-* Technical Leadership:
-
-+ Drive the technical vision and strategy.
-+ Guide the integration and application of large language models (LLMs) and retrieval-augmented generation (RAG) techniques to enable modern, intelligent search experiences.
-+ Oversee the research, development, and deployment of machine learning models and algorithms.
-+ Stay current with the latest advancements in the field and ensure that our projects leverage cutting-edge technologies.
-
-* Quality and Performance:
-
-+ Implement best practices for model development, data pipelines, and model evaluation.
-+ Monitor and optimize the performance, scalability, and reliability of machine learning systems.
-+ Ensure that our AI solutions meet high standards of accuracy and efficiency.
-
-* Stakeholder Communication:
-
-+ Collaborate with leadership, product managers, customer success staff, and other teams to align machine learning initiatives with business goals.
-+ Provide regular updates and reports on project status, challenges, and successes to stakeholders.
-+ Communicate, collaborate, and build relationships with partner teams and peer teams to facilitate cross-functional projects
-
-What you'll bring
-  
-  
-**What You Bring To The Table**
-
-* Master's degree in Computer Science specializing in Machine Learning or a related field. A Ph.D. is a plus.
-* 8+ years of experience in applied machine learning preferably in the ranking/relevance domain, including 3+ years in technical leadership or management roles.
-* Proven technical expertise that has been recognized at Staff Engineer (comparable to Google/Meta L6) or above level.
-* Proven experience managing high-performing teams, including mentoring and supporting Staff-level (I6) or higher engineers, with a strong track record of delivering technically ambitious, production-grade projects.
-* Proficiency in programming languages such as Python, Golang, C++.
-* Excellent problem-solving and analytical skills.
-* Strong communication skills.
-* Knowledge of software engineering best practices and experience with deploying machine learning models in production environments.
-
-For positions in this location, we offer a base pay of $139,700 - $216,500, plus equity (when applicable), variable/incentive compensation and benefits. Sales positions generally offer a competitive On Target Earnings (OTE) incentive compensation structure. Please note that the base pay shown is a guideline, and individual total compensation will vary based on factors such as qualifications, skill level, competencies and work location. We also offer health plans, including flexible spending accounts, a 401(k) Plan with company match, ESPP, matching donations, a flexible time away plan and family leave programs.
-  
-  
-Compensation is based on the geographic location in which the role is located and is subject to change based on work location.
-  
-  
-Additional information
-  
-  
-**Work Personas**
-We approach our distributed world of work with flexibility and trust. Work personas (flexible, remote, or required in office) are categories that are assigned to ServiceNow employees depending on the nature of their work and their assigned work location. Learn more here. To determine eligibility for a work persona, ServiceNow may confirm the distance between your primary residence and the closest ServiceNow office using a third-party service.
-  
-  
-**Equal Opportunity Employer**
-ServiceNow is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, creed, religion, sex, sexual orientation, national origin or nationality, ancestry, age, disability, gender identity or expression, marital status, veteran status, or any other category protected by law. In addition, all qualified applicants with arrest or conviction records will be considered for employment in accordance with legal requirements.
-  
-  
-**Accommodations**
-We strive to create an accessible and inclusive experience for all candidates. If you require a reasonable accommodation to complete any part of the application process, or are unable to use this online application and need an alternative method to apply, please contact globaltalentss@servicenow.com for assistance.
-  
-  
-**Export Control Regulations**
-For positions requiring access to controlled technology subject to export control regulations, including the U.S. Export Administration Regulations (EAR), ServiceNow may be required to obtain export control approval from government authorities for certain individuals. All employment is contingent upon ServiceNow obtaining any export license or other approval that may be required by relevant export control authorities.
-  
-  
-From Fortune. ©2025 Fortune Media IP Limited. All rights reserved. Used under license.</description>
-        <pubDate>2026-12-04</pubDate>
-    </item>
-    
-    <item>
-        <title>Director, Machine Learning Engineering, Ads Measurement - Pinterest</title>
-        <link>https://www.linkedin.com/jobs/view/4473935020</link>
-        <description>None</description>
-        <pubDate>2026-12-03</pubDate>
-    </item>
-    
-    <item>
-        <title>Sr/Staff Machine Learning Engineer, Applied AI - Whatnot</title>
-        <link>https://www.linkedin.com/jobs/view/4489033743</link>
-        <description>****🚀 Join the Future of Commerce with Whatnot!****
-Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the things you love. Whether it's trading cards, fashion, electronics, or live plants, our sellers are building real businesses across hundreds of categories. We're building live commerce at a scale that's never been done in the West, and there's no playbook to copy. The people here are shaping how an entirely new industry develops.
-  
-  
-As a remote co-located team, we're inspired by our values and anchored in hubs across the US, UK, Ireland, Poland, Germany, and Australia. We move fast, stay close to our users, and focus on the work that drives the most impact.
-  
-  
-We're one of the fastest growing marketplaces and were recently named the #1 Best Startup Employer in America by Forbes. Check out the latest Whatnot updates on our news and engineering blogs and join us as we enable anyone to turn their passion into a business and bring people together through commerce.
-  
-  
-****💻 Role****
-
-* Lead research projects across the marketplace dynamics problem area: simulation, auction and allocation mechanics, long-term objective modeling, exploration and information value, or marketplace experimentation methods
-* Take ideas from hypothesis to production: literature review, prototyping, offline validation, shadow testing, and online experiments shipped through partner teams in Discovery and the Seller org
-* Build models of how the marketplace behaves as a system: learned simulators that predict segment-level effects of ranking and policy changes, and surrogate models of long-term marketplace outcomes
-* Model Whatnot's actual market mechanics: auction and bidding dynamics, and discovery exposure allocation as a portfolio problem, including allocation to rising sellers
-* Advance how a multi-sided live marketplace evaluates changes: off-policy evaluation, switchback and interference-robust experiment designs, and variance reduction
-* Contribute to Whatnot's external technical presence through publications, open-source work, and public benchmarks
-
-****👋 You****
-**About**
-Curious about who thrives at Whatnot? We’ve found that embodying a low ego, growth mindset, and high-impact drive goes a long way here. As our next Machine Learning Engineer you should have:
-  
-  
-
-* 5+ years of industry experience building and deploying ML models to solve user problems at scale
-* Depth in at least one of: recommendation systems, causal inference, off-policy evaluation, reinforcement learning and bandits, auction or mechanism design, or marketplace experimentation
-* A track record of applying scientific methods to solve real-world problems on consumer-scale data
-* Advanced proficiency in Python, SQL, and common ML frameworks like PyTorch, XGBoost, etc
-* Strong grounding in applied statistics, experiment design and theoretical machine learning
-* Strong communication and leadership skills; ability to influence roadmaps and align cross-functional teams in a remote environment
-* Preferred Qualifications:
-
-+ Experience in two-sided marketplaces, ads and auction systems, or pricing
-+ Experience building simulators or economic models of platform behavior
-
-****💰Compensation****
-**For Full-Time (Salary) US-based applicants:**
-$210,000k/year to $300,000k/year + benefits + equity.
-  
-  
-The salary range may be inclusive of several levels that would be applicable to the position. Final salary will be based on a number of factors including, level, relevant prior experience, skills, and expertise. This range is only inclusive of base salary, not benefits (more details below) or equity.
-  
-  
-****🎁 Benefits****
-
-* Flexible Time off Policy and Company-wide Holidays (including a spring and winter break)
-* Health Insurance options including Medical, Dental, Vision
-* Work From Home Support
-
-+ Home office setup allowance
-+ Monthly allowance for cell phone and internet
-
-* Care benefits
-
-+ Monthly allowance for wellness
-+ Annual allowance towards Childcare
-+ Lifetime benefit for family planning, such as adoption or fertility expenses
-
-* Retirement; 401k offering for Traditional and Roth accounts in the US (employer match up to 4% of base salary) and Pension plans internationally
-* Monthly allowance to dogfood the app
-* Parental Leave
-
-+ 16 weeks of paid parental leave + one month gradual return to work \*company leave allowances run concurrently with country leave requirements which take precedence.
-
-**Please note: Whatnot will only contact you through official @whatnot.com email addresses. If you see an email impersonating a Whatnot recruiter, please disregard and report it as spam.**
-****💛 EOE****
-Whatnot is proud to be an Equal Opportunity Employer. We value diversity, and we do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, parental status, disability status, or any other status protected by local law. We believe that our work is better and our company culture is improved when we encourage, support, and respect the different skills and experiences represented within our workforce.
-  
-  
-Compensation Range: $210K - $300K</description>
-        <pubDate>2026-12-03</pubDate>
-    </item>
-    
-    <item>
-        <title>(USA) Distinguished, Data Scientist - Walmart Connect</title>
-        <link>https://www.linkedin.com/jobs/view/4495747326</link>
-        <description>Position Summary...Role summary: Join Walmart as a Distinguished Data Scientist and leverage advanced analytics, machine learning, and predictive modeling to address complex business challenges. This role requires deep expertise in data strategy, statistical modeling, and data visualization to translate business requirements into impactful technology solutions. You will lead the development and deployment of innovative models, guide teams in best practices, and influence decision-making through clear, data-driven insights. Collaborating across functions, you will drive measurable business value while ensuring data quality, scalability, and alignment with strategic objectives. About the team: The Data Science team at Walmart Connect leads the development of advanced machine learning, optimization, and AI solutions to improve advertising relevance, ranking, bidding, and monetization. This team applies expertise in machine learning, deep learning, natural language processing, and reinforcement learning to maximize advertiser return on investment and drive incremental sales. By leveraging innovative, data-driven strategies and scalable technologies, the team supports sustainable business growth and delivers impactful solutions that enhance advertising effectiveness and overall performance across Walmart’s platforms.
-  
-  
-What you'll do...
-  
-  
-This is a onsite role and can be based in either of these locations - Sunnyvale,CA/Hoboken,NJ/Bellevue,WA
-  
-  
-What you'll do:
-  
-  
-
-* Analyze complex business problems using advanced data science techniques to identify root causes and recommend effective technology-driven solutions.
-* Develop and implement predictive models and machine learning algorithms to support strategic business initiatives and optimize outcomes.
-* Translate business requirements into data strategies, ensuring alignment with organizational objectives and measurable success criteria.
-* Design and deliver compelling data visualizations and narratives to communicate insights clearly to stakeholders and influence decision-making.
-* Lead model validation, deployment, and lifecycle management to ensure accuracy, scalability, and sustainability of analytical solutions.
-* Mentor team members on analytical methods, data interpretation, and emerging industry practices.
-
-What you'll bring:
-  
-  
-
-* Extensive experience in data science, including advanced statistical modeling, machine learning, and predictive analytics.
-* Proficiency in data analysis, feature engineering, and data preprocessing to develop robust analytical models.
-* Strong knowledge of data visualization tools and techniques to communicate complex insights effectively.
-* Ability to translate business requirements into data-driven strategies and actionable solutions.
-* Expertise in model assessment, validation, deployment, and lifecycle management to ensure sustainable performance.
-* Familiarity with big data ecosystems, data governance, and quality standards to support scalable solutions.
-* Proven skills in coding languages such as Python, R, and SQL for model development and testing.
-
-At Walmart, we offer competitive pay as well as performance-based bonus awards and other great benefits for a happier mind, body, and wallet. Health benefits include medical, vision and dental coverage. Financial benefits include 401(k), stock purchase and company-paid life insurance. Paid time off benefits include PTO (including sick leave), parental leave, family care leave, bereavement, jury duty, and voting. Other benefits include short-term and long-term disability, company discounts, Military Leave Pay, adoption and surrogacy expense reimbursement, and more.
-  
-  
-You will also receive PTO and/or PPTO that can be used for vacation, sick leave, holidays, or other purposes. The amount you receive depends on your job classification and length of employment. It will meet or exceed the requirements of paid sick leave laws, where applicable.
-  
-  
-For information about PTO, see https://one.walmart.com/notices.
-  
-  
-Live Better U is a Walmart-paid education benefit program for full-time and part-time associates in Walmart and Sam's Club facilities. Programs range from high school completion to bachelor's degrees, including English Language Learning and short-form certificates. Tuition, books, and fees are completely paid for by Walmart.
-  
-  
-Eligibility requirements apply to some benefits and may depend on your job classification and length of employment. Benefits are subject to change and may be subject to a specific plan or program terms.
-  
-  
-**For Information About Benefits And Eligibility, See One.Walmart.**
-Sunnyvale, California US-11658: The annual salary range for this position is $169,000.00 - $338,000.00
-  
-  
-Hoboken, New Jersey US-10279: The annual salary range for this position is $156,000.00 - $312,000.00
-  
-  
-**Additional Compensation Includes Annual Or Quarterly Performance Bonuses.**
-Additional compensation for certain positions may also include :
-  
-  
-
-* Stock
-
-ㅤ
-  
-  
-ㅤ
-  
-  
-ㅤ
-  
-  
-ㅤ
-  
-  
-‎
-  
-  
-**Minimum Qualifications...**
-**Outlined below are the required minimum qualifications for this position. If none are listed, there are no minimum qualifications.**
-Option 1: Bachelor’s degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 6 years' experience in an analytics related field. Option 2: Master’s degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 4 years' experience in an analytics related field. Option 3: 8 years' experience in an analytics or related field.
-  
-  
-**Preferred Qualifications...**
-**Outlined below are the optional preferred qualifications for this position. If none are listed, there are no preferred qualifications.**
-Data science, machine learning, optimization models, PhD in Machine Learning, Computer Science, Information Technology, Operations Research, Statistics, Applied Mathematics, Econometrics, Publications or active peer reviewer in related journals or conference, Successful completion of one or more assessments in Python, Spark, Scala, or R, Using open source frameworks (for example, scikit learn, tensorflow, torch), We value candidates with a background in creating inclusive digital experiences, demonstrating knowledge in implementing Web Content Accessibility Guidelines (WCAG) 2.2 AA standards, assistive technologies, and integrating digital accessibility seamlessly. The ideal candidate would have knowledge of accessibility best practices and join us as we continue to create accessible products and services following Walmart’s accessibility standards and guidelines for supporting an inclusive culture.
-  
-  
-Primary Location...
-  
-  
-1275 Crossman Ave, Sunnyvale, CA 94089-1103, United States of America
-  
-  
-Walmart and its subsidiaries are committed to maintaining a drug-free workplace and has a no tolerance policy regarding the use of illegal drugs and alcohol on the job. This policy applies to all employees and aims to create a safe and productive work environment.</description>
-        <pubDate>2026-12-03</pubDate>
-    </item>
-    
-    <item>
-        <title>Principal Data Scientist - Warner Bros. Discovery</title>
-        <link>https://www.linkedin.com/jobs/view/4455588265</link>
-        <description>None</description>
-        <pubDate>2026-12-02</pubDate>
     </item>
     
     <item>
@@ -1916,82 +1259,6 @@ Walmart and its subsidiaries are committed to maintaining a drug-free workplace 
         <link>https://www.linkedin.com/jobs/view/4496545974</link>
         <description>None</description>
         <pubDate>2026-12-01</pubDate>
-    </item>
-    
-    <item>
-        <title>Senior Applied Scientist, Sponsored Products and Brands Off-Search - Amazon Science</title>
-        <link>https://www.linkedin.com/jobs/view/4494889959</link>
-        <description>None</description>
-        <pubDate>2026-12-01</pubDate>
-    </item>
-    
-    <item>
-        <title>Sr. Applied Scientist, Ads Nova - Amazon Science</title>
-        <link>https://www.linkedin.com/jobs/view/4495103479</link>
-        <description>None</description>
-        <pubDate>2026-12-01</pubDate>
-    </item>
-    
-    <item>
-        <title>Senior Machine Learning Engineer, Recommendations - Lyft</title>
-        <link>https://www.linkedin.com/jobs/view/4376106619</link>
-        <description>At Lyft, our purpose is to serve and connect. We aim to achieve this by cultivating a work environment where all team members belong and have the opportunity to thrive.
-  
-  
-With a billion rides per year and counting, Lyft is solving hard problems in a rapidly growing domain with a lot of data and creative solutions in Rider, Marketplace, Growth, and beyond. While traditional approaches to optimization and problem decomposition are sufficient to disrupt transportation, building a next-generation platform for low-cost, ultra-immersive transportation to improve people's lives warrants modern ML utilizing peta-byte scale data. Our highly motivated Machine Learning Engineers work on these challenging problems and define solutions to directly impact various aspects of our core business.
-  
-  
-If you are a critical thinker with experience in machine learning workflows and LLMs, passionate about solving business problems using data and working in a dynamic, creative, and collaborative environment, we are searching for you.
-  
-  
-We are seeking a
-**Senior Machine Learning Engineer**
-to join the Rider Applied AI team and lead the design, development, and deployment of state-of-the-art machine learning and artificial intelligence systems. This role requires a strategic thinker who can balance high-level system architecture with hands-on technical implementation. You will collaborate across teams to shape the future of ride-sharing by leveraging AI, Machine learning and Data science.
-  
-  
-**Responsibilities:**
-
-* Model Development &amp; Research: Design, build, and deploy machine learning models for real-time applications, including translating state-of-the-art research into production-ready solutions.
-* System Design: Architect scalable, reliable ML pipelines that integrate seamlessly with existing backend systems.
-* Innovation &amp; Applied Research: Stay ahead of the curve by exploring emerging algorithms, technologies (such as LLMs and LLM-based applications), and frameworks — critically evaluating new research and identifying high-impact use cases across business areas.
-* Collaboration: Partner with ML engineers, product managers, data scientists, and software engineers to align ML initiatives with business goals.
-* Data-Driven Decision Making: Leverage data-driven insights to inform and refine ML strategies and solutions.
-* Mentorship &amp; Technical Leadership: Provide technical direction, mentor Junior engineers, and foster a culture of learning and collaboration.
-* Code Quality: Write production-level code and participate in code reviews to ensure quality and share knowledge across the team.
-
-**Experience:**
-  
-  
-
-+ M.S. or Ph.D. in Computer Science or related technical field
-+ 5+ years (or Ph.D. with 3+ years) of experience in machine learning modelling or related fields
-+ Experience with deep learning technologies for recommendation systems, including TensorFlow, PyTorch, or similar frameworks
-+ Understanding of statistical concepts such as hypothesis testing, regression analysis, and performance evaluation metrics for machine learning
-+ Experience with translating state-of-the-art ML research into production systems
-+ Proficiency in Python, Golang, or other programming language
-+ Proven ability to tackle ambiguous problems and deliver solutions at scale.
-+ Strong communication and interpersonal skills for effective cross-functional collaboration.
-
-**Benefits:**
-
-* Great medical, dental, and vision insurance options with additional programs available when enrolled
-* Mental health benefits
-* Family building benefits
-* Child care and pet benefits
-* 401(k) plan with company match to help save for your future
-* In addition to 12 observed holidays, salaried team members have discretionary paid time off, hourly team members have 15 days paid time off
-* 18 weeks of paid parental leave. Biological, adoptive, and foster parents are all eligible
-* Subsidized commuter benefits
-* Monthly Lyft credits and complimentary Lyft Pink membership
-
-Lyft is an equal opportunity employer committed to an inclusive workplace that fosters belonging. All qualified applicants will receive consideration for employment without regards to race, color, religion, sex, sexual orientation, gender identity, national origin, disability status, protected veteran status, age, genetic information, or any other basis prohibited by law. We also consider qualified applicants with criminal histories consistent with applicable federal, state and local law.
-  
-  
-Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role will be in-office on a hybrid schedule — Team Members will be expected to work in the office 3 days per week on Mondays, Wednesdays, and Thursdays. Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers. Additionally, hybrid roles have the flexibility to work from anywhere for up to 4 weeks per year. #Hybrid
-  
-  
-The expected base pay range for this position in the San Francisco area is $162,800 - $203,500, not inclusive of potential equity offering, bonus or benefits. Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.</description>
-        <pubDate>2026-11-30</pubDate>
     </item>
     
 </channel>
