@@ -6,6 +6,147 @@
     <description>jobs</description>
     
     <item>
+        <title>Senior Machine Learning Engineer - Ads Auction - Apple</title>
+        <link>https://www.indeed.com/viewjob?jk=66a4f44a33461585</link>
+        <description>Summary
+  
+  
+At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses. Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, and MLS Season Pass. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes—from small app developers to big, global brands. Because when advertising is done right, it benefits everyone. We are seeking a self-motivated individual that will build out the next generation of our ads platforms and ensure that Apple provides the most relevant and high quality ads experience while maintaining a healthy marketplace. The ideal candidate has a strong background in auction theory, applied machine learning, and large-scale systems, along with hands-on experience building and optimizing auction-based ad delivery systems in production. You will have an excellent understanding of scalable architectures and thrive working in Agile environments.
+  
+  
+Description
+  
+  
+In this role, you are responsible for designing the core auction system that powers our advertising platform to drive optimal outcomes for advertisers, users, and our platform. You will have the opportunity to build the next generation solutions for marketplace optimization that enable driving optimal value for multiple stakeholders in the system. You will have the opportunity to apply your ability to move the state of the art techniques in a fast growing business that positively impacts publishers, developers and Apple users at global scale. The ability to be a great teammate under tight deadline constraints is key to success.
+  
+  
+Minimum Qualifications  
+  
+  
+
+* 6+ years of experience working in online advertising, marketplace design, or large-scale recommendation/auction systems
+* Strong background in auction theory, mechanism design, optimization, statistics, or machine learning.
+* Ability to apply and implement research concepts, ultimately in production quality code
+* Experience defining clear, testable research hypotheses, including intended impact on the business
+* Deep knowledge of design of experiments, online experimentation approaches, preferably at scale
+* Ability to formulate and advocate for R&amp;D objectives and results to cross-functional team members including executive business leadership and product management
+* Experience contributing and/or reviewing research for top conferences and publications
+* Deep fluency in Java or Python.
+* Experience with Spark, Hadoop or other distributed frameworks.
+* Masters in Economics, Operations Research, Machine Learning, Statistics, Control Theory, Forecasting, Optimization, Reinforcement Learning or related field with experience building production systems or have equivalent experience working with large data science / machine learning projects in industry.
+
+  
+  
+  
+Preferred Qualifications  
+  
+  
+
+* Experience in ads optimization, recommendations, or search relevance optimization is highly preferred
+* PhD in Economics, Operations Research, Machine Learning, Statistics, Control Theory, Forecasting, Optimization, Reinforcement Learning
+
+  
+  
+  
+At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $184,700 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location.  
+  
+Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
+  
+Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.  
+  
+  
+
+Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics. Learn more about your EEO rights as an applicant
+
+  
+  
+  
+
+At Apple, we believe accessibility is a fundamental human right. You’ll find that idea reflected in everything here — in our culture, our benefits and our digital tools. By welcoming as many perspectives as possible, we help you build a career where you feel like you belong.  
+  
+Learn about accessibility in Apple’s workplace  
+  
+Learn about reasonable accommodations for job applicants
+
+  
+  
+  
+
+Apple accepts applications to this posting on an ongoing basis.</description>
+        <pubDate>2026-12-08</pubDate>
+    </item>
+    
+    <item>
+        <title>Senior Machine Learning Engineer, Recommendation - sekai</title>
+        <link>https://www.indeed.com/viewjob?jk=37dc61f0c7f8b658</link>
+        <description>Sekai is building the TikTok for mini apps — an AI-driven consumer platform where people create, remix, share, and play interactive content instantly.
+
+We are a Series A company backed by Khosla, a16z and Mayfield, with $30M raised to date. We are looking for ambitious, AI-native builders who want to help shape the next generation of consumer social products.
+
+**Download our app and give it a try!**
+
+* Android: https://play.google.com/store/apps/details?id=chat.sekai.app&amp;hl=en\_US
+* iOS: https://apps.apple.com/us/app/sekai-create-remix-play/id6504506653
+
+**About the Role**
+------------------
+
+We are looking for a Senior Machine Learning Engineer to own search and recommendation systems for Sekai’s consumer product.
+
+This role sits at the center of content discovery, user engagement, and content distribution. You will build the models and systems that decide what users see, what they search for, what they continue playing, and how high-quality content reaches the right audience.
+
+This is a senior IC role for someone who has built real recommendation, search, ranking, or discovery systems in production for consumer apps, especially in entertainment-driven products.
+
+**What You Will Own**
+---------------------
+
+* Build and improve recommendation and search systems across feed, discovery, search, and content continuation surfaces.
+* Own retrieval and ranking systems, including candidate generation, embedding-based retrieval, two-tower models, ranking features, and online serving quality.
+* Design, launch, and analyze recommendation/search experiments end-to-end, then use the data to iterate quickly.
+* Improve recommendation quality for new users, new content, and fast-changing content pools.
+* Build user, content, creator, and session-level representations from behavioral signals.
+* Partner with product, data, and engineering teams to define metrics, run experiments, and ship measurable improvements to retention, engagement, and content distribution.
+* Build practical ML systems that can move from prototype to production quickly, with clear monitoring and evaluation.
+* Help shape the long-term ML architecture for AI-native content discovery.
+
+**What We Are Looking For**
+---------------------------
+
+* 5+ years of industry experience building production ML systems, with senior-level ownership of recommendation, search, ranking, ads ranking, feed ranking, or content discovery systems.
+* Hands-on experience building recommendation or search systems for consumer apps.
+* Experience working on entertainment, social, gaming, short-form content, creator, or other engagement-driven consumer products.
+* Strong practical experience with two-tower models, embedding retrieval, candidate generation, ranking, and online/offline evaluation.
+* Strong product intuition around relevance, retention, engagement, satisfaction, cold start, and content distribution.
+* Ability to translate messy user behavior into useful modeling signals and practical product improvements.
+* Strong engineering fundamentals across modeling, data pipelines, backend integration, experimentation, and production ML systems.
+* High ownership, fast execution, and clear communication in ambiguous product environments.
+
+**Nice to Have**
+----------------
+
+* Experience with AI recommendation, LLM-powered ranking, semantic search, personalized generation, or AI-native content understanding.
+* Experience with UGC content ecosystems, creator marketplaces, or rapidly changing content catalogs.
+* Experience with multimodal content understanding across text, image, video, interaction traces, or generated content.
+* Experience with explore/exploit, contextual bandits, reinforcement learning, or long-term value optimization.
+* Startup experience or experience building 0-to-1 ML systems with limited infrastructure.
+
+**Benefits**
+------------
+
+* Top compensation package, including competitive salary and meaningful equity.
+* Comprehensive health insurance and benefits.
+
+If you are excited about building at the frontier of AI, consumer social, and interactive entertainment, we would love to hear from you.
+
+At Sekai, you will work with an AI-native team, move fast, own meaningful problems, and have the flexibility to explore new ideas from an early stage.
+
+If you are excited about building at the frontier of AI, consumer social, and interactive entertainment, we would love to hear from you.
+
+At Sekai, you will work with an AI-native team, move fast, own meaningful problems, and have the flexibility to explore new ideas from an early stage.</description>
+        <pubDate>2026-12-08</pubDate>
+    </item>
+    
+    <item>
         <title>Machine Learning Engineer III, Performance - Google</title>
         <link>https://www.indeed.com/viewjob?jk=e460eaa08f79f7b3</link>
         <description>In most instances, this position requires in-person interviews as part of the hiring process.
@@ -36,7 +177,10 @@ MARC (ML Architecture Co-Design) team drives TPU adoption and engaged differenti
 We take a holistic, end-to-end approach to system performance—spanning hardware accelerators, software stacks, and complex workload orchestration—to deliver impact across 1P and 3P ecosystems.
 
   
-Google Cloud accelerates every organization’s ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google’s cutting-edge technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.
+The AI and Infrastructure team is redefining what’s possible. We empower Google customers with breakthrough capabilities and insights by delivering AI and Infrastructure at unparalleled scale, efficiency, reliability and velocity. Our customers include Googlers, Google Cloud customers, and billions of Google users worldwide.
+  
+  
+We're the driving force behind Google's groundbreaking innovations, empowering the development of our cutting-edge AI models, delivering unparalleled computing power to global services, and providing the essential platforms that enable developers to build the future. From software to hardware our teams are shaping the future of world-leading hyperscale computing, with key teams working on the development of our TPUs, Vertex AI for Google Cloud, Google Global Networking, Data Center operations, systems research, and much more.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.
   
   
 US: $147000 - $210000 (USD) + 15% bonus target + equity + benefits  
@@ -353,6 +497,126 @@ From Fortune. ©2025 Fortune Media IP Limited. All rights reserved. Used under l
     </item>
     
     <item>
+        <title>Machine Learning Engineer - PayPal</title>
+        <link>https://www.indeed.com/viewjob?jk=dc3a9a327537a395</link>
+        <description>**The Company**
+
+PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.
+
+We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.
+
+We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade.
+
+Our beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities.
+
+**Job Summary:**
+
+This job will assist in designing, developing, and implementing machine learning models and algorithms to solve complex problems. You will work closely with senior engineers, data scientists, and product teams to enhance services through innovative AI/ML solutions. Your role will involve building scalable ML pipelines, ensuring data quality, and deploying models into production environments to drive business insights and improve customer experiences.
+
+**Job Description:**
+
+**Essential Responsibilities:**
+
+  
+* Assist in the development and optimization of machine learning models.
+  
+  
+* Preprocess and analyze datasets to ensure data quality.
+  
+  
+* Collaborate with senior engineers and data scientists on model deployment.
+  
+  
+* Conduct experiments and run machine learning tests.
+  
+  
+* Stay updated with the latest advancements in machine learning.
+  
+  
+
+**Minimum Qualifications:**
+
+  
+
+  
+* 1+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.
+  
+  
+* Familiarity with ML frameworks like TensorFlow or scikit-learn.
+  
+  
+* Strong analytical and problem-solving skills.
+  
+  
+
+**Additional Responsibilities &amp; Preferred Qualifications****:**
+
+Preferred Qualifications:
+
+* Master's degree in Computer Science, Machine Learning, Statistics, or a related field, with coursework or a thesis in machine learning
+
+* Hands-on ML experience through internships, research or substantial projects, shown in a portfolio, GitHub or publications
+
+* Highly skilled with agentic coding tools and workflows (for example, Claude Code, Cursor or GitHub Copilot) to build, test and ship ML code faster
+
+* Experience with PyTorch or TensorFlow; working knowledge of SQL and large-scale data tools such as Spark or BigQuery
+
+* Experience with at least one of: recommender systems and ranking, NLP, or deep learning for sequential or user-behavior data
+
+* Exposure to LLMs and agentic systems, such as retrieval-augmented generation, fine-tuning, prompt design or building LLM evaluations
+
+* Familiarity with taking models toward production: model serving, APIs, containers (Docker) or cloud ML platforms such as AWS SageMaker
+
+* Understanding of experiment design and A/B testing, and how offline metrics relate to online business outcomes
+
+* Publications at highly recognized conferences (for example NeurIPS, ICML, ICLR, KDD, RecSys, ACL or EMNLP); other research contributions such as workshop papers, Kaggle results or open-source work are also valued
+
+* Clear written and verbal communication, and the ability to explain technical trade-offs to non-technical partners
+
+* Curiosity about payments, fintech or consumer products
+
+**Recent Graduate Position Information and Requirements:**
+
+* This is a Recent Graduate Full-Time position.
+* Must have graduated within the past 12 months, or will be graduating by Spring 2027, with a Bachelor’s or Master’s degree in Computer Science or related field from an accredited college or university.
+
+The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is:
+
+**Primary Location | Pay Range:**
+
+San Jose, California | ($129,500 - $152,000 Annually)
+
+Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable.
+
+Visa Sponsorship through PayPal is not available for this position now or any time in the future.
+
+**Subsidiary:**
+
+PayPal
+
+**Travel Percent:**
+
+0
+
+PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us.
+
+For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations.
+
+**Our Benefits:**
+
+At PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health.
+
+**Who We Are:**
+
+  
+
+**Commitment to Diversity and Inclusion**
+
+PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacq</description>
+        <pubDate>2026-12-03</pubDate>
+    </item>
+    
+    <item>
         <title>Machine Learning Engineer, NLP, Personal Intelligence &amp; Experiences (PIEx) - Apple</title>
         <link>https://www.indeed.com/viewjob?jk=0aa8b05db59ca002</link>
         <description>Summary
@@ -492,126 +756,6 @@ We strive to create an accessible and inclusive experience for all candidates. I
 For positions requiring access to controlled technology subject to export control regulations, including the U.S. Export Administration Regulations (EAR), ServiceNow may be required to obtain export control approval from government authorities for certain individuals. All employment is contingent upon ServiceNow obtaining any export license or other approval that may be required by relevant export control authorities.
 
 From Fortune. ©2026 Fortu</description>
-        <pubDate>2026-12-03</pubDate>
-    </item>
-    
-    <item>
-        <title>Machine Learning Engineer - PayPal</title>
-        <link>https://www.indeed.com/viewjob?jk=dc3a9a327537a395</link>
-        <description>**The Company**
-
-PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.
-
-We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.
-
-We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade.
-
-Our beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities.
-
-**Job Summary:**
-
-This job will assist in designing, developing, and implementing machine learning models and algorithms to solve complex problems. You will work closely with senior engineers, data scientists, and product teams to enhance services through innovative AI/ML solutions. Your role will involve building scalable ML pipelines, ensuring data quality, and deploying models into production environments to drive business insights and improve customer experiences.
-
-**Job Description:**
-
-**Essential Responsibilities:**
-
-  
-* Assist in the development and optimization of machine learning models.
-  
-  
-* Preprocess and analyze datasets to ensure data quality.
-  
-  
-* Collaborate with senior engineers and data scientists on model deployment.
-  
-  
-* Conduct experiments and run machine learning tests.
-  
-  
-* Stay updated with the latest advancements in machine learning.
-  
-  
-
-**Minimum Qualifications:**
-
-  
-
-  
-* 1+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.
-  
-  
-* Familiarity with ML frameworks like TensorFlow or scikit-learn.
-  
-  
-* Strong analytical and problem-solving skills.
-  
-  
-
-**Additional Responsibilities &amp; Preferred Qualifications****:**
-
-Preferred Qualifications:
-
-* Master's degree in Computer Science, Machine Learning, Statistics, or a related field, with coursework or a thesis in machine learning
-
-* Hands-on ML experience through internships, research or substantial projects, shown in a portfolio, GitHub or publications
-
-* Highly skilled with agentic coding tools and workflows (for example, Claude Code, Cursor or GitHub Copilot) to build, test and ship ML code faster
-
-* Experience with PyTorch or TensorFlow; working knowledge of SQL and large-scale data tools such as Spark or BigQuery
-
-* Experience with at least one of: recommender systems and ranking, NLP, or deep learning for sequential or user-behavior data
-
-* Exposure to LLMs and agentic systems, such as retrieval-augmented generation, fine-tuning, prompt design or building LLM evaluations
-
-* Familiarity with taking models toward production: model serving, APIs, containers (Docker) or cloud ML platforms such as AWS SageMaker
-
-* Understanding of experiment design and A/B testing, and how offline metrics relate to online business outcomes
-
-* Publications at highly recognized conferences (for example NeurIPS, ICML, ICLR, KDD, RecSys, ACL or EMNLP); other research contributions such as workshop papers, Kaggle results or open-source work are also valued
-
-* Clear written and verbal communication, and the ability to explain technical trade-offs to non-technical partners
-
-* Curiosity about payments, fintech or consumer products
-
-**Recent Graduate Position Information and Requirements:**
-
-* This is a Recent Graduate Full-Time position.
-* Must have graduated within the past 12 months, or will be graduating by Spring 2027, with a Bachelor’s or Master’s degree in Computer Science or related field from an accredited college or university.
-
-The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is:
-
-**Primary Location | Pay Range:**
-
-San Jose, California | ($129,500 - $152,000 Annually)
-
-Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable.
-
-Visa Sponsorship through PayPal is not available for this position now or any time in the future.
-
-**Subsidiary:**
-
-PayPal
-
-**Travel Percent:**
-
-0
-
-PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us.
-
-For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations.
-
-**Our Benefits:**
-
-At PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health.
-
-**Who We Are:**
-
-  
-
-**Commitment to Diversity and Inclusion**
-
-PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacq</description>
         <pubDate>2026-12-03</pubDate>
     </item>
     
@@ -864,333 +1008,10 @@ ServiceNow is an equal opportunity employer. All qualified applicants will recei
     </item>
     
     <item>
-        <title>Senior Machine Learning Engineer – Ads Signals Intelligence &amp; Information Retrieval - Apple</title>
-        <link>https://www.indeed.com/viewjob?jk=b28026043c40bad4</link>
-        <description>Summary
-  
-  
-At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses! Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, and MLS Season Pass. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes—from small app developers to big, global brands. Because when advertising is done right, it benefits everyone!
-  
-  
-Description
-  
-  
-Apple’s Ads Signals Intelligence team is seeking a hands-on and experienced Machine Learning Engineer to develop the next generation of ML-driven signal platforms that power retrieval, prediction, and relevance across Apple’s advertising ecosystem—including the App Store and Apple News. This role focuses on building content understanding systems and large-scale infrastructure capable of delivering near real-time signal updates, enabling smarter, privacy-aware decision-making throughout the ad delivery stack. This role focuses on developing rich semantic signals from a variety of sources—including queries, creatives, metadata, and user interactions—to support scalable ad retrieval, creative ranking, and marketplace optimization. You'll work at the forefront of LLM fine-tuning, knowledge graph construction, semantic search, and multimodal representation learning to extract structured intelligence from unstructured data. While ad tech knowledge is a strong bonus, the core of the role is building high-quality, privacy-centric signals that fuel some of Apple’s most advanced machine learning systems. As part of the Ads Signals Intelligence team, you’ll be shaping the foundation of Apple’s ad ranking and relevance systems through world-class signal understanding. You’ll work on problems at the cutting edge of retrieval, multimodal learning, LLMs, and content intelligence—while contributing to Apple’s mission to deliver high-performing, privacy-first advertising experiences at scale.
-  
-  
-Minimum Qualifications  
-  
-  
-
-* 4+ years of experience in machine learning or applied research, with a focus on retrieval, ranking, NLP, or content understanding
-* Deep understanding of information retrieval, semantic search, and query-document matching
-* Strong hands-on experience with LLM fine-tuning, knowledge graph construction, and entity-centric modeling
-* Experience working with multimodal models, including text, vision, metadata, or audio-based representations
-* Proficiency in Python, and experience with one or more of ML frameworks like PyTorch, TensorFlow
-* Background in statistical modeling, optimization, and ML theory
-* Exposure to ad tech domains such as auction modeling, targeting, attribution, or creative optimization is a plus
-* Demonstrated ability to deliver high-impact ML solutions in production environments
-* Master's in Computer Science, Machine Learning, Information Retrieval, NLP, or a related field.
-
-  
-  
-  
-Preferred Qualifications  
-  
-  
-
-* PhD in Computer Science, Machine Learning, Information Retrieval, NLP, or a related field.
-
-  
-  
-  
-At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $184,700 and $277,600, and your base pay will depend on your skills, qualifications, experience, and location.  
-  
-Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
-  
-Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.  
-  
-  
-
-Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics. Learn more about your EEO rights as an applicant
-
-  
-  
-  
-
-At Apple, we believe accessibility is a fundamental human right. You’ll find that idea reflected in everything here — in our culture, our benefits and our digital tools. By welcoming as many perspectives as possible, we help you build a career where you feel like you belong.  
-  
-Learn about accessibility in Apple’s workplace  
-  
-Learn about reasonable accommodations for job applicants
-
-  
-  
-  
-
-Apple accepts applications to this posting on an ongoing basis.</description>
-        <pubDate>2026-12-01</pubDate>
-    </item>
-    
-    <item>
-        <title>Staff Machine Learning Engineer – Ads Signals Intelligence &amp; Information Retrieval - Apple</title>
-        <link>https://www.indeed.com/viewjob?jk=454b2b191d64d998</link>
-        <description>Summary
-  
-  
-At Apple, we focus deeply on our customers’ experience. Apple Ads brings this same approach to advertising, helping people find exactly what they’re looking for and helping advertisers grow their businesses! Our technology powers ads and sponsorships across Apple Services, including the App Store, Apple News, and MLS Season Pass. Everything we do is designed for trust, connection, and impact: We respect user privacy, integrate advertising thoughtfully into the experience, and deliver value for advertisers of all sizes—from small app developers to big, global brands. Because when advertising is done right, it benefits everyone!
-  
-  
-Description
-  
-  
-Apple’s Ads Signals Intelligence team is seeking a hands-on and experienced Machine Learning Engineer to develop the next generation of ML-driven signal platforms that power retrieval, prediction, and relevance across Apple’s advertising ecosystem—including the App Store and Apple News. This role focuses on building content understanding systems and large-scale infrastructure capable of delivering near real-time signal updates, enabling smarter, privacy-aware decision-making throughout the ad delivery stack. This role focuses on developing rich semantic signals from a variety of sources—including queries, creatives, metadata, and user interactions—to support scalable ad retrieval, creative ranking, and marketplace optimization. You'll work at the forefront of LLM fine-tuning, knowledge graph construction, semantic search, and multimodal representation learning to extract structured intelligence from unstructured data. While ad tech knowledge is a strong bonus, the core of the role is building high-quality, privacy-centric signals that fuel some of Apple’s most advanced machine learning systems. As part of the Ads Signals Intelligence team, you’ll be shaping the foundation of Apple’s ad ranking and relevance systems through world-class signal understanding. You’ll work on problems at the cutting edge of retrieval, multimodal learning, LLMs, and content intelligence—while contributing to Apple’s mission to deliver high-performing, privacy-first advertising experiences at scale.
-  
-  
-Minimum Qualifications  
-  
-  
-
-* 8+ years of experience in machine learning or applied research, with a focus on retrieval, ranking, NLP, or content understanding
-* Deep understanding of information retrieval, semantic search, and query-document matching
-* Strong hands-on experience with LLM fine-tuning, knowledge graph construction, and entity-centric modeling
-* Experience working with multimodal models, including text, vision, metadata, or audio-based representations
-* Proficiency in Python, and experience with one or more of ML frameworks like PyTorch, TensorFlow
-* Background in statistical modeling, optimization, and ML theory
-* Exposure to ad tech domains such as auction modeling, targeting, attribution, or creative optimization is a plus
-* Demonstrated ability to deliver high-impact ML solutions in production environments
-* Master's in Computer Science, Machine Learning, Information Retrieval, NLP, or a related field.
-
-  
-  
-  
-Preferred Qualifications  
-  
-  
-
-* PhD in Computer Science, Machine Learning, Information Retrieval, NLP, or a related field.
-
-  
-  
-  
-At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $216,200 and $324,800, and your base pay will depend on your skills, qualifications, experience, and location.  
-  
-Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
-  
-Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.  
-  
-  
-
-Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics. Learn more about your EEO rights as an applicant
-
-  
-  
-  
-
-At Apple, we believe accessibility is a fundamental human right. You’ll find that idea reflected in everything here — in our culture, our benefits and our digital tools. By welcoming as many perspectives as possible, we help you build a career where you feel like you belong.  
-  
-Learn about accessibility in Apple’s workplace  
-  
-Learn about reasonable accommodations for job applicants
-
-  
-  
-  
-
-Apple accepts applications to this posting on an ongoing basis.</description>
-        <pubDate>2026-12-01</pubDate>
-    </item>
-    
-    <item>
-        <title>Machine Learning Engineer- Gen AI - Apple</title>
-        <link>https://www.indeed.com/viewjob?jk=71ce2dfea95c1afa</link>
-        <description>Summary
-  
-  
-At Apple, new ideas have a way of becoming extraordinary products, services, and customer experiences very quickly. Bring passion and dedication to your job and there's no telling what you could accomplish. At Apple we don’t just create products — we build the kind of wonder that’s revolutionized entire industries. It’s the diversity of our people and their ideas that inspires the innovation that runs through everything we do, from amazing technology to industry-leading environmental efforts. Join Apple Product Operations and help us leave the world better than we found it!
-  
-  
-Description
-  
-  
-We are looking for a hands-on Machine Learning Engineer to help develop and scale enterprise AI capabilities, with a focus on Generative AI applications, intelligent agents, and machine learning solutions. In this role, you will work at the intersection of AI innovation, software engineering, and enterprise technology, translating emerging AI technologies and business opportunities into practical, production-ready solutions. You will collaborate closely with manufacturing, engineering, and operation teams to integrate AI capabilities into enterprise workflows, enabling intelligent automation, improving engineering productivity, and supporting smarter, data-driven decision-making. This is an opportunity to work on impactful AI initiatives, explore emerging technologies, and help shape how AI is adopted across the enterprise.
-  
-  
-Minimum Qualifications  
-  
-  
-
-* 3+ years experience in GenAI applications, machine learning algorithms, software engineering, and data mining models with an emphasis on large language models (LLM) or large multimodal models (LMM).
-* Masters in Artificial intelligence, Machine Learning, Computer Science, Statistics, Operations Research, Physics, Mechanical Engineering, Electrical Engineering or related field.
-
-  
-  
-  
-Preferred Qualifications  
-  
-  
-
-* Proven experience in GenAI application building with agents and agentic workflows. Experience with LLM and LMM development and fine-tuning is a major plus.
-* Proficiency in using cutting-edge GenAI tools, i.e. Claude Code, Roo Code, etc.
-* Familiarity with distributed computing, cloud infrastructure, and orchestration tools, such as Kubernetes, Apache Airflow (DAG), Docker, Conductor, Ray for LLM training and inference at scale is a plus.
-* Hands-on experience with LangChain and LlamaIndex, enabling RAG applications and LLM orchestration.
-* Ability to meaningfully present results of analyses in a clear and impactful manner, breaking down complex ML/LLM concepts for non-technical audiences.
-* Experience applying ML techniques in manufacturing, testing, or hardware optimization is a major plus.
-* Proven experience in leading and mentoring teams is a plus.
-
-  
-  
-  
-At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $150,400 and $225,300, and your base pay will depend on your skills, qualifications, experience, and location.  
-  
-Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
-  
-Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.  
-  
-  
-
-Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics. Learn more about your EEO rights as an applicant
-
-  
-  
-  
-
-At Apple, we believe accessibility is a fundamental human right. You’ll find that idea reflected in everything here — in our culture, our benefits and our digital tools. By welcoming as many perspectives as possible, we help you build a career where you feel like you belong.  
-  
-Learn about accessibility in Apple’s workplace  
-  
-Learn about reasonable accommodations for job applicants
-
-  
-  
-  
-
-Apple accepts applications to this posting on an ongoing basis.</description>
-        <pubDate>2026-12-01</pubDate>
-    </item>
-    
-    <item>
-        <title>Staff Machine Learning Engineer - AI Cloud - Rippling</title>
-        <link>https://www.indeed.com/viewjob?jk=3de3b3bf7b9af6c8</link>
-        <description>**About Rippling**
-------------------
-
-Rippling gives businesses one place to run HR, IT, and Finance. It brings together all of the workforce systems that are normally scattered across a company, like payroll, expenses, benefits, and computers. For the first time ever, you can manage and automate every part of the employee lifecycle in a single system.
-
-Take onboarding, for example. With Rippling, you can hire a new employee anywhere in the world and set up their payroll, corporate card, computer, benefits, and even third-party apps like Slack and Microsoft 365—all within 90 seconds.
-
-Based in San Francisco, CA, Rippling has raised $1.4B+ from the world’s top investors—including Kleiner Perkins, Founders Fund, Sequoia, Greenoaks, and Bedrock—and was named one of America's best startup employers by Forbes.
-
-We prioritize candidate safety. Please be aware that all official communication will only be sent from @Rippling.com addresses.
-
-**About the role**
-------------------
-
-At Rippling, we are not just building AI features, we are building an autonomous operating system for work. We are investing heavily in the next generation of enterprise AI: intelligent background automation, systems that monitor and improve themselves, and a custom intelligence layer built on Rippling's unique data and workflows.  
-  
-The opportunity is to push the boundaries of what machine learning can do in the enterprise through purpose-built ML systems that learn from Rippling's proprietary data graph to deliver compounding intelligence across every product surface.  
-  
-You will be joining the team that recently launched Rippling AI, the fastest-growing product in Rippling's history. The models and ML systems you build will be the intelligence powering every AI surface at Rippling.  
-  
-As a Staff Machine Learning Engineer, you will own the end-to-end ML lifecycle: problem formulation, data strategy, model development, evaluation, and production deployment. You will lead technical direction for ML initiatives across the AI org and drive the science that makes Rippling's agents reliable, accurate, and continuously improving. This is a deeply hands-on role.
-
-**What you will do**
---------------------
-
-* Own the end-to-end machine learning lifecycle for high-impact AI initiatives
-* Design and implement novel ML architectures (fine-tuned LLMs, RAG, reward models, multi-agent orchestration) tailored to Rippling's enterprise domain
-* Build robust evaluation and experimentation infrastructure: offline benchmarks, A/B testing, and continuous monitoring of model quality Develop training pipelines and data flywheels that leverage Rippling's structured data graph
-* Lead research-to-production efforts: identify where frontier techniques (RLHF, distillation, structured decoding, tool-use training) unlock step-function improvements
-* Design self-improving systems: feedback loops, active learning, and automated retraining pipelines
-* Partner closely with Product and Platform teams
-* Mentor engineers across the org on ML best practices
-* Track the frontier of ML research and translate breakthroughs into production systems
-
-**What you will need**
-----------------------
-
-* 8+ years of software engineering experience with 5+ years focused on ML, shipping ML systems to production at scale
-* Deep expertise in modern ML: LLMs, transformer architectures, fine-tuning, RLHF, RAG
-* Strong fundamentals in classical ML and statistics
-* Hands-on proficiency with ML frameworks (PyTorch, JAX) and production ML infrastructure
-* Experience building evaluation systems for generative AI
-* Proven ability to lead complex, cross-functional technical initiatives
-* Strong product instincts
-* Clear, precise communication to diverse audiences
-* Comfort with ambiguity and high velocity
-* Publications in top ML venues (NeurIPS, ICML, ACL, EMNLP) are a plus
-* Experience with enterprise data or knowledge graphs is a plus
-
-**Additional Information**
---------------------------
-
-Rippling is an equal opportunity employer. We are committed to building a diverse and inclusive workforce and do not discriminate based on race, religion, color, national origin, ancestry, physical disability, mental disability, medical condition, genetic information, marital status, sex, gender, gender identity, gender expression, age, sexual orientation, veteran or military status, or any other legally protected characteristics, Rippling is committed to providing reasonable accommodations for candidates with disabilities who need assistance during the hiring process. To request a reasonable accommodation, please email accommodations@rippling.com
-
-Rippling highly values having employees working in-office to foster a collaborative work environment and company culture. For office-based employees (employees who live within a defined radius of a Rippling office), Rippling considers working in the office, at least three days a week under current policy, to be an essential function of the employee's role.
-
-This role will receive a competitive salary + benefits + equity. The salary for US-based employees will be aligned with one of the ranges below based on location; see which tier applies to your location here.
-
-A variety of factors are considered when determining someone’s compensation–including a candidate’s professional background, experience, and location. Final offer amounts may vary from the amounts listed below.
-
- **The pay range for this role is:**  
-198,000 - 330,000 USD per year(US San Francisco Bay Area)  
-198,000 - 330,000 USD per year(US Tier 1)</description>
-        <pubDate>2026-12-01</pubDate>
-    </item>
-    
-    <item>
-        <title>Staff Machine Learning Engineer, New Ventures - Socure</title>
-        <link>https://www.indeed.com/viewjob?jk=b0276cabdf866af6</link>
-        <description>**Why Socure?**
----------------
-
-Socure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day.
-
-We hire people who want that level of responsibility. People who move fast, think critically, act like owners, and care deeply about solving customer problems with precision. If you want predictability or narrow scope, this won’t be your place. If you want to help build the future of identity with a team that holds a high bar for itself — keep reading.
-
-**About the Job**
-=================
-
-Build the models that decide who's real. Every day, Socure helps businesses decide whether to trust the person on the other side of a screen. Our investigation agents get better when the models behind them learn from every resolved case.
-
-As a Staff Machine Learning Engineer on the New Ventures Agentic Investigation bet, you will build and own the models that power investigation agents in RiskOS\_Agents. You will work cross-functionally with AI engineering, RiskOS, Product, and data science.
-
-**What You Will Do**
-====================
-
-* Own the modeling strategy for case triage, evidence ranking, and outcome recommendation.
-* Train, fine-tune, and evaluate models that learn from resolved cases and analyst feedback.
-* Build the evaluation framework that tells us when a model or agent is ready for customers.
-* Take models from prototype to real-time production, with monitoring for drift and quality.
-* Mentor engineers and set the standard for ML practice on the team.
-* Willing to come into our tech hubs in SF, NYC or Seattle twice a week.
-
-**What You Will Bring**
-=======================
-
-* Bachelor's or Master's degree in Computer Science, Data Engineering, or related field
-* 8+ years of experience building ML systems in production
-* Strong Python and ML fundamentals, with depth in LLMs, ranking, or classification
-* Experience with evaluation design, feature pipelines, and model monitoring
-* Background in fraud, risk, or compliance data is a plus
-* A record of technical leadership across teams
-
-**What This Job is Not**
-========================
-
-* Not a notebook-only role. Your models run in production.
-* Not a maintenance role. You are building a new product line.
-* Not a role that stops at accuracy. Explainability and auditability are part of the job.
-
-*Socure is an equal opportunity employer that values diversity in all its forms within our company. We do not discriminate based on race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.*  
-*If you need an accommodation during any stage of the application or hiring process—including interview or onboarding support—please reach out to your Socure recruiting partner directly.*
-
-**Follow Us!**
-
-YouTube | LinkedIn | X (Twitter) | Facebook
-
-Compensation Range: $220K - $260K</description>
-        <pubDate>2026-12-01</pubDate>
+        <title>Principal Applied Scientist, Supply Tech - Advertising - Amazon Science</title>
+        <link>https://www.linkedin.com/jobs/view/4497487507</link>
+        <description>None</description>
+        <pubDate>2026-12-08</pubDate>
     </item>
     
     <item>
@@ -1203,7 +1024,70 @@ Compensation Range: $220K - $260K</description>
     <item>
         <title>Principal Applied Scientist, Prime Video Personalization &amp; Discovery - Amazon</title>
         <link>https://www.linkedin.com/jobs/view/4455900717</link>
-        <description>None</description>
+        <description>**Description**
+Are you interested in shaping the future of entertainment through cutting-edge AI? Prime Video’s technology teams are redefining the digital video experience at scale.
+  
+  
+As a Principal Applied Scientist at Prime Video, you will be a technical and strategic leader responsible for inventing, developing, and deploying groundbreaking AI solutions that power personalized, relevant, and delightful experiences for millions of global customers. You will help shape the vision and direction of key ML systems that support Prime Video’s mission to deliver AI-powered customer experiences.
+  
+  
+This role demands a unique blend of deep technical expertise in machine learning and recommendation systems, industry leadership, and strong collaboration skills. You will guide the development of high-impact systems end-to-end - leading innovation from foundational research through production deployment - while mentoring scientists and influencing product and engineering roadmaps.
+  
+  
+We are looking for a thought leader who brings a strong track record of delivering ML innovations at scale, along with the curiosity and drive to push boundaries. This is a rare opportunity to drive meaningful impact at one of the largest streaming services in the world.
+  
+  
+Key job responsibilities
+  
+  
+
+* Invent, prototype, and productionize large-scale AI solutions across Prime Video’s personalization and discovery ecosystem using deep learning, generative AI, reinforcement learning, and optimization techniques;
+* Provide technical leadership and influence product vision by collaborating closely with engineers, product managers, and senior stakeholders;
+* Design and lead high-impact A/B tests and data analyses to validate hypotheses and guide product direction;
+* Drive technical bar-raising across science and engineering teams through mentorship, design reviews, and collaboration;
+* Stay ahead of industry trends and emerging research; leverage them to evolve long-term strategy and architecture;
+* Publish impactful research internally and externally (e.g. top-tier conferences and journals).
+
+**About The Team**
+Prime Video Personalization and Discovery (PVPD) is dedicated to creating a highly personalized content discovery experience that not only delights our customers but also drives both short-and long-term business goals. Our scope includes personalized recommendations, search, marketing, and the advanced machine learning technology and infrastructure that underpins these experiences. Our mission is to automate and enhance customer engagement through personalization, using ML and Generative AI.
+  
+  
+**Basic Qualifications**
+
+* PhD (or Master’s with 10+ years of applied experience) in machine learning, computer science, statistics, or a related field
+* 8+ years experience designing, building, and deploying ML models for real-world business applications at scale
+* Proven leadership in driving cross-functional ML/AI initiatives from ideation through production
+* in Python, Java, or C++, and experience with ML frameworks (e.g., TensorFlow, PyTorch)
+* Deep expertise in recommendation systems, search relevance, or large-scale personalization systems
+
+**Preferred Qualifications**
+
+* Strong publication record in top-tier conferences (e.g. NeurIPS, ICML, KDD, RecSys, SIGIR)
+* Experience with large-scale distributed systems (e.g. Hadoop, Spark)
+* Demonstrated ability to influence technical roadmaps and mentor other scientists and engineers
+* Experience defining and delivering strategic AI vision for consumer-facing products
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+  
+  
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+  
+  
+The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+  
+  
+USA, CA, Sunnyvale - 228,700.00 - 309,400.00 USD annually
+  
+  
+  
+**Company**
+- Amazon.com Services LLC
+  
+  
+Job ID: A10389713</description>
         <pubDate>2026-12-05</pubDate>
     </item>
     
@@ -1217,6 +1101,155 @@ Compensation Range: $220K - $260K</description>
     <item>
         <title>Principal Applied Scientist, Search &amp; Assistant, Prime Video Personalization and Discovery - Prime Video &amp; Amazon MGM Studios</title>
         <link>https://www.linkedin.com/jobs/view/4491065892</link>
+        <description>**Description**
+Are you interested in shaping the future of entertainment through cutting-edge AI? Prime Video’s technology teams are redefining the digital video experience at scale.
+  
+  
+As a Principal Applied Scientist at Prime Video, you will be a technical and strategic leader responsible for inventing, developing, and deploying groundbreaking AI solutions that power personalized, relevant, and delightful experiences for hundreds of millions of global customers. You will help shape the vision and direction of key ML systems that support Prime Video’s mission to deliver AI-powered customer experiences.
+  
+  
+Prime Video is a fast-growing business with new customer problems emerging every day, and this is the moment to rethink how customers find what they love. We recently launched a new search stack built on LLMs and generative retrieval, and we are now moving from traditional recommender systems to experiences powered by foundation models. You will join a research-driven team that is building and publishing at the same time. This year our scientists submitted work to SIGIR, RecSys, ICLR, CIKM, and ACL, and we host summer interns who work on these problems with us.
+  
+  
+Key job responsibilities
+  
+  
+
+* Lead the strategy for applying foundation models and LLMs across Prime Video search and discovery, evolving the current systems rather than rebuilding them
+* Advance LLM-based and generative retrieval approaches across search and discovery
+* Make LLM-powered experiences more efficient and scalable through model fine-tuning, distillation, and inference optimization, and right-size each solution to the problem
+* Invent, prototype, and productionize large-scale AI solutions using deep learning, generative AI, reinforcement learning, and optimization techniques
+* Explore and deliver agentic workflows and Gen AI customer experiences, including through model fine-tuning approaches
+* Provide technical leadership and influence product vision by partnering closely with engineers, product managers, and senior stakeholders
+* Design and lead high-impact A/B tests and data analyses that validate hypotheses and guide product direction
+* Raise the technical bar across science and engineering through mentorship (including of interns), design reviews, and collaboration
+* Publish impactful research internally and externally at top-tier venues such as SIGIR, RecSys, ACL, and similar conferences
+
+A day in the life
+  
+  
+In your first year, you will lead how LLMs power the search and discovery experience across Prime Video. You won’t be starting from scratch. You will grow and evolve systems that are already in production, making them smarter, faster, and more efficient. You will decide where a large model adds real customer value and where a leaner approach, such as distillation, fine-tuning, or smaller models, is the better choice. Your work will be highly visible to senior leadership and will directly shape how millions of customers discover content.
+  
+  
+**About The Team**
+Prime Video Personalization and Discovery (PVPD) is dedicated to creating a highly personalized content discovery experience that not only delights our customers but also drives both short-and long-term business goals. Our scope includes personalized recommendations, search, marketing, and the advanced machine learning technology and infrastructure that underpins these experiences. Our mission is to automate and enhance customer engagement through personalization, using ML and Generative AI.
+  
+  
+**Basic Qualifications**
+
+* 5+ years of hands-on work in predictive modeling and analysis experience
+* PhD in Electrical Engineering, Computer Science, Mathematics, or a related technical field
+* Experience working in predictive modeling and analysis
+* Experience distilling informal customer requirements into problem definitions, dealing with ambiguity and competing objectives
+* Experience programming in Java, C++, Python or related language
+* Experience with leading experienced scientists as well as having a record of developing junior members from academia or industry to a career track in a business environment
+
+**Preferred Qualifications**
+
+* 10+ years of relevant work in industry or academia experience
+* Knowledge of problem solving, algorithm design and complexity analysis
+* Experience creating novel algorithms and advancing the state of the art
+* Have peer-reviewed scientific contributions in premier journals and conferences
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+  
+  
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+  
+  
+The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+  
+  
+USA, CA, Sunnyvale - 228,700.00 - 309,400.00 USD annually
+  
+  
+USA, NY, New York - 218,800.00 - 295,900.00 USD annually
+  
+  
+USA, WA, SEATTLE - 198,900.00 - 269,000.00 USD annually
+  
+  
+  
+**Company**
+- Amazon.com Services LLC
+  
+  
+Job ID: A10403045</description>
+        <pubDate>2026-12-05</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Machine Learning Engineer, Content Ranking Foundation, Level 6 - Snap Inc.</title>
+        <link>https://www.linkedin.com/jobs/view/4498831671</link>
+        <description>None</description>
+        <pubDate>2026-12-05</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Machine Learning Engineer - Uber</title>
+        <link>https://www.linkedin.com/jobs/view/4483314548</link>
+        <description>**About The Role**
+Uber Marketplace is at the heart of Uber’s business, with Rider Pricing playing a critical role by setting prices and targeting promotions for Uber riders. Our team’s mission is to drive revenue growth, ridership growth and Uber’s profitability through advanced machine learning and data science. We build reliable, scalable platforms that optimize rider pricing in both real-time and offline systems, including baseline trip pricing and targeted discounts.
+  
+  
+The Rider Pricing team is a fast-moving, high-opportunity space where you’ll have the chance to make a significant impact on the business. On this team, your work will affect over 95% of Uber’s mobility business revenue. You’ll take ownership of one key pillar of the rider pricing domain and lead the technical direction for improving our pricing algorithms, optimization algorithms and models. You will work across ML, serving, and optimization system components, and set technical direction for modeling best practices across model building, evaluation and deployment.
+  
+  
+In this role, you'll apply advanced machine learning technologies, including deep learning, generative AI for causal modeling, representation learning and personalization, to optimize Uber’s pricing. You will also work with serving infrastructure and product teams to design and evolve the rider pricing systems to support new product and algorithm evolutions and drive Uber’s top-line rider and revenue growth.
+  
+  
+**What You’ll Do**
+
+* Lead a group of SWEs and MLEs working on Uber’s rider pricing to develop and implement new machine learning and optimization techniques powering billions of rides around the world, and helping riders achieve their mobility needs.
+* Improve the performance of models and algorithms powering pricing algorithms and promotion targeting.
+* Own the problem E2E, including working with cross-functional teams to define the product and/or technical roadmap.
+* Mentor more junior team members by role modeling ML best practices. Collaborate with cross-functional teams to ensure alignment and drive Uber’s ridership and revenue growth. Help Uber’s end-users by making mobility options accessible and affordable.
+
+**Basic Qualifications**
+
+* Masters degree in Computer Science, Engineering, Mathematics, or a related field, with 7+ years of full-time engineering experience.
+* Proficiency in one or more programming languages (e.g., C, C++, Java, Python, Go).
+* Experience with machine learning and optimization algorithms.
+
+**Preferred Qualifications**
+
+* PhD in Computer Science, Engineering, Mathematics, or a related field, with 2+ years of full-time engineering experience.
+* Experience solving complex business problems by translating them into machine learning and optimization solutions.
+* Familiarity with large-scale data systems (e.g., Spark, Hive) and experience building production-ready algorithmic systems.
+* Strong background in deep learning, generative AI, causal modeling, and reinforcement learning.
+
+For New York City, NY-based roles: The base salary range for this role is USD $232,000 per year - USD $258,000 per year.
+  
+  
+For San Francisco, CA-based roles: The base salary range for this role is USD $232,000 per year - USD $258,000 per year.
+  
+  
+For Sunnyvale, CA-based roles: The base salary range for this role is USD $232,000 per year - USD $258,000 per year.
+  
+  
+For all US locations, you will be eligible to participate in Uber's bonus program, and may be offered an equity award &amp; other types of comp. All full-time employees are eligible to participate in a 401(k) plan. You will also be eligible for various benefits.
+  
+  
+**Ready to Ride?**
+This isn't the kind of place where you follow a playbook — it's where you help write one. If you're driven by impact, energized by challenge, and ready to shape how the world moves — we'd love to hear from you.
+  
+  
+You may be eligible for bonuses, equity, and other compensation, as well as a range of benefits. Employees working 30 or more hours per week are eligible for Uber benefits programs. This includes comprehensive medical insurance (for you and your eligible dependents) and life and disability insurance. This position is also eligible for a full range of time off options, such as paid time off, sick leave, bereavement leave, voting time off, and local holidays. An equity award and other forms of compensation may be included in the offer. You will also be eligible for various benefits. Explore our benefits.
+  
+  
+Offices remain key to collaboration and Uber's culture. Unless approved for full remote work, employees must work from an Uber office on Tuesdays, Wednesdays, and Thursdays each week. These company-wide anchor days are consistent in-person days designed to strengthen collaboration, engagement, and team connection across Uber.
+  
+  
+Uber is proud to be an Equal Opportunity employer. All qualified applicants will receive consideration for employment without regard to sex, gender identity, sexual orientation, race, color, religion, national origin, disability, protected Veteran status, age, or any other characteristic protected by law. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you have a disability or special need that requires accommodation, please let us know by completing this form.</description>
+        <pubDate>2026-12-05</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Machine Learning Engineer, Content Ranking Foundation, Level 6 - Snap Inc.</title>
+        <link>https://www.linkedin.com/jobs/view/4498849138</link>
         <description>None</description>
         <pubDate>2026-12-05</pubDate>
     </item>
@@ -1229,9 +1262,201 @@ Compensation Range: $220K - $260K</description>
     </item>
     
     <item>
-        <title>Machine Learning Engineer Graduate (Brand Ads) - 2027 Start (PhD) - TikTok</title>
-        <link>https://www.linkedin.com/jobs/view/4497377883</link>
-        <description>None</description>
+        <title>Senior Applied Scientist, AWS Elemental - Amazon Web Services (AWS)</title>
+        <link>https://www.linkedin.com/jobs/view/4498298598</link>
+        <description>**Description**
+AWS Elemental builds media services used by broadcasters, streaming platforms, and sports leagues to prepare, process, deliver, and monetize video. Elemental Inference is the applied machine learning team within that organization. We develop models that understand and transform live and file-based video, producing capabilities such as intelligent reframing, highlight detection, video enhancement, and contextual metadata for advertising and content discovery. Our work reaches customers through the same media workflows that carry major live events, always-on channels, and large on-demand libraries.
+  
+  
+As a Senior Applied Scientist, you will develop new machine learning approaches and carry the strongest ideas into production. Current work spans multimodal video, audio, and language models; spatial and temporal understanding; active-speaker and point-of-interest detection; scene retrieval; video super-resolution; and learned methods for improving compression. These problems rarely have a single accepted metric or a ready-made dataset. You will help define the task itself, determine what evidence is needed, and build evaluation methods that reflect the experience of people watching and working with the resulting video.
+  
+  
+This role combines applied research with the practical demands of a real-time media service. You will design datasets and objectives, train models at scale, run controlled comparisons, and investigate failures. You will also work closely with engineers to export, optimize, and deploy those models. A result is not finished when it performs well in a notebook. It must preserve its quality after conversion, fit within GPU memory, meet latency and throughput targets, handle the temporal behavior of live video, and operate at a cost customers can sustain.
+  
+  
+You will be a technical leader on the team as well as an individual contributor. The role calls for someone who can take an ambiguous customer problem, separate the scientific questions from the engineering constraints, and lead a team toward a defensible answer. You will review experiments and models, mentor other scientists and engineers, and improve the shared methods the team uses for training and evaluation. Strong judgment matters here. So does the ability to explain a complicated result clearly, including its limitations, to people from several disciplines.
+  
+  
+We welcome candidates with deep experience in computer vision, multimodal learning, video processing, or related areas. Direct media experience is valuable but not required. A scientist who has solved difficult problems in another field, understands how to test ideas rigorously, and wants to learn the video domain can also succeed in this role.
+  
+  
+Key job responsibilities
+  
+  
+Lead the formulation of ambiguous video problems into research plans with clear datasets, objectives, baselines, evaluation protocols, and production acceptance criteria.
+  
+  
+Develop models for multimodal video understanding and generation, spatial and temporal reasoning, detection and tracking, scene retrieval, video enhancement, and learned compression.
+  
+  
+Develop models for multimodal video understanding and description, spatial and temporal reasoning, detection and tracking, scene retrieval, video enhancement, and learned compression.
+  
+  
+Build evaluations that measure the behavior customers will see. Depending on the problem, this may include task accuracy, factual support, temporal localization, retrieval quality, perceptual video quality, rate-distortion performance, or human review.
+  
+  
+Take models from research code to production-ready artifacts. Partner with engineers on model export, reduced-precision inference, quantization, numerical parity, accelerator-specific optimization, and integration with serving systems and video pipelines.
+  
+  
+Balance model quality against latency, throughput, GPU memory, context limits, and operating cost. Diagnose problems across training stability, data quality, precision, compilation, serving, and live temporal behavior.
+  
+  
+Build reusable mechanisms for dataset management, experimentation, model comparison, regression detection, and performance measurement rather than solving each research problem in isolation.
+  
+  
+Review scientific work and production code. Identify weak comparisons, data leakage, unsupported conclusions, untested edge cases, and operational risks before they reach customers.
+  
+  
+Work with product managers, software engineers, and other scientists to make scope and design decisions. Use evidence to resolve disagreement and communicate what is known, what remains uncertain, and what further work is worth doing.
+  
+  
+Mentor scientists and engineers in experimental design, machine learning methods, video evaluation, and production ML practices.
+  
+  
+Contribute applied research through internal technical reports, patents, and publications at appropriate conferences or workshops.
+  
+  
+**About The Team**
+AWS Elemental provides a portfolio of cloud media services built to prepare, process, deliver, and monetize video at global scale. Our technology supports some of the world's largest live broadcasts as well as 24/7 channels and on-demand content. The broader organization brings together expertise in video coding, image processing, distributed systems, advertising, and the operational demands of professional media.
+  
+  
+Elemental Inference applies machine learning across that video pipeline. The team works on video understanding and enhancement, contextual metadata, smart composition, event detection, retrieval, and compression. Some projects use large multimodal models that combine video, audio, and language. Others use specialized temporal or spatial models designed for a narrow task and a strict real-time budget. We choose the approach that fits the customer problem rather than forcing every problem into the same model family.
+  
+  
+Scientists on the team own more than model architecture. They build and govern datasets, develop annotation methods, train on distributed GPU infrastructure, and create evaluations that can reveal where a model succeeds or fails. They compare internal models with external alternatives and track accuracy, perceptual quality, latency, memory use, and cost. When a model is ready to ship, scientists work with engineers to convert it into a verified production artifact and integrate it into the inference service or the underlying video-processing engine.
+  
+  
+**Basic Qualifications**
+
+* PhD, or Master's degree and 6+ years of applied research experience
+* Experience programming in Java, C++, Python or related language
+
+**Preferred Qualifications**
+
+* Experience with modeling tools such as R, scikit-learn, Spark MLLib, MxNet, Tensorflow, numpy, scipy etc.
+* Experience with large scale distributed systems such as Hadoop, Spark etc.
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+  
+  
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified </description>
+        <pubDate>2026-12-04</pubDate>
+    </item>
+    
+    <item>
+        <title>Senior Machine Learning Engineer, Premium Discovery - Scribd, Inc.</title>
+        <link>https://www.linkedin.com/jobs/view/4481623947</link>
+        <description>Scribd, Inc. is on a mission to advance human understanding. Our four products — Scribd®, Slideshare®, Everand™, and Fable — help billions of people across the globe move beyond access and into insight, application, and expertise.
+  
+  
+**Culture at Scribd, Inc.**
+We support a culture where our employees can be real and be bold; where we debate and commit as we embrace plot twists; and where every employee is empowered to take action as we prioritize the customer.
+  
+  
+We believe the best work happens when individual flexibility is balanced with meaningful community connection. Scribd Flex empowers employees to choose the workstyle and location that support their best performance, while committing to intentional in-person moments that strengthen collaboration and culture. Occasional in-person attendance is required for all Scribd, Inc. employees, regardless of location.
+  
+  
+So what are we looking for in new team members? At Scribd, Inc., we hire for “GRIT.” Traditionally defined as the intersection of passion and perseverance toward long-term goals, GRIT reflects the mindset we expect from every employee. For us, it also serves as a practical framework for how we work: setting and achieving Goals, delivering Results within your role, contributing Innovative ideas and solutions, and strengthening the broader Team through collaboration and attitude.
+  
+  
+This posting reflects an approved, open position within the organization.
+  
+  
+**About The Team**
+Premium is the Scribd Inc. pillar behind two reading products: Everand, the audiobook and ebook subscription app, and Fable, the social app where readers track, discuss and discover books. Helping readers find their next book is central to both, so search and recommendations sit at the heart of the products.
+  
+  
+You'll join Premium's new Discovery squad. It's a small, dedicated group of recommendations, search, applied research and ML engineers working full time on discovery for Everand and Fable. The squad works closely with Orion, Scribd's ML platform team. Orion runs the feature store, model registry, embedding-based retrieval and model serving behind discovery across Scribd, Slideshare and Everand.
+  
+  
+**Role Overview**
+We're looking for a Senior Machine Learning Engineer to own recommendations for Fable and grow into the technical lead for Premium recommendations.
+  
+  
+Fable's recommender today is a collaborative-filtering model built in house. It has served readers well, but it has no real-time signals and no learned ranking, and it can't recommend to new or lapsed readers. Your first big project is to move Fable onto Orion, so Fable and Everand share a modern recommendation stack.
+  
+  
+**Key Responsibilities**
+
+* Lead the migration of Fable's recommendations onto Orion, covering data, features, training, serving and experiments, while keeping today's recommendations running.
+* Extend Orion's rankers, feature store and embedding-based retrieval to support Fable, in partnership with the Orion ML platform team.
+* Own the health of Fable's recommendation systems in production: quality, latency, cost and on-call.
+* Bring Fable's social signals (shelves, ratings, reviews, book clubs, reader similarity) into recommendations for both Fable and Everand.
+* Design and analyze A/B tests with product managers and analysts to decide what ships.
+* Act as technical lead for Premium recommendations. Shape the roadmap with product managers, and see work that depends on other teams' systems through to delivery.
+* Raise the bar on engineering practice in the squad through design reviews, code quality and operational readiness.
+
+**Tech you'll work with**
+You'll work across two stacks: Fable's on Google Cloud and Orion's on AWS.
+  
+  
+
+* Fable: Python (FastAPI, Django), PostgreSQL, BigQuery, Kubernetes, Google Cloud including Vertex AI
+* Orion and Everand: Python, Go and gRPC, Ruby on Rails, Databricks and Spark, Airflow, AWS SageMaker, Weaviate for embedding-based retrieval, feature store and model registry
+* Infrastructure: AWS (EKS, ECS, Lambda, SQS, ElastiCache), Datadog, Terraform
+
+**Requirements**
+**Must have**
+
+* 5+ years as a professional ML or software engineer, with a track record of shipping production ML systems.
+* Hands-on experience building and running recommender systems in production, such as collaborative filtering or matrix factorization, two-tower or embedding retrieval, and learned ranking.
+* Experience with large-scale data processing (Spark, Databricks, BigQuery or similar).
+* Experience on at least one major cloud (AWS or GCP), including deploying services on containers (Kubernetes, ECS or similar).
+* Experience designing and analyzing online experiments.
+* A record of leading projects that depend on other teams, and of working directly with product managers.
+* Bachelor's or Master's degree in Computer Science, or equivalent professional experience.
+
+**Nice to have**
+
+* Google Cloud experience, especially Vertex AI and BigQuery.
+* Experience migrating or replacing a production ML system while keeping it running.
+* Social or graph-based recommendations, such as user similarity, follows or groups.
+* Search and semantic retrieval (Elasticsearch, Vertex AI Search, vector databases).
+* Experience on consumer apps for reading, media or social.
+
+At Scribd, Inc. your base pay is one part of your total compensation package and is determined within a range. Our pay ranges are based on the local cost of labor benchmarks for each specific role, level, and geographic location. San Francisco is our highest geographic market in the United States. In the state of California, the reasonably expected salary range is between $170,000 [minimum salary in our lowest geographic market within California] to $265,000 [maximum salary in our highest geographic market within California].
+  
+  
+In the United States, outside of California, the reasonably expected salary range is between $140,000 [minimum salary in our lowest US geographic market outside of California] to $252,000 [maximum salary in our highest US geographic market outside of California].
+  
+  
+In Canada, the reasonably expected salary range is between 179,000 CAD[minimum salary in our lowest geographic market] to 237,500 CAD[maximum salary in our highest geographic market].
+  
+  
+We carefully consider a wide range of factors when determining compensation, including but not limited to experience; job-related skill sets; relevant education or training; and other business and organizational needs. The salary range listed is for the level at which this job has been scoped. In the event that you are considered for a different level, a higher or lower pay range would apply. This position is also eligible for a competitive equity ownership, and a comprehensive and generous benefits package.
+  
+  
+**Working at Scribd, Inc.**
+**Are you currently based in a location where Scribd, Inc. can employ you?**
+Employees must have their
+**primary residence in or near**
+one of the following cities. This includes surrounding metro areas or locations within a typical commuting distance:
+  
+  
+**United States**
+Atlanta | Austin | Boston | Dallas | Denver | Chicago | Houston | Jacksonville | Los Angeles | Miami | New York City | Phoenix | Portland | Sacramento | Salt Lake City | San Diego | San Francisco | Seattle | Washington D.C.
+  
+  
+**Canada**
+Ottawa | Toronto | Vancouver
+  
+  
+**Mexico**
+Mexico City
+  
+  
+**Benefits At Scribd, Inc.**
+
+* Scribd Flex (flexible work model)
+* Comprehensive health, dental, and vision coverage
+* Mental health support and disability coverage
+* Generous paid time off, including vacation, sick time, holidays, winter break, volunteer time, and sabbaticals
+* Paid parental leave and family support benefits
+* Retirement matching and employee equity
+* Learning and development programs and professional growth opportunities
+* Wellness and home office stipends
+* Complimentary access to the Scribd, Inc. suite of products
+* Enterprise access to leadi</description>
         <pubDate>2026-12-04</pubDate>
     </item>
     
@@ -1239,6 +1464,86 @@ Compensation Range: $220K - $260K</description>
         <title>Director, Machine Learning Engineering, Ads Measurement - Pinterest</title>
         <link>https://www.linkedin.com/jobs/view/4473935020</link>
         <description>None</description>
+        <pubDate>2026-12-03</pubDate>
+    </item>
+    
+    <item>
+        <title>Director, Machine Learning Engineering, Ads Measurement - Pinterest</title>
+        <link>https://www.linkedin.com/jobs/view/4473916779</link>
+        <description>**About Pinterest**
+Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.
+  
+  
+Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It’s Possible.
+  
+  
+At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we’re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we’ll explore your foundational skills and how you collaborate with AI.
+  
+  
+Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here.
+  
+  
+We’re looking for a strategic and experienced engineering leader to define the technical direction for Pinterest’s advertiser measurement and signal-quality ecosystem. In this role, you’ll lead managers and senior technical leaders across Interfaces, Ingestion, User Match, and Conversion Quality, driving multi-year investments in machine learning, data platforms, experimentation, privacy, and production reliability. You’ll partner closely with Product, Data Science, Ads Quality, Infrastructure, Privacy, Legal and Sales to translate complex advertiser and business challenges into scalable solutions—and build an inclusive, high-performing organization equipped to deliver measurable impact at scale.
+  
+  
+**What You’ll Do**
+
+* Define technical strategy and investment priorities across Interfaces, Ingestion, User Match, and Conversion Quality.
+* Lead managers and senior technical leaders through a portfolio of multi-year ML and data-platform investments.
+* Partner with Product, Data Science, Ads Quality, Ads Infra, Core, Privacy, Legal, Sales, and Customer Operations.
+* Translate advertiser and business problems into scalable ML, data, and platform solutions.
+* Raise the bar for experimentation, causal measurement, model quality, reliability, privacy, and production operations.
+* Create mechanisms for cross-team design reviews, shared metrics, dependency management, and launch governance.
+* Communicate strategy, trade-offs, risks, and outcomes clearly to executives and cross-functional stakeholders.
+* Recruit, retain, and develop a high-performing, inclusive organization.
+
+**What We’re Looking For**
+  
+  
+
+* 10+ years of experience in leading an engineering organization through managers and senior technical leaders with a strong background ads measurement, identity, signals and large-scale data processing.
+* Demonstrated ability to define and execute technical strategy across multiple teams.
+* Experience operating systems with demanding scale, reliability, privacy, and data-quality requirements.
+* Track record of improving organizational execution, developing leaders, and creating distributed ownership.
+* Exceptional analytical thinking and ability to move from ambiguous business problems to measurable technical outcomes.
+* Strong executive communication and cross-functional influence.
+* Exceptional analytical thinking and ability to move from ambiguous business problems to measurable technical outcomes.
+* Strong executive communication and cross-functional influence.
+* Bachelor’s degree in a relevant field such as computer science, statistics, machine learning, or equivalent experience.
+* Nice-to-have experience:
+
++ Experience leading through major privacy, browser, platform, or signal-availability changes.
++ Ads optimization, or privacy-enhancing technologies.
++ Probabilistic matching, graph systems, anomaly detection, event-quality modeling, or confidence scoring.
++ ML platforms, real-time or streaming systems, large-scale experimentation, and model governance.
++ Experience applying AI or agentic systems to developer productivity, advertiser troubleshooting, or data-quality operations.
+
+**Relocation Statement**
+:
+  
+  
+
+* This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model.
+
+**In-Office Requirement Statement**
+
+* We recognize that the ideal environment for work is situational and may differ across departments. What this looks like day-to-day can vary based on the needs of each organization or role.
+
+At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.
+  
+  
+*Information regarding the culture at Pinterest and benefits available for this position can be found here.*
+US based applicants only
+  
+  
+$314,580—$550,515 USD
+  
+  
+**Our Commitment To Inclusion**
+Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete this form for support.
+  
+  
+*By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire.*</description>
         <pubDate>2026-12-03</pubDate>
     </item>
     
