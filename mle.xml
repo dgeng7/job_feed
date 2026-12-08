@@ -6,6 +6,57 @@
     <description>jobs</description>
     
     <item>
+        <title>Machine Learning Engineer III, Performance - Google</title>
+        <link>https://www.indeed.com/viewjob?jk=e460eaa08f79f7b3</link>
+        <description>In most instances, this position requires in-person interviews as part of the hiring process.
+
+### **Minimum qualifications:**
+
+* Bachelor’s degree or equivalent practical experience.
+* 2 years of experience with software development in one or more programming languages.
+* 2 years of experience with performance, large-scale systems data analysis, visualization tools, or debugging.
+* 2 years of experience with computer architecture, performance analysis, and performance modeling.
+
+  
+
+### **Preferred qualifications:**
+
+* Master's degree or PhD in Computer Science or related technical fields.
+* Experience in large language models and simulation.
+* Experience utilizing AI productivity tools to streamline individual, business or development workflows.
+
+**About the job**
+-----------------
+
+Google's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distributed computing, large-scale system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs with opportunities to switch teams and projects as you and our fast-paced business grow and evolve. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward.
+
+MARC (ML Architecture Co-Design) team drives TPU adoption and engaged differentiation by ensuring real-world ML software has a high-confidence path to maximum performance.
+  
+  
+We take a holistic, end-to-end approach to system performance—spanning hardware accelerators, software stacks, and complex workload orchestration—to deliver impact across 1P and 3P ecosystems.
+
+  
+Google Cloud accelerates every organization’s ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google’s cutting-edge technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.
+  
+  
+US: $147000 - $210000 (USD) + 15% bonus target + equity + benefits  
+  
+Learn more about benefits at Google.
+
+**Responsibilities**
+--------------------
+
+* Explore and define future machine learning (ML) accelerator system and chip architecture with objective and data-driven ground truth.
+* Enable the peak performance of future ML systems with full stack ML hardware-software (HW-SW) co-design.
+* Optimize critical path code to reduce latency and CPU consumption across distributed services.
+* Develop automated performance testing frameworks to detect regressions early in the deployment pipeline.
+* Configure system-level parameters and kernel settings to maximize hardware efficiency and network throughput.
+
+Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form.</description>
+        <pubDate>2026-12-07</pubDate>
+    </item>
+    
+    <item>
         <title>Senior Staff Machine Learning Engineer - Marketplace Optimization, Apple Ads - Apple</title>
         <link>https://www.indeed.com/viewjob?jk=8ecd38fe6bdb587c</link>
         <description>Summary
@@ -1019,83 +1070,6 @@ Apple accepts applications to this posting on an ongoing basis.</description>
     </item>
     
     <item>
-        <title>Machine Learning Engineer, Applied AI - Whatnot</title>
-        <link>https://www.indeed.com/viewjob?jk=9b865a9bd3a6ffab</link>
-        <description>**Join the Future of Commerce with Whatnot!**
----------------------------------------------
-
-Whatnot is the largest live shopping platform in North America and Europe to buy, sell, and discover the things you love. Whether it's trading cards, fashion, electronics, or live plants, our sellers are building real businesses across hundreds of categories. We're building live commerce at a scale that's never been done in the West, and there's no playbook to copy. The people here are shaping how an entirely new industry develops.
-
-As a remote co-located team, we're inspired by our values and anchored in hubs across the US, UK, Ireland, Poland, Germany, and Australia. We move fast, stay close to our users, and focus on the work that drives the most impact.
-
-We're one of the fastest growing marketplaces and were recently named the #1 Best Startup Employer in America by Forbes. Check out the latest Whatnot updates on our news and engineering blogs and join us as we enable anyone to turn their passion into a business and bring people together through commerce.
-
-**Role**
---------
-
-* Join Applied AI, Whatnot's central machine learning team, to build and ship the models that decide what each buyer sees across our feeds, search and notifications.
-* Build the foundational models that understand Whatnot’s users, livestreams and marketplace dynamics.
-* Take your work from research idea to production. Validating experiments as you go and working with partner teams to productionize.
-* Work in one or more of four areas, based on your strengths and where the impact is: content understanding, user understanding, retrieval, and ranking.
-* Partner with our ML Platform team on training, serving and features for the models you ship
-
-Team members in this role are required to be within commuting distance of one of our US hubs. New York City is preferred.
-
-**You**
--------
-
-Curious about who thrives at Whatnot? We’ve found that embodying a low ego, growth mindset, and high-impact drive goes a long way here. As our next Machine Learning Engineer you should have:
-
-* 3+ years of industry experience building ML models and shipping them to production, or a PhD in a related field plus 1+ years in industry
-* Hands-on experience in at least one of: recommendation systems, search and retrieval, representation learning (text, image or video encoders), or sequence modeling
-* Experience analyzing A/B tests for models you built, and an understanding of why offline metrics and online results can disagree
-* Strong proficiency in Python and PyTorch, working SQL, and experience training models on large datasets with GPUs
-* Daily use of coding agents, and the ability to run several experiments in parallel
-* Clear written and verbal communication, and experience working with partner engineering teams
-* Preferred Qualifications:
-
-  + Experience at a two-sided marketplace, an ads system, or a live or short-video product
-  + Experience with transformer-based recommenders, two-tower retrieval, or multimodal encoders
-  + Familiarity with off-policy evaluation or causal inference
-  + Publications or open-source work in recommender systems or representation learning
-
-**Compensation**
-----------------
-
-The salary range may be inclusive of several levels that would be applicable to the position. Final salary will be based on a number of factors including, level, relevant prior experience, skills, and expertise. This range is only inclusive of base salary, not benefits (more details below) or equity.
-
-**Benefits**
-------------
-
-* Flexible Time off Policy and Company-wide Holidays (including a spring and winter break)
-* Health Insurance options including Medical, Dental, Vision
-* Work From Home Support
-
-  + Home office setup allowance
-  + Monthly allowance for cell phone and internet
-* Care benefits
-
-  + Monthly allowance for wellness
-  + Annual allowance towards Childcare
-  + Lifetime benefit for family planning, such as adoption or fertility expenses
-* Retirement; 401k offering for Traditional and Roth accounts in the US (employer match up to 4% of base salary) and Pension plans internationally
-* Monthly allowance to dogfood the app
-* Parental Leave
-
-  + 16 weeks of paid parental leave + one month gradual return to work \*company leave allowances run concurrently with country leave requirements which take precedence.
-
-**Please note: Whatnot will only contact you through official @whatnot.com email addresses. If you see an email impersonating a Whatnot recruiter, please disregard and report it as spam.**
-
-**EOE**
--------
-
-Whatnot is proud to be an Equal Opportunity Employer. We value diversity, and we do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, parental status, disability status, or any other status protected by local law. We believe that our work is better and our company culture is improved when we encourage, support, and respect the different skills and experiences represented within our workforce.
-
-Compensation Range: $180K - $200K</description>
-        <pubDate>2026-12-01</pubDate>
-    </item>
-    
-    <item>
         <title>Staff Machine Learning Engineer - AI Cloud - Rippling</title>
         <link>https://www.indeed.com/viewjob?jk=3de3b3bf7b9af6c8</link>
         <description>**About Rippling**
@@ -1222,157 +1196,14 @@ Compensation Range: $220K - $260K</description>
     <item>
         <title>Staff Machine Learning Engineer, Retrieval &amp; Targeting - Reddit, Inc.</title>
         <link>https://www.linkedin.com/jobs/view/4483306246</link>
-        <description>Reddit is a community of communities. It's built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet's largest sources of information. For more information, visit www.redditinc.com.
-  
-  
-**Team Description:**
-The Ads Retrieval ML team builds the machine learning systems that identify relevant advertising candidates for Reddit users. Retrieval sits at the heart of the ads delivery funnel: before downstream ranking and auction decisions, our models determine which campaigns and ads are eligible to compete. We work on large-scale retrieval across multiple objectives, placements, and geographies. Our work combines representation learning, candidate generation, nearest-neighbor search, behavioral and contextual signals, and rigorous offline and online experimentation.
-  
-  
-**Role Description:**
-We are looking for a Staff Machine Learning Engineer to provide technical leadership for the Retrieval and Targeting ML team. You will lead the design and evolution of retrieval models and modeling practices that improve relevance, advertiser outcomes, and user experience at Reddit scale. This is an applied ML role centered on retrieval modeling and end-to-end product impact. You will be expected to stay close to the technical details—from data and objective design through model development, evaluation, experimentation, and launch—while setting direction for other engineers.
-  
-  
-**Responsibilities:**
-
-* Define the technical direction and multi-year roadmap for ads retrieval modeling in partnership with engineering, product, data science, and ads stakeholders.
-* Design, develop, and launch candidate-generation and retrieval models for campaigns and ads across Reddit's advertising surfaces.
-* Apply modern approaches such as two-tower architectures, representation learning, embeddings, sequence models, graph-based methods, and other deep learning techniques when they create meaningful product value.
-* Improve the retrieval stack across key modeling decisions, including objectives, labels, sampling strategies, hard-negative mining, feature design, embedding generation, candidate filtering, and retrieval depth.
-* Work with approximate nearest-neighbor and vector retrieval systems, reasoning about recall, relevance, freshness, diversity, coverage, latency, and cost trade-offs.
-* Establish strong evaluation practices that connect retrieval metrics—such as recall, precision, candidate coverage, calibration, and downstream lift—to ads and user outcomes.
-* Lead offline analysis and online experiments, interpret ambiguous results, and translate findings into the next modeling iteration.
-* Partner with downstream ranking, ads platform, auction, measurement, and product teams to ensure retrieval models integrate effectively into the full ads funnel.
-* Write design documents, review code and model changes, and raise the quality bar for modeling, testing, observability, and production ownership.
-* Mentor ML engineers and help grow the team's expertise in retrieval, recommendation, and representation learning.
-
-**Required Qualifications:**
-
-* 7+ years of industry experience, including substantial experience building and shipping applied ML products.
-* Deep experience with information retrieval, candidate generation, recommender systems, ranking, or related relevance problems.
-* Strong understanding of retrieval modeling concepts, including DNN, embeddings, two-tower or dual-encoder models, approximate nearest-neighbor search, and multi-stage retrieval.
-* Deep experience training, evaluating, debugging, and deploying deep learning models using TensorFlow, PyTorch, or similar frameworks.
-* Demonstrated ownership of ML projects from problem framing and data preparation through offline evaluation, online experimentation, production launch, and iteration.
-* Strong command of experimental design and model evaluation, including how offline retrieval metrics relate to downstream business and user metrics.
-* Experience working with large-scale behavioral, contextual, or content datasets and complex feature pipelines.
-* Strong software engineering fundamentals and the ability to write clear, reliable, maintainable production code.
-* Technical leadership experience: setting direction, leading complex projects, influencing partner teams, and mentoring other engineers.
-* Excellent written and verbal communication, with the ability to explain complex modeling choices to technical and non-technical audiences.
-
-**Preferred Qualifications:**
-
-* Experience with ads retrieval, ads ranking, ad targeting, ad serving, recommendation, search relevance, or marketplace optimization
-* Experience modeling user, content, campaign, or ad interactions with sequential, graph, or multimodal signals
-* Experience connecting retrieval improvements to downstream ranking, auction, conversion, revenue, or user-experience outcomes
-* Experience in ads marketplaces at peer companies
-* Publications, patents, or industry contributions in applied ML or ranking systems
-* Experience with sequential modeling (e.g., RNNs, Transformers)
-
-**Benefits:**
-
-* 100% remote opportunity (we have 4 office locations for hybrid/onsite work preference in NY, SF, LA and Chicago)
-* Comprehensive Healthcare Benefits and Income Replacement Programs
-* 401k with Employer Match
-* Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support
-* Family Planning Support
-* Gender-Affirming Care
-* Mental Health &amp; Coaching Benefits
-* Flexible Vacation &amp; Paid Volunteer Time Off
-* Generous Paid Parental Leave
-
-**Pay Transparency:**
-This job posting may span more than one career level.
-  
-  
-In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit https://www.redditinc.com/careers/.
-  
-  
-To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.
-  
-  
-The base salary range for this position is:
-  
-  
-$230,000—$322,000 USD
-  
-  
-In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.
-  
-  
-During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our Candidate Privacy Policy for Potential Employees and Contractors.
-  
-  
-*Reddit is proud to be an equal</description>
+        <description>None</description>
         <pubDate>2026-12-06</pubDate>
     </item>
     
     <item>
         <title>Principal Applied Scientist, Prime Video Personalization &amp; Discovery - Amazon</title>
         <link>https://www.linkedin.com/jobs/view/4455900717</link>
-        <description>**Description**
-Are you interested in shaping the future of entertainment through cutting-edge AI? Prime Video’s technology teams are redefining the digital video experience at scale.
-  
-  
-As a Principal Applied Scientist at Prime Video, you will be a technical and strategic leader responsible for inventing, developing, and deploying groundbreaking AI solutions that power personalized, relevant, and delightful experiences for millions of global customers. You will help shape the vision and direction of key ML systems that support Prime Video’s mission to deliver AI-powered customer experiences.
-  
-  
-This role demands a unique blend of deep technical expertise in machine learning and recommendation systems, industry leadership, and strong collaboration skills. You will guide the development of high-impact systems end-to-end - leading innovation from foundational research through production deployment - while mentoring scientists and influencing product and engineering roadmaps.
-  
-  
-We are looking for a thought leader who brings a strong track record of delivering ML innovations at scale, along with the curiosity and drive to push boundaries. This is a rare opportunity to drive meaningful impact at one of the largest streaming services in the world.
-  
-  
-Key job responsibilities
-  
-  
-
-* Invent, prototype, and productionize large-scale AI solutions across Prime Video’s personalization and discovery ecosystem using deep learning, generative AI, reinforcement learning, and optimization techniques;
-* Provide technical leadership and influence product vision by collaborating closely with engineers, product managers, and senior stakeholders;
-* Design and lead high-impact A/B tests and data analyses to validate hypotheses and guide product direction;
-* Drive technical bar-raising across science and engineering teams through mentorship, design reviews, and collaboration;
-* Stay ahead of industry trends and emerging research; leverage them to evolve long-term strategy and architecture;
-* Publish impactful research internally and externally (e.g. top-tier conferences and journals).
-
-**About The Team**
-Prime Video Personalization and Discovery (PVPD) is dedicated to creating a highly personalized content discovery experience that not only delights our customers but also drives both short-and long-term business goals. Our scope includes personalized recommendations, search, marketing, and the advanced machine learning technology and infrastructure that underpins these experiences. Our mission is to automate and enhance customer engagement through personalization, using ML and Generative AI.
-  
-  
-**Basic Qualifications**
-
-* PhD (or Master’s with 10+ years of applied experience) in machine learning, computer science, statistics, or a related field
-* 8+ years experience designing, building, and deploying ML models for real-world business applications at scale
-* Proven leadership in driving cross-functional ML/AI initiatives from ideation through production
-* in Python, Java, or C++, and experience with ML frameworks (e.g., TensorFlow, PyTorch)
-* Deep expertise in recommendation systems, search relevance, or large-scale personalization systems
-
-**Preferred Qualifications**
-
-* Strong publication record in top-tier conferences (e.g. NeurIPS, ICML, KDD, RecSys, SIGIR)
-* Experience with large-scale distributed systems (e.g. Hadoop, Spark)
-* Demonstrated ability to influence technical roadmaps and mentor other scientists and engineers
-* Experience defining and delivering strategic AI vision for consumer-facing products
-
-Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
-  
-  
-Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
-  
-  
-Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
-  
-  
-The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
-  
-  
-USA, CA, Sunnyvale - 228,700.00 - 309,400.00 USD annually
-  
-  
-  
-**Company**
-- Amazon.com Services LLC
-  
-  
-Job ID: A10389713</description>
+        <description>None</description>
         <pubDate>2026-12-05</pubDate>
     </item>
     
@@ -1384,82 +1215,16 @@ Job ID: A10389713</description>
     </item>
     
     <item>
+        <title>Principal Applied Scientist, Search &amp; Assistant, Prime Video Personalization and Discovery - Prime Video &amp; Amazon MGM Studios</title>
+        <link>https://www.linkedin.com/jobs/view/4491065892</link>
+        <description>None</description>
+        <pubDate>2026-12-05</pubDate>
+    </item>
+    
+    <item>
         <title>Principal Applied Scientist, Ads Optimization, Full Funnel Agentic Intelligence and Models - Amazon</title>
         <link>https://www.linkedin.com/jobs/view/4455909471</link>
-        <description>**Description**
-As a Principal Applied Scientist for the Full-Funnel Agentic Campaign optimization team, you will invent the models that jointly allocate budget across sponsored ad products to maximize advertiser outcomes and long-term customer value.
-  
-  
-This is a rare charter to build foundational optimization science where little exists today, spanning campaign recommendation, cross-product budget allocation, incrementality measurement, and long-term-sales modeling. You will set technical direction for a growing team, partner with engineering and product to take models from research to production at Amazon scale, and directly move advertiser ROAS and new-to-brand growth.
-  
-  
-
-* Own the science vision for full-funnel campaign optimization end to end
-* Invent models for joint budget allocation, incrementality, and long-term value
-* Take innovations from prototype to production serving live advertiser campaigns
-* Raise the technical bar across scientists and engineers
-
-Key job responsibilities
-  
-  
-
-* Define the long-term scientific vision for full-funnel campaign optimization, translating ambiguous advertiser needs and competing objectives into a concrete science roadmap.
-* Invent, prototype, and productionize machine learning and optimization solutions for joint budget allocation across sponsored ad products, spanning the shopper journey from awareness to purchase.
-* Develop rigorous approaches to incrementality measurement and long-term-sales modeling that ground optimization in true advertiser value.
-* Design and lead large-scale experiments and analyses to validate hypotheses and guide product direction.
-* Partner closely with engineering and product to define technical contracts, data schemas, and serving systems that carry models into production.
-* Raise the technical bar across science and engineering through mentorship, design reviews, and hands-on collaboration.
-* Grow scientific talent and publish impactful research internally and at top-tier venues.
-
-A day in the life
-  
-  
-You move between deep technical work and org-wide influence. A morning might be spent deriving a budget-allocation formulation with two scientists, then reviewing an incrementality experiment design over an advertiser segment. Afternoons bring roadmap alignment with product and engineering partners, a design review that raises the bar on a teammate's model, and a working session on taking a prototype to production. Your customers are Amazon advertisers and their shoppers; your stakeholders span applied science, engineering, and product leadership across the Ads full-funnel organization.
-  
-  
-**About The Team**
-We build the optimization science behind full-funnel agentic advertising on Amazon: how campaigns are recommended, and how budget is allocated across sponsored ad products to grow advertiser outcomes and long-term customer value. Our mission is to make full-funnel advertising work automatically and measurably for every advertiser, from foundational research through production systems serving live campaigns. We are a science-driven, high-ownership team that values rigorous experimentation, invention where no proven approach exists yet, and close partnership with engineering and product.
-  
-  
-**Basic Qualifications**
-
-* PhD in Electrical Engineering, Computer Science, Mathematics, or a related technical field
-* 5+ years of hands-on experience in predictive modeling and analysis
-* Experience distilling informal customer requirements into problem definitions while dealing with ambiguity and competing objectives
-* Experience programming in Java, C++, Python, or related language
-* Experience leading experienced scientists, as well as a record of developing junior members from academia or industry into a career track in a business environment
-
-**Preferred Qualifications**
-
-* 10+ years of relevant experience in industry or academia
-* Knowledge of problem solving, algorithm design, and complexity analysis
-* Experience creating novel algorithms and advancing the state of the art
-* Peer-reviewed scientific contributions in premier journals and conferences
-
-Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
-  
-  
-Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
-  
-  
-Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
-  
-  
-The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
-  
-  
-USA, CA, Palo Alto - 228,700.00 - 309,400.00 USD annually
-  
-  
-USA, WA, SEATTLE - 198,900.00 - 269,000.00 USD annually
-  
-  
-  
-**Company**
-- Amazon.com Services LLC
-  
-  
-Job ID: A10494784</description>
+        <description>None</description>
         <pubDate>2026-12-04</pubDate>
     </item>
     
@@ -1471,10 +1236,10 @@ Job ID: A10494784</description>
     </item>
     
     <item>
-        <title>Principal Machine Learning Engineer, Ads Quality - Pinterest</title>
-        <link>https://www.linkedin.com/jobs/view/4496545974</link>
+        <title>Director, Machine Learning Engineering, Ads Measurement - Pinterest</title>
+        <link>https://www.linkedin.com/jobs/view/4473935020</link>
         <description>None</description>
-        <pubDate>2026-12-01</pubDate>
+        <pubDate>2026-12-03</pubDate>
     </item>
     
 </channel>
