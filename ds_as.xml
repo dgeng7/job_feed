@@ -6,6 +6,57 @@
     <description>jobs</description>
     
     <item>
+        <title>Sr. Applied Scientist, Foundation Modeling, Search - Amazon.com</title>
+        <link>https://www.indeed.com/viewjob?jk=b6efdc9cdd3f0f13</link>
+        <description>**DESCRIPTION**
+---------------
+
+We are hiring a Senior Applied Scientist to lead the science behind search foundation models that understand products the way customers do: through text, images, and video together. These models will help hundreds of millions of customers find and choose the right product from billions available, including for needs that only a picture or a video can express. This role spans the full model lifecycle. You will architect, pre-train and fine-tune foundation large Vision-Language Models (VLMs) on shopping data, to produce foundation for retrieval and ranking models that are natively omni-modal to match a customer's query to the right product across modalities, and align the models to the dimensions that matter for shopping: relevance, trust, and visual faithfulness. You will set the technical direction for how omni-modal understanding enters search stack and partner across Search to put it in customers' hands at scale.  
+  
+Key job responsibilities  
+
+* Develop personalized multi-modal LLM models that reason about products, customers, customer memory, queries, and context.
+* Pre/mid/post-train large language models on shopping data: domain-adaptive continued pre-training, reinforcement learning over shopping reasoning traces with customer feedback, and instruction tuning for natural-language shopping queries.
+* Align models with customer needs on the dimensions such as helpfulness, harmlessness, and faithfulness. Apply Reinforcement Learning (RLVR, RLHF), Preference Optimization (PO), and customer-behavior-derived reward models.
+* Create and use semantic representations of products, customers, and context (bi-encoder embeddings, contrastive learning, hard-negative mining, cross-lingual training).
+* Develop cross-attentive reasoning LLM rankers that score candidate products against rich query intent and complex constraints.
+* Drive improvements on offline benchmarks as well as business impact in online experiments.
+
+  
+About the team  
+Search builds the next-generation LLM-powered shopping stack for Amazon. We own the stack end-to-end including LLM models, personalization, multi-turn natural-language refinements, routing, the experimentation service, and the partner-facing primitive that other Amazon teams build on top of. The team is highly motivated, collaborative, technically deep, and runs with strong executive sponsorship and strategic visibility. In this role, you will define science strategy, prioritize investments, and shape how AI-driven natural-language search experiences ship across all devices, globally.
+
+**BASIC QUALIFICATIONS**
+------------------------
+
+* 4+ years of applied research experience
+* 3+ years of building machine learning models for business application experience
+* PhD, or Master's degree and 6+ years of applied research experience
+* Experience programming in Java, C++, Python or related language
+* Experience with neural deep learning methods and machine learning
+
+**PREFERRED QUALIFICATIONS**
+----------------------------
+
+* Experience with modeling tools such as R, scikit-learn, Spark MLLib, MxNet, Tensorflow, numpy, scipy etc.
+* Experience with large scale distributed systems such as Hadoop, Spark etc.
+
+  
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
+  
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+
+  
+USA, CA, Palo Alto - 192,200.00 - 260,000.00 USD annually  
+USA, WA, Seattle - 167,100.00 - 226,100.00 USD annually</description>
+        <pubDate>2026-12-18</pubDate>
+    </item>
+    
+    <item>
         <title>Data Scientist, Product &amp; Operation Analytics - TikTok USDS JV</title>
         <link>https://www.indeed.com/viewjob?jk=f4c498603ad970af</link>
         <description>San JoseRegularProduct - Data analysisJob ID: A230864A
@@ -65,47 +116,110 @@ USDS is committed to providing reasonable accommodations in our recruitment proc
     </item>
     
     <item>
-        <title>Applied Scientist, AGI Web Search - Amazon.com</title>
-        <link>https://www.indeed.com/viewjob?jk=fed36a7e0d18c5bd</link>
-        <description>**DESCRIPTION**
----------------
-
-Amazon’s Artificial General Intelligence (AGI) organization is developing a next-generation web search system to support agentic applications across Amazon. We are looking for a Applied Scientist with expertise in information retrieval (IR) and ranking to join the team!  
-  
-If you are looking for an opportunity to develop innovative solutions to deep technical problems in web-scale IR, having a massive customer impact, this might be the role for you! As an Applied Scientist, you will work with smart, passionate colleagues in a fast-paced environment. You will invent, develop, and help deploy novel, scalable algorithms to advance the state-of-the-art in our IR stack. You will keep up with relevant research in the field of IR and publish your work in top-tier conferences. You will develop and help lead the execution of multi-year research roadmaps, enabling the team to focus on the right technical challenges to delight our customers.  
-  
-Key job responsibilities  
-As an Applied Scientist, you will apply scientific rigor to your work. You will deliver incrementally, setting up and executing experiments informed by rigorous failure space analysis of prior experiments. You have a knack for writing clear, succinct and informative reports of your experiments. You collaborate and seek guidance from other scientists on your team to define the next experiments. You collaborate closely with engineers to bring your innovations into production. You will develop state-of-the-art web search technology, including training novel retrieval and ranking models, scaling models and optimizing performance, partnering with engineering to deploy and debug model performance in production, and building and scaling quality training data sets.  
-  
-About the team  
-The AGI Web Search organization is responsible for developing state-of-the-art agentic web search.
-
-**BASIC QUALIFICATIONS**
+        <title>Data Scientist (B2B) - Embedding VC</title>
+        <link>https://www.indeed.com/viewjob?jk=551d6ac0da52a986</link>
+        <description>**Data Scientist (B2B)**
 ------------------------
 
-* 3+ years of building models for business application experience
-* PhD, or Master's degree and 4+ years of CS, CE, ML or related field experience
-* Experience programming in Java, C++, Python or related language
-* Experience in any of the following areas: algorithms and data structures, parsing, numerical optimization, data mining, parallel and distributed computing, high-performance computing
+**About OpenArt**
+-----------------
 
-**PREFERRED QUALIFICATIONS**
-----------------------------
+OpenArt is an AI Storytelling and Visual Creation Platform used by millions of creators worldwide. We're building the next generation of creative tools powered by cutting-edge AI, enabling anyone to create videos, visuals, characters, and stories with unprecedented speed and imagination.
 
-* Experience using Unix/Linux
-* Experience in professional software development
-* Experience building machine learning models or developing algorithms for business application
+Our **enterprise platform** helps marketing, creative, and studio teams at leading brands, agencies, and entertainment companies accelerate image and video production. OpenArt was selected as one of five companies in the **2026 Disney Accelerator** and recognized by Notable Capital's **Prosumer AI 40** as one of the most innovative AI-native companies. We believe the future of creativity is AI-native, and we're shaping that future.
 
-  
-Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
-  
-Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
-  
-Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+**Why Join OpenArt**
+--------------------
 
-The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+* **Ride an inflection point.** OpenArt has grown **7–10X in revenue over the past 2 years**, and our B2B/enterprise motion is just getting started. Your work will shape how we scale it.
+* **Own the analytics engine behind B2B growth** — from identifying our best prospects to measuring the enterprise funnel to forecasting revenue.
+* **Direct impact on revenue.** The models you build will feed sales pipeline, drive outbound targeting, and inform how we price, package, and retain business accounts.
+* **Meaningful equity, real upside** at an early-stage company with strong momentum.
+* **Cross-functional partnership** with Sales, B2B Marketing, Product, Finance, and the Data team.
+* **Build from 0 1.** B2B measurement, PQL scoring, forecasting, and retention frameworks don't exist yet — you'll build them.
+* High ownership, low process, fast iteration environment.
 
-  
-USA, CA, Sunnyvale - 171,600.00 - 222,200.00 USD annually</description>
+**About the Role**
+------------------
+
+We're looking for a **B2B Data Scientist** to be the first dedicated DS on OpenArt's business/enterprise motion — partnering with Sales, B2B Marketing, Product, and Finance to build the modeling, measurement, and insights layer our B2B business needs to scale.
+
+This role sits at the intersection of **predictive modeling, experimentation, and B2B growth strategy**. On any given week you might be building a PQL model to hand sales a prioritized outreach list, running an onboarding deep-dive for the B2B product team, designing an A/B test on the enterprise funnel, or building the revenue forecast that feeds next quarter's goaling.
+
+You'll work closely with Sales and B2B Marketing on pipeline and outbound, with Product on the enterprise onboarding and expansion experience, and with Finance on forecasting, goaling, and fraud. You'll also be the go-to person for the harder "we need a model, not a dashboard" questions — propensity, LTV, churn, anomaly detection.
+
+**What You’ll Do**
+------------------
+
+### **Propensity, PQL/MQL &amp; LTV modeling (primary)**
+
+* Build and own **PQL (Product-Qualified Lead) models** — use existing user behavior to predict which accounts are most likely to convert to Business or Enterprise plans, and hand prioritized target lists to Sales.
+* Build and own **MQL (Marketing-Qualified Lead) scoring** — translate marketing-sourced signals (content engagement, firmographics, intent data) into a prioritized lead flow for Sales and lifecycle marketing.
+* Build **LTV models** at the account and cohort level — power sales tiering, pricing decisions, CAC caps, and prioritization of which prospects and customers get what level of attention.
+* Develop **look-alike and segmentation models** to find new high-intent prospects based on the signals of our best B2B customers.
+* Build **expansion and churn-risk models** for existing B2B accounts — surface accounts ready for upsell, and ones at risk before they churn.
+* Partner with Sales and Marketing on how these models plug into outbound workflows, email campaigns, and CS motions.
+
+### **B2B growth, retention &amp; funnel insights**
+
+* Deep-dive analyses on the B2B funnel: self-serve signup team expansion paid conversion retention expansion.
+* Own **onboarding deep-dives** — identify where B2B accounts drop off, what drives activation, and what separates accounts that expand from accounts that don't.
+* Cohort, LTV, and net-retention analyses that shape pricing, packaging, and GTM strategy.
+* Opportunity sizing — quantify the impact of proposed B2B product changes, pricing moves, or sales plays before resourcing them.
+
+### **Experimentation**
+
+* Design, run, and analyze **A/B tests and causal experiments** across B2B signup, onboarding, pricing, and in-product expansion surfaces.
+* Apply the right methodology for smaller B2B sample sizes — switchback designs, matched-account tests, synthetic control, pre/post with controls — when a clean user-level A/B isn't feasible.
+* Set the bar for experimental rigor on the B2B side.
+
+### **Forecasting, planning &amp; anomaly detection**
+
+* Build **revenue and pipeline forecasts** that feed quarterly and annual B2B goaling.
+* Simulate the impact of growth levers — pricing changes, channel activation, sales headcount — to support planning conversations.
+* Build and monitor **fraud and anomaly detection** signals on B2B signups and payments; partner with Trust/Ops on resolution workflows.
+
+### **Communication &amp; influence**
+
+* Translate model outputs and analyses into crisp recommendations that Sales, Marketing, Product, and Finance act on.
+* Own the metric definitions and dashboards the B2B leadership team relies on.
+
+**What We’re Looking For**
+--------------------------
+
+### **Core Requirements**
+
+* **3–6 years** of experience in data science or analytics (level and title flex based on candidate strength).
+* **Solid statistical modeling background.** You've built and shipped predictive models that drove real business decisions — classification (propensity, churn), time-series forecasting, segmentation, or anomaly detection. You understand the full lifecycle: feature engineering, validation, calibration, monitoring, and when *not* to use a model.
+* **Strong SQL and Python** — comfortable working with data end-to-end without hand-holding. Fluent in at least one modeling stack (scikit-learn, XGBoost/LightGBM, statsmodels, PyTorch).
+* **Solid experimentation foundation** — hypothesis testing, power, confidence intervals, and awareness of common pitfalls (multiple comparisons, peeking, selection bias). You know how to run experiments when sample sizes are small.
+* **Product and business intuition** — you can look at a funnel or a cohort curve and know what's worth chasing, and you understand how the B2B motion differs from consumer (longer sales cycles, account-level logic, expansion as a growth lever).
+* **Excellent communication** — you can tell a clear data story to a Sales leader, a PM, or a CFO, and hold your own in a room with strong opinions.
+* **High ownership and comfort in ambiguity.** You can scope the work and go.
+
+### **Nice to Have**
+
+* Experience supporting a **B2B, SaaS, or enterprise** motion — PLG, outbound sales, CS, or revenue analytics.
+* Prior experience building **PQL, MQL, lead scoring, LTV, or propensity models** that fed into sales or marketing workflows.
+* Experience with **revenue forecasting, pipeline modeling, or financial planning**.
+* Experience with **fraud detection or anomaly detection** at scale.
+* Familiarity with causal inference methods beyond A/B tests (diff-in-diff, synthetic control, propensity matching, CUPED).
+* Experience with our stack: BigQuery, Amplitude, Metabase, Stripe, GCP; bonus for Salesforce, HubSpot, or similar CRM/MAP data.
+* Exposure to AI/ML products or generative AI.
+* Experience as an early hire at a startup.
+* Comfort working across time zones with a globally distributed team.
+
+**Tech Stack You’ll Work With**
+-------------------------------
+
+BigQuery, SQL, Python (scikit-learn, XGBoost, pandas, statsmodels), Amplitude, Metabase, Stripe, GCP
+
+**Compensation and Benefits**
+-----------------------------
+
+* Base Salary: $150,000-$200,000
+* Performance-based bonus
+* Equity — meaning</description>
         <pubDate>2026-12-17</pubDate>
     </item>
     
@@ -243,61 +357,6 @@ Robinhood provides equal opportunity for all applicants, offers reasonable accom
     </item>
     
     <item>
-        <title>Principal Applied Scientist, AGI Web Search - Amazon.com</title>
-        <link>https://www.indeed.com/viewjob?jk=906ce30a05d9f172</link>
-        <description>**DESCRIPTION**
----------------
-
-Amazon’s Artificial General Intelligence (AGI) organization is developing a next-generation web search system to support Agentic applications across Amazon and externally as an AWS service. We are looking for a Principal Scientist with expertise in information retrieval (IR) and ranking to join the team!  
-  
-If you are looking for an opportunity to develop innovative solutions to deep technical problems in web-scale IR, having a massive customer impact, this is the role for you! As a Principal Scientist, you will work with smart, passionate colleagues in a fast-paced environment. You will invent, develop, and help deploy novel, scalable algorithms to advance the state-of-the-art in agentic web search. You will keep up with relevant research in the field of IR, NLP, and AI and publish your work in top-tier conferences. You will develop and help lead the execution of multi-year research roadmaps, enabling the team to focus on the right technical challenges to delight our customers.  
-  
-Key job responsibilities  
-
-* Serve as a scientific advisor at the organizational level, providing expert guidance on technical strategy and partnering with leadership to drive research priorities across multiple teams and programs.
-* Design and deliver innovative, scalable scientific solutions for complex customer challenges, ensuring accuracy, cost-effectiveness, and extensibility across systems and models.
-* Lead cross-team scientific initiatives by defining project scope, dividing responsibilities, and coordinating execution so that independent workstreams integrate into cohesive outcomes.
-* Conduct scientific reviews for complex solutions across your organization, define evaluation methods and metrics aligned with business objectives, and diagnose system performance through offline and online analysis.
-* Mentor scientists at all levels, participate in promotion assessments and performance discussions, and contribute to the broader scientific community through conferences, workshops, and knowledge-sharing efforts.
-
-  
-About the team  
-The AGI Web Search organization is responsible for developing state-of-the-art agentic web search.
-
-**BASIC QUALIFICATIONS**
-------------------------
-
-* 5+ years of hands-on work in predictive modeling and analysis experience
-* PhD in Electrical Engineering, Computer Science, Mathematics, or a related technical field
-* Experience distilling informal customer requirements into problem definitions, dealing with ambiguity and competing objectives
-* Experience programming in Java, C++, Python or related language
-* Experience with leading experienced scientists as well as having a record of developing junior members from academia or industry to a career track in a business environment
-* Experience defining research and development practices in an applied environment
-* Experience in several of the following areas: machine learning, statistics, deep learning, natural language processing, or information retrieval
-
-**PREFERRED QUALIFICATIONS**
-----------------------------
-
-* 10+ years of relevant work in industry or academia experience
-* Knowledge of problem solving, algorithm design and complexity analysis
-* Experience creating novel algorithms and advancing the state of the art
-* Have peer-reviewed scientific contributions in premier journals and conferences
-
-  
-Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
-  
-Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
-  
-Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
-
-The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
-
-  
-USA, CA, Sunnyvale - 228,700.00 - 309,400.00 USD annually</description>
-        <pubDate>2026-12-17</pubDate>
-    </item>
-    
-    <item>
         <title>Research Data Scientist, Neural Signal Processing - subsense</title>
         <link>https://www.indeed.com/viewjob?jk=4832cf4a97519206</link>
         <description>**About Subsense**
@@ -377,110 +436,102 @@ We may use artificial intelligence (AI) tools to support parts of the hiring pro
     </item>
     
     <item>
-        <title>Data Scientist (B2B) - Embedding VC</title>
-        <link>https://www.indeed.com/viewjob?jk=551d6ac0da52a986</link>
-        <description>**Data Scientist (B2B)**
+        <title>Applied Scientist, AGI Web Search - Amazon.com</title>
+        <link>https://www.indeed.com/viewjob?jk=fed36a7e0d18c5bd</link>
+        <description>**DESCRIPTION**
+---------------
+
+Amazon’s Artificial General Intelligence (AGI) organization is developing a next-generation web search system to support agentic applications across Amazon. We are looking for a Applied Scientist with expertise in information retrieval (IR) and ranking to join the team!  
+  
+If you are looking for an opportunity to develop innovative solutions to deep technical problems in web-scale IR, having a massive customer impact, this might be the role for you! As an Applied Scientist, you will work with smart, passionate colleagues in a fast-paced environment. You will invent, develop, and help deploy novel, scalable algorithms to advance the state-of-the-art in our IR stack. You will keep up with relevant research in the field of IR and publish your work in top-tier conferences. You will develop and help lead the execution of multi-year research roadmaps, enabling the team to focus on the right technical challenges to delight our customers.  
+  
+Key job responsibilities  
+As an Applied Scientist, you will apply scientific rigor to your work. You will deliver incrementally, setting up and executing experiments informed by rigorous failure space analysis of prior experiments. You have a knack for writing clear, succinct and informative reports of your experiments. You collaborate and seek guidance from other scientists on your team to define the next experiments. You collaborate closely with engineers to bring your innovations into production. You will develop state-of-the-art web search technology, including training novel retrieval and ranking models, scaling models and optimizing performance, partnering with engineering to deploy and debug model performance in production, and building and scaling quality training data sets.  
+  
+About the team  
+The AGI Web Search organization is responsible for developing state-of-the-art agentic web search.
+
+**BASIC QUALIFICATIONS**
 ------------------------
 
-**About OpenArt**
------------------
+* 3+ years of building models for business application experience
+* PhD, or Master's degree and 4+ years of CS, CE, ML or related field experience
+* Experience programming in Java, C++, Python or related language
+* Experience in any of the following areas: algorithms and data structures, parsing, numerical optimization, data mining, parallel and distributed computing, high-performance computing
 
-OpenArt is an AI Storytelling and Visual Creation Platform used by millions of creators worldwide. We're building the next generation of creative tools powered by cutting-edge AI, enabling anyone to create videos, visuals, characters, and stories with unprecedented speed and imagination.
+**PREFERRED QUALIFICATIONS**
+----------------------------
 
-Our **enterprise platform** helps marketing, creative, and studio teams at leading brands, agencies, and entertainment companies accelerate image and video production. OpenArt was selected as one of five companies in the **2026 Disney Accelerator** and recognized by Notable Capital's **Prosumer AI 40** as one of the most innovative AI-native companies. We believe the future of creativity is AI-native, and we're shaping that future.
+* Experience using Unix/Linux
+* Experience in professional software development
+* Experience building machine learning models or developing algorithms for business application
 
-**Why Join OpenArt**
---------------------
+  
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
+  
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
 
-* **Ride an inflection point.** OpenArt has grown **7–10X in revenue over the past 2 years**, and our B2B/enterprise motion is just getting started. Your work will shape how we scale it.
-* **Own the analytics engine behind B2B growth** — from identifying our best prospects to measuring the enterprise funnel to forecasting revenue.
-* **Direct impact on revenue.** The models you build will feed sales pipeline, drive outbound targeting, and inform how we price, package, and retain business accounts.
-* **Meaningful equity, real upside** at an early-stage company with strong momentum.
-* **Cross-functional partnership** with Sales, B2B Marketing, Product, Finance, and the Data team.
-* **Build from 0 1.** B2B measurement, PQL scoring, forecasting, and retention frameworks don't exist yet — you'll build them.
-* High ownership, low process, fast iteration environment.
+The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
 
-**About the Role**
-------------------
+  
+USA, CA, Sunnyvale - 171,600.00 - 222,200.00 USD annually</description>
+        <pubDate>2026-12-17</pubDate>
+    </item>
+    
+    <item>
+        <title>Principal Applied Scientist, AGI Web Search - Amazon.com</title>
+        <link>https://www.indeed.com/viewjob?jk=906ce30a05d9f172</link>
+        <description>**DESCRIPTION**
+---------------
 
-We're looking for a **B2B Data Scientist** to be the first dedicated DS on OpenArt's business/enterprise motion — partnering with Sales, B2B Marketing, Product, and Finance to build the modeling, measurement, and insights layer our B2B business needs to scale.
+Amazon’s Artificial General Intelligence (AGI) organization is developing a next-generation web search system to support Agentic applications across Amazon and externally as an AWS service. We are looking for a Principal Scientist with expertise in information retrieval (IR) and ranking to join the team!  
+  
+If you are looking for an opportunity to develop innovative solutions to deep technical problems in web-scale IR, having a massive customer impact, this is the role for you! As a Principal Scientist, you will work with smart, passionate colleagues in a fast-paced environment. You will invent, develop, and help deploy novel, scalable algorithms to advance the state-of-the-art in agentic web search. You will keep up with relevant research in the field of IR, NLP, and AI and publish your work in top-tier conferences. You will develop and help lead the execution of multi-year research roadmaps, enabling the team to focus on the right technical challenges to delight our customers.  
+  
+Key job responsibilities  
 
-This role sits at the intersection of **predictive modeling, experimentation, and B2B growth strategy**. On any given week you might be building a PQL model to hand sales a prioritized outreach list, running an onboarding deep-dive for the B2B product team, designing an A/B test on the enterprise funnel, or building the revenue forecast that feeds next quarter's goaling.
+* Serve as a scientific advisor at the organizational level, providing expert guidance on technical strategy and partnering with leadership to drive research priorities across multiple teams and programs.
+* Design and deliver innovative, scalable scientific solutions for complex customer challenges, ensuring accuracy, cost-effectiveness, and extensibility across systems and models.
+* Lead cross-team scientific initiatives by defining project scope, dividing responsibilities, and coordinating execution so that independent workstreams integrate into cohesive outcomes.
+* Conduct scientific reviews for complex solutions across your organization, define evaluation methods and metrics aligned with business objectives, and diagnose system performance through offline and online analysis.
+* Mentor scientists at all levels, participate in promotion assessments and performance discussions, and contribute to the broader scientific community through conferences, workshops, and knowledge-sharing efforts.
 
-You'll work closely with Sales and B2B Marketing on pipeline and outbound, with Product on the enterprise onboarding and expansion experience, and with Finance on forecasting, goaling, and fraud. You'll also be the go-to person for the harder "we need a model, not a dashboard" questions — propensity, LTV, churn, anomaly detection.
+  
+About the team  
+The AGI Web Search organization is responsible for developing state-of-the-art agentic web search.
 
-**What You’ll Do**
-------------------
+**BASIC QUALIFICATIONS**
+------------------------
 
-### **Propensity, PQL/MQL &amp; LTV modeling (primary)**
+* 5+ years of hands-on work in predictive modeling and analysis experience
+* PhD in Electrical Engineering, Computer Science, Mathematics, or a related technical field
+* Experience distilling informal customer requirements into problem definitions, dealing with ambiguity and competing objectives
+* Experience programming in Java, C++, Python or related language
+* Experience with leading experienced scientists as well as having a record of developing junior members from academia or industry to a career track in a business environment
+* Experience defining research and development practices in an applied environment
+* Experience in several of the following areas: machine learning, statistics, deep learning, natural language processing, or information retrieval
 
-* Build and own **PQL (Product-Qualified Lead) models** — use existing user behavior to predict which accounts are most likely to convert to Business or Enterprise plans, and hand prioritized target lists to Sales.
-* Build and own **MQL (Marketing-Qualified Lead) scoring** — translate marketing-sourced signals (content engagement, firmographics, intent data) into a prioritized lead flow for Sales and lifecycle marketing.
-* Build **LTV models** at the account and cohort level — power sales tiering, pricing decisions, CAC caps, and prioritization of which prospects and customers get what level of attention.
-* Develop **look-alike and segmentation models** to find new high-intent prospects based on the signals of our best B2B customers.
-* Build **expansion and churn-risk models** for existing B2B accounts — surface accounts ready for upsell, and ones at risk before they churn.
-* Partner with Sales and Marketing on how these models plug into outbound workflows, email campaigns, and CS motions.
+**PREFERRED QUALIFICATIONS**
+----------------------------
 
-### **B2B growth, retention &amp; funnel insights**
+* 10+ years of relevant work in industry or academia experience
+* Knowledge of problem solving, algorithm design and complexity analysis
+* Experience creating novel algorithms and advancing the state of the art
+* Have peer-reviewed scientific contributions in premier journals and conferences
 
-* Deep-dive analyses on the B2B funnel: self-serve signup team expansion paid conversion retention expansion.
-* Own **onboarding deep-dives** — identify where B2B accounts drop off, what drives activation, and what separates accounts that expand from accounts that don't.
-* Cohort, LTV, and net-retention analyses that shape pricing, packaging, and GTM strategy.
-* Opportunity sizing — quantify the impact of proposed B2B product changes, pricing moves, or sales plays before resourcing them.
+  
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
+  
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
 
-### **Experimentation**
+The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
 
-* Design, run, and analyze **A/B tests and causal experiments** across B2B signup, onboarding, pricing, and in-product expansion surfaces.
-* Apply the right methodology for smaller B2B sample sizes — switchback designs, matched-account tests, synthetic control, pre/post with controls — when a clean user-level A/B isn't feasible.
-* Set the bar for experimental rigor on the B2B side.
-
-### **Forecasting, planning &amp; anomaly detection**
-
-* Build **revenue and pipeline forecasts** that feed quarterly and annual B2B goaling.
-* Simulate the impact of growth levers — pricing changes, channel activation, sales headcount — to support planning conversations.
-* Build and monitor **fraud and anomaly detection** signals on B2B signups and payments; partner with Trust/Ops on resolution workflows.
-
-### **Communication &amp; influence**
-
-* Translate model outputs and analyses into crisp recommendations that Sales, Marketing, Product, and Finance act on.
-* Own the metric definitions and dashboards the B2B leadership team relies on.
-
-**What We’re Looking For**
---------------------------
-
-### **Core Requirements**
-
-* **3–6 years** of experience in data science or analytics (level and title flex based on candidate strength).
-* **Solid statistical modeling background.** You've built and shipped predictive models that drove real business decisions — classification (propensity, churn), time-series forecasting, segmentation, or anomaly detection. You understand the full lifecycle: feature engineering, validation, calibration, monitoring, and when *not* to use a model.
-* **Strong SQL and Python** — comfortable working with data end-to-end without hand-holding. Fluent in at least one modeling stack (scikit-learn, XGBoost/LightGBM, statsmodels, PyTorch).
-* **Solid experimentation foundation** — hypothesis testing, power, confidence intervals, and awareness of common pitfalls (multiple comparisons, peeking, selection bias). You know how to run experiments when sample sizes are small.
-* **Product and business intuition** — you can look at a funnel or a cohort curve and know what's worth chasing, and you understand how the B2B motion differs from consumer (longer sales cycles, account-level logic, expansion as a growth lever).
-* **Excellent communication** — you can tell a clear data story to a Sales leader, a PM, or a CFO, and hold your own in a room with strong opinions.
-* **High ownership and comfort in ambiguity.** You can scope the work and go.
-
-### **Nice to Have**
-
-* Experience supporting a **B2B, SaaS, or enterprise** motion — PLG, outbound sales, CS, or revenue analytics.
-* Prior experience building **PQL, MQL, lead scoring, LTV, or propensity models** that fed into sales or marketing workflows.
-* Experience with **revenue forecasting, pipeline modeling, or financial planning**.
-* Experience with **fraud detection or anomaly detection** at scale.
-* Familiarity with causal inference methods beyond A/B tests (diff-in-diff, synthetic control, propensity matching, CUPED).
-* Experience with our stack: BigQuery, Amplitude, Metabase, Stripe, GCP; bonus for Salesforce, HubSpot, or similar CRM/MAP data.
-* Exposure to AI/ML products or generative AI.
-* Experience as an early hire at a startup.
-* Comfort working across time zones with a globally distributed team.
-
-**Tech Stack You’ll Work With**
--------------------------------
-
-BigQuery, SQL, Python (scikit-learn, XGBoost, pandas, statsmodels), Amplitude, Metabase, Stripe, GCP
-
-**Compensation and Benefits**
------------------------------
-
-* Base Salary: $150,000-$200,000
-* Performance-based bonus
-* Equity — meaning</description>
+  
+USA, CA, Sunnyvale - 228,700.00 - 309,400.00 USD annually</description>
         <pubDate>2026-12-17</pubDate>
     </item>
     
@@ -648,6 +699,114 @@ The base pay offered may vary depending on multiple individualized factorsance-r
 More details about our benefits are available to candidates during the hiring process.
 
 This role is at-will and OpenAI reserves the right to modify base pay and other compensation components at any time based on individual performance, team or company results, or market conditions.</description>
+        <pubDate>2026-12-16</pubDate>
+    </item>
+    
+    <item>
+        <title>Data Scientist (B2B) - OpenArt AI</title>
+        <link>https://www.indeed.com/viewjob?jk=a093d42880c662ea</link>
+        <description>**Data Scientist (B2B)**
+------------------------
+
+**About OpenArt**
+-----------------
+
+OpenArt is an AI Storytelling and Visual Creation Platform used by millions of creators worldwide. We're building the next generation of creative tools powered by cutting-edge AI, enabling anyone to create videos, visuals, characters, and stories with unprecedented speed and imagination.
+
+Our **enterprise platform** helps marketing, creative, and studio teams at leading brands, agencies, and entertainment companies accelerate image and video production. OpenArt was selected as one of five companies in the **2026 Disney Accelerator** and recognized by Notable Capital's **Prosumer AI 40** as one of the most innovative AI-native companies. We believe the future of creativity is AI-native, and we're shaping that future.
+
+**Why Join OpenArt**
+--------------------
+
+* **Ride an inflection point.** OpenArt has grown **7–10X in revenue over the past 2 years**, and our B2B/enterprise motion is just getting started. Your work will shape how we scale it.
+* **Own the analytics engine behind B2B growth** — from identifying our best prospects to measuring the enterprise funnel to forecasting revenue.
+* **Direct impact on revenue.** The models you build will feed sales pipeline, drive outbound targeting, and inform how we price, package, and retain business accounts.
+* **Meaningful equity, real upside** at an early-stage company with strong momentum.
+* **Cross-functional partnership** with Sales, B2B Marketing, Product, Finance, and the Data team.
+* **Build from 0 1.** B2B measurement, PQL scoring, forecasting, and retention frameworks don't exist yet — you'll build them.
+* High ownership, low process, fast iteration environment.
+
+**About the Role**
+------------------
+
+We're looking for a **B2B Data Scientist** to be the first dedicated DS on OpenArt's business/enterprise motion — partnering with Sales, B2B Marketing, Product, and Finance to build the modeling, measurement, and insights layer our B2B business needs to scale.
+
+This role sits at the intersection of **predictive modeling, experimentation, and B2B growth strategy**. On any given week you might be building a PQL model to hand sales a prioritized outreach list, running an onboarding deep-dive for the B2B product team, designing an A/B test on the enterprise funnel, or building the revenue forecast that feeds next quarter's goaling.
+
+You'll work closely with Sales and B2B Marketing on pipeline and outbound, with Product on the enterprise onboarding and expansion experience, and with Finance on forecasting, goaling, and fraud. You'll also be the go-to person for the harder "we need a model, not a dashboard" questions — propensity, LTV, churn, anomaly detection.
+
+**What You’ll Do**
+------------------
+
+### **Propensity, PQL/MQL &amp; LTV modeling (primary)**
+
+* Build and own **PQL (Product-Qualified Lead) models** — use existing user behavior to predict which accounts are most likely to convert to Business or Enterprise plans, and hand prioritized target lists to Sales.
+* Build and own **MQL (Marketing-Qualified Lead) scoring** — translate marketing-sourced signals (content engagement, firmographics, intent data) into a prioritized lead flow for Sales and lifecycle marketing.
+* Build **LTV models** at the account and cohort level — power sales tiering, pricing decisions, CAC caps, and prioritization of which prospects and customers get what level of attention.
+* Develop **look-alike and segmentation models** to find new high-intent prospects based on the signals of our best B2B customers.
+* Build **expansion and churn-risk models** for existing B2B accounts — surface accounts ready for upsell, and ones at risk before they churn.
+* Partner with Sales and Marketing on how these models plug into outbound workflows, email campaigns, and CS motions.
+
+### **B2B growth, retention &amp; funnel insights**
+
+* Deep-dive analyses on the B2B funnel: self-serve signup team expansion paid conversion retention expansion.
+* Own **onboarding deep-dives** — identify where B2B accounts drop off, what drives activation, and what separates accounts that expand from accounts that don't.
+* Cohort, LTV, and net-retention analyses that shape pricing, packaging, and GTM strategy.
+* Opportunity sizing — quantify the impact of proposed B2B product changes, pricing moves, or sales plays before resourcing them.
+
+### **Experimentation**
+
+* Design, run, and analyze **A/B tests and causal experiments** across B2B signup, onboarding, pricing, and in-product expansion surfaces.
+* Apply the right methodology for smaller B2B sample sizes — switchback designs, matched-account tests, synthetic control, pre/post with controls — when a clean user-level A/B isn't feasible.
+* Set the bar for experimental rigor on the B2B side.
+
+### **Forecasting, planning &amp; anomaly detection**
+
+* Build **revenue and pipeline forecasts** that feed quarterly and annual B2B goaling.
+* Simulate the impact of growth levers — pricing changes, channel activation, sales headcount — to support planning conversations.
+* Build and monitor **fraud and anomaly detection** signals on B2B signups and payments; partner with Trust/Ops on resolution workflows.
+
+### **Communication &amp; influence**
+
+* Translate model outputs and analyses into crisp recommendations that Sales, Marketing, Product, and Finance act on.
+* Own the metric definitions and dashboards the B2B leadership team relies on.
+
+**What We’re Looking For**
+--------------------------
+
+### **Core Requirements**
+
+* **3–6 years** of experience in data science or analytics (level and title flex based on candidate strength).
+* **Solid statistical modeling background.** You've built and shipped predictive models that drove real business decisions — classification (propensity, churn), time-series forecasting, segmentation, or anomaly detection. You understand the full lifecycle: feature engineering, validation, calibration, monitoring, and when *not* to use a model.
+* **Strong SQL and Python** — comfortable working with data end-to-end without hand-holding. Fluent in at least one modeling stack (scikit-learn, XGBoost/LightGBM, statsmodels, PyTorch).
+* **Solid experimentation foundation** — hypothesis testing, power, confidence intervals, and awareness of common pitfalls (multiple comparisons, peeking, selection bias). You know how to run experiments when sample sizes are small.
+* **Product and business intuition** — you can look at a funnel or a cohort curve and know what's worth chasing, and you understand how the B2B motion differs from consumer (longer sales cycles, account-level logic, expansion as a growth lever).
+* **Excellent communication** — you can tell a clear data story to a Sales leader, a PM, or a CFO, and hold your own in a room with strong opinions.
+* **High ownership and comfort in ambiguity.** You can scope the work and go.
+
+### **Nice to Have**
+
+* Experience supporting a **B2B, SaaS, or enterprise** motion — PLG, outbound sales, CS, or revenue analytics.
+* Prior experience building **PQL, MQL, lead scoring, LTV, or propensity models** that fed into sales or marketing workflows.
+* Experience with **revenue forecasting, pipeline modeling, or financial planning**.
+* Experience with **fraud detection or anomaly detection** at scale.
+* Familiarity with causal inference methods beyond A/B tests (diff-in-diff, synthetic control, propensity matching, CUPED).
+* Experience with our stack: BigQuery, Amplitude, Metabase, Stripe, GCP; bonus for Salesforce, HubSpot, or similar CRM/MAP data.
+* Exposure to AI/ML products or generative AI.
+* Experience as an early hire at a startup.
+* Comfort working across time zones with a globally distributed team.
+
+**Tech Stack You’ll Work With**
+-------------------------------
+
+BigQuery, SQL, Python (scikit-learn, XGBoost, pandas, statsmodels), Amplitude, Metabase, Stripe, GCP
+
+**Compensation and Benefits**
+-----------------------------
+
+* Base Salary: $150,000-$200,000
+* Performance-based bonus
+* Equity — meaning</description>
         <pubDate>2026-12-16</pubDate>
     </item>
     
@@ -826,114 +985,6 @@ Google is proud to be an equal opportunity workplace and is an affirmative actio
     </item>
     
     <item>
-        <title>Data Scientist (B2B) - OpenArt AI</title>
-        <link>https://www.indeed.com/viewjob?jk=a093d42880c662ea</link>
-        <description>**Data Scientist (B2B)**
-------------------------
-
-**About OpenArt**
------------------
-
-OpenArt is an AI Storytelling and Visual Creation Platform used by millions of creators worldwide. We're building the next generation of creative tools powered by cutting-edge AI, enabling anyone to create videos, visuals, characters, and stories with unprecedented speed and imagination.
-
-Our **enterprise platform** helps marketing, creative, and studio teams at leading brands, agencies, and entertainment companies accelerate image and video production. OpenArt was selected as one of five companies in the **2026 Disney Accelerator** and recognized by Notable Capital's **Prosumer AI 40** as one of the most innovative AI-native companies. We believe the future of creativity is AI-native, and we're shaping that future.
-
-**Why Join OpenArt**
---------------------
-
-* **Ride an inflection point.** OpenArt has grown **7–10X in revenue over the past 2 years**, and our B2B/enterprise motion is just getting started. Your work will shape how we scale it.
-* **Own the analytics engine behind B2B growth** — from identifying our best prospects to measuring the enterprise funnel to forecasting revenue.
-* **Direct impact on revenue.** The models you build will feed sales pipeline, drive outbound targeting, and inform how we price, package, and retain business accounts.
-* **Meaningful equity, real upside** at an early-stage company with strong momentum.
-* **Cross-functional partnership** with Sales, B2B Marketing, Product, Finance, and the Data team.
-* **Build from 0 1.** B2B measurement, PQL scoring, forecasting, and retention frameworks don't exist yet — you'll build them.
-* High ownership, low process, fast iteration environment.
-
-**About the Role**
-------------------
-
-We're looking for a **B2B Data Scientist** to be the first dedicated DS on OpenArt's business/enterprise motion — partnering with Sales, B2B Marketing, Product, and Finance to build the modeling, measurement, and insights layer our B2B business needs to scale.
-
-This role sits at the intersection of **predictive modeling, experimentation, and B2B growth strategy**. On any given week you might be building a PQL model to hand sales a prioritized outreach list, running an onboarding deep-dive for the B2B product team, designing an A/B test on the enterprise funnel, or building the revenue forecast that feeds next quarter's goaling.
-
-You'll work closely with Sales and B2B Marketing on pipeline and outbound, with Product on the enterprise onboarding and expansion experience, and with Finance on forecasting, goaling, and fraud. You'll also be the go-to person for the harder "we need a model, not a dashboard" questions — propensity, LTV, churn, anomaly detection.
-
-**What You’ll Do**
-------------------
-
-### **Propensity, PQL/MQL &amp; LTV modeling (primary)**
-
-* Build and own **PQL (Product-Qualified Lead) models** — use existing user behavior to predict which accounts are most likely to convert to Business or Enterprise plans, and hand prioritized target lists to Sales.
-* Build and own **MQL (Marketing-Qualified Lead) scoring** — translate marketing-sourced signals (content engagement, firmographics, intent data) into a prioritized lead flow for Sales and lifecycle marketing.
-* Build **LTV models** at the account and cohort level — power sales tiering, pricing decisions, CAC caps, and prioritization of which prospects and customers get what level of attention.
-* Develop **look-alike and segmentation models** to find new high-intent prospects based on the signals of our best B2B customers.
-* Build **expansion and churn-risk models** for existing B2B accounts — surface accounts ready for upsell, and ones at risk before they churn.
-* Partner with Sales and Marketing on how these models plug into outbound workflows, email campaigns, and CS motions.
-
-### **B2B growth, retention &amp; funnel insights**
-
-* Deep-dive analyses on the B2B funnel: self-serve signup team expansion paid conversion retention expansion.
-* Own **onboarding deep-dives** — identify where B2B accounts drop off, what drives activation, and what separates accounts that expand from accounts that don't.
-* Cohort, LTV, and net-retention analyses that shape pricing, packaging, and GTM strategy.
-* Opportunity sizing — quantify the impact of proposed B2B product changes, pricing moves, or sales plays before resourcing them.
-
-### **Experimentation**
-
-* Design, run, and analyze **A/B tests and causal experiments** across B2B signup, onboarding, pricing, and in-product expansion surfaces.
-* Apply the right methodology for smaller B2B sample sizes — switchback designs, matched-account tests, synthetic control, pre/post with controls — when a clean user-level A/B isn't feasible.
-* Set the bar for experimental rigor on the B2B side.
-
-### **Forecasting, planning &amp; anomaly detection**
-
-* Build **revenue and pipeline forecasts** that feed quarterly and annual B2B goaling.
-* Simulate the impact of growth levers — pricing changes, channel activation, sales headcount — to support planning conversations.
-* Build and monitor **fraud and anomaly detection** signals on B2B signups and payments; partner with Trust/Ops on resolution workflows.
-
-### **Communication &amp; influence**
-
-* Translate model outputs and analyses into crisp recommendations that Sales, Marketing, Product, and Finance act on.
-* Own the metric definitions and dashboards the B2B leadership team relies on.
-
-**What We’re Looking For**
---------------------------
-
-### **Core Requirements**
-
-* **3–6 years** of experience in data science or analytics (level and title flex based on candidate strength).
-* **Solid statistical modeling background.** You've built and shipped predictive models that drove real business decisions — classification (propensity, churn), time-series forecasting, segmentation, or anomaly detection. You understand the full lifecycle: feature engineering, validation, calibration, monitoring, and when *not* to use a model.
-* **Strong SQL and Python** — comfortable working with data end-to-end without hand-holding. Fluent in at least one modeling stack (scikit-learn, XGBoost/LightGBM, statsmodels, PyTorch).
-* **Solid experimentation foundation** — hypothesis testing, power, confidence intervals, and awareness of common pitfalls (multiple comparisons, peeking, selection bias). You know how to run experiments when sample sizes are small.
-* **Product and business intuition** — you can look at a funnel or a cohort curve and know what's worth chasing, and you understand how the B2B motion differs from consumer (longer sales cycles, account-level logic, expansion as a growth lever).
-* **Excellent communication** — you can tell a clear data story to a Sales leader, a PM, or a CFO, and hold your own in a room with strong opinions.
-* **High ownership and comfort in ambiguity.** You can scope the work and go.
-
-### **Nice to Have**
-
-* Experience supporting a **B2B, SaaS, or enterprise** motion — PLG, outbound sales, CS, or revenue analytics.
-* Prior experience building **PQL, MQL, lead scoring, LTV, or propensity models** that fed into sales or marketing workflows.
-* Experience with **revenue forecasting, pipeline modeling, or financial planning**.
-* Experience with **fraud detection or anomaly detection** at scale.
-* Familiarity with causal inference methods beyond A/B tests (diff-in-diff, synthetic control, propensity matching, CUPED).
-* Experience with our stack: BigQuery, Amplitude, Metabase, Stripe, GCP; bonus for Salesforce, HubSpot, or similar CRM/MAP data.
-* Exposure to AI/ML products or generative AI.
-* Experience as an early hire at a startup.
-* Comfort working across time zones with a globally distributed team.
-
-**Tech Stack You’ll Work With**
--------------------------------
-
-BigQuery, SQL, Python (scikit-learn, XGBoost, pandas, statsmodels), Amplitude, Metabase, Stripe, GCP
-
-**Compensation and Benefits**
------------------------------
-
-* Base Salary: $150,000-$200,000
-* Performance-based bonus
-* Equity — meaning</description>
-        <pubDate>2026-12-16</pubDate>
-    </item>
-    
-    <item>
         <title>DATA SCIENTIST - Floors 2 Fuel</title>
         <link>https://www.indeed.com/viewjob?jk=2411c42e2b211ebd</link>
         <description>**TECHNOLOGY COMPANY**
@@ -954,70 +1005,6 @@ Synthetic Flooring
 
 **Permanent**
 -------------</description>
-        <pubDate>2026-12-15</pubDate>
-    </item>
-    
-    <item>
-        <title>Staff Product Data Scientist, Gmail, Chat, Calendar - Google</title>
-        <link>https://www.indeed.com/viewjob?jk=35ca545801810765</link>
-        <description>In most instances, this position requires in-person interviews as part of the hiring process.
-
-The application window will be open until at least December 29, 2026. This opportunity will remain online based on business needs which may be before or after the specified date.
-
-Applicants in San Francisco: Qualified applications with arrest or conviction records will be considered for employment in accordance with the San Francisco Fair Chance Ordinance for Employers and the California Fair Chance Act.
-
-In accordance with Washington state law, we are highlighting our comprehensive benefits package, which is available to all eligible US based employees. Benefits for this role include:  
-
-* Health, dental, vision, life, disability insurance
-* Retirement Benefits: 401(k) with company match
-* Paid Time Off: 20 days of vacation per year, accruing at a rate of 6.15 hours per pay period for the first five years of employment
-* Sick Time: 40 hours/year (increased to 69 hours/year for Seattle) including 5 discretionary sick days per instance
-* Maternity Leave (Short-Term Disability + Baby Bonding): 28-30 weeks
-* Baby Bonding Leave: 18 weeks
-* Holidays: 13 paid days per year
-
-  
-Note: By applying to this position you will have an opportunity to share your preferred working location from the following: **Sunnyvale, CA, USA; Boulder, CO, USA; Kirkland, WA, USA; New York, NY, USA; Seattle, WA, USA; San Francisco, CA, USA**.
-
-### **Minimum qualifications:**
-
-* Bachelor's degree in Statistics, Mathematics, Data Science, Engineering, Physics, Economics, or a related quantitative field.
-* 10 years of work experience using analytics to solve product or business problems, performing statistical analysis, and coding (e.g., Python, R, SQL) (or 8 years work experience and a Master's degree).
-
-  
-
-### **Preferred qualifications:**
-
-* Master's degree in Statistics, Mathematics, Data Science, Engineering, Physics, Economics, or a related quantitative field.
-* 12 years of work experience using analytics to solve product or business problems, performing statistical analysis, and coding (e.g., Python, R, SQL).
-
-**About the job**
------------------
-
-Help serve Google's worldwide user base of more than a billion people. Data Scientists provide quantitative support, market understanding and a strategic perspective to our partners throughout the organization. As a data-loving member of the team, you serve as an analytics expert for your partners, using numbers to help them make better decisions. You will weave stories with meaningful insight from data. You'll make critical recommendations for your fellow Googlers in Engineering and Product Management. You relish tallying up the numbers one minute and communicating your findings to a team leader the next.
-
-The Communications and Time Management (CTM) Data Science team shapes decision-making and provides actionable insights to guide product development for Gmail, Chat, and Calendar.  
-  
-As a Data Scientist/Analytics Engineer, you will work closely with product and engineering teams to build products enjoyed by 3B+ users.
-
-Google Cloud accelerates every organization’s ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google’s cutting-edge technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems.
-
-Individual pay is determined by factors including job-related skills, experience, and relevant education or training.
-  
-  
-US: $192000 - $278000 (USD) + 20% bonus target + equity + benefits  
-  
-Learn more about benefits at Google.
-
-**Responsibilities**
---------------------
-
-* Lead the research and development of metric frameworks that quantify user engagement and productivity. Pioneer new methodologies to evaluate the effectiveness, user adoption, and efficiency gains of GenAI and agentic tooling embedded within Workspace products.
-* Act as the strategic connective tissue between product engineering and central data infrastructure teams. Rather than just identifying gaps, you will marshal resources, influence partner roadmaps, and drive complex, multi-team telemetry and infrastructure projects from inception to execution.
-* Design and build scalable data models and analytical architecture that connect data across multiple distinct product domains, ensuring cohesion rather than isolated, product-specific silos.
-* Scope and drive initiatives to enable self-serve analytics. Design unified semantic layers, governed metric stores, and high-impact executive dashboards, while leading next-generation AI-powered self-serve tooling.
-
-Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form.</description>
         <pubDate>2026-12-15</pubDate>
     </item>
     
@@ -1089,108 +1076,6 @@ The ideal candidate combines strong Python, machine learning, statistical modeli
 * Paid time off and paid sick leave
 * Employer-paid life insurance
 * Subsidized gym membership</description>
-        <pubDate>2026-12-15</pubDate>
-    </item>
-    
-    <item>
-        <title>Senior Research Data Scientist, Storage Analytics - - Google</title>
-        <link>https://www.indeed.com/viewjob?jk=423bd4bab6be6422</link>
-        <description>In most instances, this position requires in-person interviews as part of the hiring process
-
-### **Minimum qualifications:**
-
-* Master's degree in Statistics, Data Science, Mathematics, Physics, Economics, Operations Research, Engineering, or a related quantitative field.
-* 5 years of experience using analytics to solve product or business problems, coding (e.g., Python, R, SQL), querying databases or statistical analysis, or 3 years of experience with a PhD degree.
-* Experience with statistical modeling, causal inference, A/B testing, or experimental design.
-* Experience in data analysis, working with databases and querying, including identifying trends, generating summary statistics, and drawing insights from quantitative and qualitative data.
-* Experience with mathematical modeling.
-* Experience in developing forecasting models and scripting in SQL.
-
-  
-
-### **Preferred qualifications:**
-
-* PhD degree or equivalent practical experience.
-* 8 years of experience using analytics to solve product or business problems, coding (e.g., Python, R, SQL), querying databases or statistical analysis, or 6 years of experience with a PhD degree.
-* Experience using statistical analysis and analytics frameworks.
-* Experience building statistical and probabilistic models.
-* Experience in compute technologies, storage, or hardware architecture.
-* Research experience.
-
-**About the job**
------------------
-
-Storage Analytics’ mission is to measure, optimize, and shape the cost, reliability, and performance of Google’s current and future storage stack and the compute/AI fleets it powers. Partnering with Dev teams and leadership across 0-4 year horizons, we answer foundational questions and navigate complex trade-offs through statistical and explanatory modeling, telemetry innovation, cross-stack perspectives, and rigorous justifications that can evolve with changing assumptions. Our impact is reflected in trusted results and production outcomes: driving architectural decisions, co-creating control loops, and proving early when not to do something.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.
-  
-  
-US: $174000 - $252000 (USD) + 15% bonus target + equity + benefits  
-  
-Learn more about benefits at Google.
-
-**Responsibilities**
---------------------
-
-* Solve complex problems for large-scale systems to optimize data center and storage designs in an increasingly heterogeneous fleet.
-* Design and prototype investigative models, simulation models, and data pipelines to optimize storage performance.
-* Design and analyze production experiments across Google Cloud Storage, Blobstore, Colossus, and other storage systems.
-* Extract signals and draw insights from massive data sets across Google Cloud Storage, Blobstore, Colossus, and other storage systems.
-* Explore AI and machine learning methods for storage and complex systems to drive innovation.
-
-Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form.</description>
-        <pubDate>2026-12-15</pubDate>
-    </item>
-    
-    <item>
-        <title>Search Design System Data Scientist - Google</title>
-        <link>https://www.indeed.com/viewjob?jk=b3dad5d92387e6e0</link>
-        <description>In most instances, this position requires in-person interviews as part of the hiring process.  
-Note: By applying to this position you will have an opportunity to share your preferred working location from the following: **Mountain View, CA, USA; New York, NY, USA**.
-
-### **Minimum qualifications:**
-
-* Bachelor's degree in Statistics, Mathematics, Data Science, Engineering, Physics, Economics, or a related quantitative field.
-* 10 years of work experience using analytics to solve product or business problems, performing statistical analysis, and coding (e.g., Python, R, SQL) or 8 years of work experience with a Master's degree.
-
-  
-
-### **Preferred qualifications:**
-
-* Master's degree in Statistics, Mathematics, Data Science, Engineering, Physics, Economics, or a related quantitative field.
-* 12 years of work experience using analytics to solve product or business problems, performing statistical analysis, and coding (e.g., Python, R, SQL).
-* Experience working on user-navigation problems.
-* Experience working on user journeys, especially with AI as your co-pilot.
-* Experience collaborating with other Staff-level data scientists on cross-cutting problems.
-
-**About the job**
------------------
-
-Google Search needs no introduction as the most important consumer product of the last 25 years. We are in the process of reinventing Google Search along all fronts to be the most important consumer product of the next 25 years, with AI the foremost of those fronts. This role will be focused on the cross-cutting Search product experience as we unify the existing AI sections with Classic Search to build the best of both worlds. Among DS roles, this is one of the most product-focused.
-
-This is a cross-cutting role as we redesign the Search experience over 2027 to build something that is the best of all worlds for users, combining the things they love about Classic Search with the wonder that AI is bringing to the world. This role will partner directly with PMs, designers, and engineers as we architect, build, test, and eventually launch a new end-to-end search product experience. We have some experiments already running but expect the bulk of this work to land over 2027.
-
-In this role, you will touch many parts of the search product, which will mean working with and learning from other data scientists as well as synthesizing work from a collective group.
-
-Join Google Search AI and work at the intersection of industry leading
-  
-global scale. We apply breakthrough research, leveraging models like Gemini, to launch high-impact products that help billions ask any question and get things done. If you want to drive the future of AI in Search and work with world-class experts to deliver tangible, global impact and continuous innovation, this is the place.
-
-Individual pay is determined by factors including job-related skills, experience, and relevant education or training.
-  
-  
-US: $192000 - $278000 (USD) + 20% bonus target + equity + benefits  
-  
-Learn more about benefits at Google.
-
-**Responsibilities**
---------------------
-
-* Explore deep dives to understand user journeys, especially as they navigate around the Google Search product.
-* Measure successful whole-Search outcomes, as well as attribution of these outcomes to individual product elements.
-* Understand the impact of design changes through A/B tests and other data methods (causal inference, pre-post, diff-in-diff, etc.).
-* Collaborate with other data scientists working on parts of the product to triangulate the broader story.
-* Direct communication to Search executives and broader (outside of search) stakeholders.
-
-Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form.</description>
         <pubDate>2026-12-15</pubDate>
     </item>
     
@@ -1273,6 +1158,172 @@ Paid spend is growing quickly, and usage-based revenue makes customer value hard
 fal provides equal employment opportunities to applicants and employees without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, disability, or any other classification protected by applicable law.
 
 Compensation Range: $190K - $230K</description>
+        <pubDate>2026-12-15</pubDate>
+    </item>
+    
+    <item>
+        <title>Senior Research Data Scientist, Storage Analytics - - Google</title>
+        <link>https://www.indeed.com/viewjob?jk=423bd4bab6be6422</link>
+        <description>In most instances, this position requires in-person interviews as part of the hiring process
+
+### **Minimum qualifications:**
+
+* Master's degree in Statistics, Data Science, Mathematics, Physics, Economics, Operations Research, Engineering, or a related quantitative field.
+* 5 years of experience using analytics to solve product or business problems, coding (e.g., Python, R, SQL), querying databases or statistical analysis, or 3 years of experience with a PhD degree.
+* Experience with statistical modeling, causal inference, A/B testing, or experimental design.
+* Experience in data analysis, working with databases and querying, including identifying trends, generating summary statistics, and drawing insights from quantitative and qualitative data.
+* Experience with mathematical modeling.
+* Experience in developing forecasting models and scripting in SQL.
+
+  
+
+### **Preferred qualifications:**
+
+* PhD degree or equivalent practical experience.
+* 8 years of experience using analytics to solve product or business problems, coding (e.g., Python, R, SQL), querying databases or statistical analysis, or 6 years of experience with a PhD degree.
+* Experience using statistical analysis and analytics frameworks.
+* Experience building statistical and probabilistic models.
+* Experience in compute technologies, storage, or hardware architecture.
+* Research experience.
+
+**About the job**
+-----------------
+
+Storage Analytics’ mission is to measure, optimize, and shape the cost, reliability, and performance of Google’s current and future storage stack and the compute/AI fleets it powers. Partnering with Dev teams and leadership across 0-4 year horizons, we answer foundational questions and navigate complex trade-offs through statistical and explanatory modeling, telemetry innovation, cross-stack perspectives, and rigorous justifications that can evolve with changing assumptions. Our impact is reflected in trusted results and production outcomes: driving architectural decisions, co-creating control loops, and proving early when not to do something.Individual pay is determined by factors including job-related skills, experience, and relevant education or training.
+  
+  
+US: $174000 - $252000 (USD) + 15% bonus target + equity + benefits  
+  
+Learn more about benefits at Google.
+
+**Responsibilities**
+--------------------
+
+* Solve complex problems for large-scale systems to optimize data center and storage designs in an increasingly heterogeneous fleet.
+* Design and prototype investigative models, simulation models, and data pipelines to optimize storage performance.
+* Design and analyze production experiments across Google Cloud Storage, Blobstore, Colossus, and other storage systems.
+* Extract signals and draw insights from massive data sets across Google Cloud Storage, Blobstore, Colossus, and other storage systems.
+* Explore AI and machine learning methods for storage and complex systems to drive innovation.
+
+Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form.</description>
+        <pubDate>2026-12-15</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Product Data Scientist, Gmail, Chat, Calendar - Google</title>
+        <link>https://www.indeed.com/viewjob?jk=35ca545801810765</link>
+        <description>In most instances, this position requires in-person interviews as part of the hiring process.
+
+The application window will be open until at least December 29, 2026. This opportunity will remain online based on business needs which may be before or after the specified date.
+
+Applicants in San Francisco: Qualified applications with arrest or conviction records will be considered for employment in accordance with the San Francisco Fair Chance Ordinance for Employers and the California Fair Chance Act.
+
+In accordance with Washington state law, we are highlighting our comprehensive benefits package, which is available to all eligible US based employees. Benefits for this role include:  
+
+* Health, dental, vision, life, disability insurance
+* Retirement Benefits: 401(k) with company match
+* Paid Time Off: 20 days of vacation per year, accruing at a rate of 6.15 hours per pay period for the first five years of employment
+* Sick Time: 40 hours/year (increased to 69 hours/year for Seattle) including 5 discretionary sick days per instance
+* Maternity Leave (Short-Term Disability + Baby Bonding): 28-30 weeks
+* Baby Bonding Leave: 18 weeks
+* Holidays: 13 paid days per year
+
+  
+Note: By applying to this position you will have an opportunity to share your preferred working location from the following: **Sunnyvale, CA, USA; Boulder, CO, USA; Kirkland, WA, USA; New York, NY, USA; Seattle, WA, USA; San Francisco, CA, USA**.
+
+### **Minimum qualifications:**
+
+* Bachelor's degree in Statistics, Mathematics, Data Science, Engineering, Physics, Economics, or a related quantitative field.
+* 10 years of work experience using analytics to solve product or business problems, performing statistical analysis, and coding (e.g., Python, R, SQL) (or 8 years work experience and a Master's degree).
+
+  
+
+### **Preferred qualifications:**
+
+* Master's degree in Statistics, Mathematics, Data Science, Engineering, Physics, Economics, or a related quantitative field.
+* 12 years of work experience using analytics to solve product or business problems, performing statistical analysis, and coding (e.g., Python, R, SQL).
+
+**About the job**
+-----------------
+
+Help serve Google's worldwide user base of more than a billion people. Data Scientists provide quantitative support, market understanding and a strategic perspective to our partners throughout the organization. As a data-loving member of the team, you serve as an analytics expert for your partners, using numbers to help them make better decisions. You will weave stories with meaningful insight from data. You'll make critical recommendations for your fellow Googlers in Engineering and Product Management. You relish tallying up the numbers one minute and communicating your findings to a team leader the next.
+
+The Communications and Time Management (CTM) Data Science team shapes decision-making and provides actionable insights to guide product development for Gmail, Chat, and Calendar.  
+  
+As a Data Scientist/Analytics Engineer, you will work closely with product and engineering teams to build products enjoyed by 3B+ users.
+
+Google Cloud accelerates every organization’s ability to digitally transform its business and industry. We deliver enterprise-grade solutions that leverage Google’s cutting-edge technology, and tools that help developers build more sustainably. Customers in more than 200 countries and territories turn to Google Cloud as their trusted partner to enable growth and solve their most critical business problems.
+
+Individual pay is determined by factors including job-related skills, experience, and relevant education or training.
+  
+  
+US: $192000 - $278000 (USD) + 20% bonus target + equity + benefits  
+  
+Learn more about benefits at Google.
+
+**Responsibilities**
+--------------------
+
+* Lead the research and development of metric frameworks that quantify user engagement and productivity. Pioneer new methodologies to evaluate the effectiveness, user adoption, and efficiency gains of GenAI and agentic tooling embedded within Workspace products.
+* Act as the strategic connective tissue between product engineering and central data infrastructure teams. Rather than just identifying gaps, you will marshal resources, influence partner roadmaps, and drive complex, multi-team telemetry and infrastructure projects from inception to execution.
+* Design and build scalable data models and analytical architecture that connect data across multiple distinct product domains, ensuring cohesion rather than isolated, product-specific silos.
+* Scope and drive initiatives to enable self-serve analytics. Design unified semantic layers, governed metric stores, and high-impact executive dashboards, while leading next-generation AI-powered self-serve tooling.
+
+Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form.</description>
+        <pubDate>2026-12-15</pubDate>
+    </item>
+    
+    <item>
+        <title>Search Design System Data Scientist - Google</title>
+        <link>https://www.indeed.com/viewjob?jk=b3dad5d92387e6e0</link>
+        <description>In most instances, this position requires in-person interviews as part of the hiring process.  
+Note: By applying to this position you will have an opportunity to share your preferred working location from the following: **Mountain View, CA, USA; New York, NY, USA**.
+
+### **Minimum qualifications:**
+
+* Bachelor's degree in Statistics, Mathematics, Data Science, Engineering, Physics, Economics, or a related quantitative field.
+* 10 years of work experience using analytics to solve product or business problems, performing statistical analysis, and coding (e.g., Python, R, SQL) or 8 years of work experience with a Master's degree.
+
+  
+
+### **Preferred qualifications:**
+
+* Master's degree in Statistics, Mathematics, Data Science, Engineering, Physics, Economics, or a related quantitative field.
+* 12 years of work experience using analytics to solve product or business problems, performing statistical analysis, and coding (e.g., Python, R, SQL).
+* Experience working on user-navigation problems.
+* Experience working on user journeys, especially with AI as your co-pilot.
+* Experience collaborating with other Staff-level data scientists on cross-cutting problems.
+
+**About the job**
+-----------------
+
+Google Search needs no introduction as the most important consumer product of the last 25 years. We are in the process of reinventing Google Search along all fronts to be the most important consumer product of the next 25 years, with AI the foremost of those fronts. This role will be focused on the cross-cutting Search product experience as we unify the existing AI sections with Classic Search to build the best of both worlds. Among DS roles, this is one of the most product-focused.
+
+This is a cross-cutting role as we redesign the Search experience over 2027 to build something that is the best of all worlds for users, combining the things they love about Classic Search with the wonder that AI is bringing to the world. This role will partner directly with PMs, designers, and engineers as we architect, build, test, and eventually launch a new end-to-end search product experience. We have some experiments already running but expect the bulk of this work to land over 2027.
+
+In this role, you will touch many parts of the search product, which will mean working with and learning from other data scientists as well as synthesizing work from a collective group.
+
+Join Google Search AI and work at the intersection of industry leading
+  
+global scale. We apply breakthrough research, leveraging models like Gemini, to launch high-impact products that help billions ask any question and get things done. If you want to drive the future of AI in Search and work with world-class experts to deliver tangible, global impact and continuous innovation, this is the place.
+
+Individual pay is determined by factors including job-related skills, experience, and relevant education or training.
+  
+  
+US: $192000 - $278000 (USD) + 20% bonus target + equity + benefits  
+  
+Learn more about benefits at Google.
+
+**Responsibilities**
+--------------------
+
+* Explore deep dives to understand user journeys, especially as they navigate around the Google Search product.
+* Measure successful whole-Search outcomes, as well as attribution of these outcomes to individual product elements.
+* Understand the impact of design changes through A/B tests and other data methods (causal inference, pre-post, diff-in-diff, etc.).
+* Collaborate with other data scientists working on parts of the product to triangulate the broader story.
+* Direct communication to Search executives and broader (outside of search) stakeholders.
+
+Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form.</description>
         <pubDate>2026-12-15</pubDate>
     </item>
     
@@ -1515,516 +1566,63 @@ https://zetaglobal.com/press/?cat=press-releases
     </item>
     
     <item>
-        <title>Data Scientist-1 - Shipt</title>
-        <link>https://www.indeed.com/viewjob?jk=732e3b01a9979f58</link>
-        <description>**Impact**
-==========
-
-At Shipt, connecting customers with the products they love relies on an intelligent, agile delivery network. The Network Planning &amp; Strategic Insights Data Science team acts as the analytical engine behind Shipt’s logistics footprint (coverage), delivery bundling simulation systems, and strategic insights across network planning. We combine Operations Research (OR), Reinforcement Learning (RL), Geospatial Modeling, Machine Learning (ML) and Causal Inference to maximize reach, simulate operational trade-offs and drive unit economics — specifically optimizing Cost Per Package (CPP) and Deliveries Per Hour (DPH) — before changes are deployed in the real world.  
-  
-We are seeking an analytical, curious, and execution-focused Data Scientist to join our growing team. This role is ideal for an early-to-mid-career practitioner looking to solve complex, real-world logistics and marketplace problems at scale.  
-  
-While no two days are the same, you will support broad strategic initiatives across network expansion, store coverage, and order bundling while bringing (or rapidly developing) specialized depth in areas such as optimization, reinforcement learning, causal inference, or experimentation. You will work alongside other data scientists as well as partners in Operations, Product, and Engineering teams to turn operational data into clear, actionable strategic decisions.  
-  
-Key Responsibilities  
-  
-Simulation &amp; Bundling Analysis: Support the development and execution of pre-production bundling and batching simulations. Help evaluate operational trade-offs (e.g., multi-order bundling configurations, hold-time SLAs, store selection) using synthetic data and historical order distributions.  
-  
-Network Coverage &amp; Geospatial Modeling: Assist in building spatial coverage and density models (leveraging H3 hex grids and GIS tools) to evaluate geographic expansion opportunities, dark-mode testing, and store footprint efficiency.  
-  
-Strategic Insights &amp; Exploratory Analytics: Conduct deep-dive exploratory data analysis (EDA) on emerging and immature business lines to diagnose fulfillment bottlenecks, quantify risks, and uncover high-impact optimization levers.  
-  
-Experimentation &amp; Causal Measurement: Design, size, and analyze A/B tests and quasi-experiments (e.g., Difference-in-Differences, Synthetic Controls) to measure the true impact of network and policy changes where traditional randomization isn't feasible.  
-  
-Model Prototyping &amp; Engineering Hygiene: Write clean, reproducible, well-tested Python and SQL code. Build automated validation pipelines, maintain feature hygiene, and collaborate with other data scientists and partner teams to transition prototypes into production-grade solutions and services.  
-  
-Cross-Functional Storytelling: Translate complex simulation outputs, statistical findings, and unit-economic trade-offs into clear, concise recommendations for stakeholders across Operations, Product, and Finance.
-
-**What You’ll Need to Be Successful**
-=====================================
-
-* **Education:** You have a Bachelor’s degree in a quantitative field (Data Science, Operations Research, Statistics, Mathematics, Computer Science, Economics, or Engineering); Master’s degree preferred.
-* **Experience:** You have 2+ years of hands-on industry experience (or equivalent applied research/internship experience) solving quantitative problems with real-world data.
-* **Programming &amp; Data Manipulation:** You have strong proficiency in **Python** (pandas, polars, NumPy, SciPy, scikit-learn) and **SQL** for querying and manipulating large-scale datasets.
-* **Statistical &amp; Experimental Rigor:** Solid foundation in probability, statistical inference, hypothesis testing, and A/B testing methodologies.
-* **Specialized Technical Exposure:** You have foundational knowledge or practical experience in **at least one** of the following specialized domains:
-  + *Operations Research / Optimization:* Linear/Mixed-Integer Programming (LP/MIP), routing heuristics, or solvers (OR-Tools, Gurobi, PuLP).
-  + *Reinforcement Learning &amp; Adaptive Modeling: Markov Decision Processes (MDPs), multi-armed bandits, Bayesian learning, online learning, or adaptive policy modeling.*
-  + *Simulation Science &amp; Synthetic Modeling: Discrete-event simulation (SimPy), agent-based modeling, Monte Carlo methods, or synthetic data generation for scenario stress-testing.*
-  + *Causal Inference:* Difference-in-Differences (DiD), propensity score matching, or synthetic control methods.
-* **Communication:** You have ability to clearly explain technical methodologies and business trade-offs to both technical peers and non-technical partners.
-
-**Preferred Qualifications**
-----------------------------
-
-* You have experience working with geospatial data and discrete global grid systems (e.g., H3, OSRM).
-* You have familiarity with last-mile/same-day delivery, supply chain, logistics, or multi-sided marketplace unit economics (e.g., batching, routing, supply/demand balancing).
-* You have experience with software engineering best practices (Git, unit testing, CI/CD).
-* You have exposure to LLM/Agentic AI workflows for automating analytical or operational decision pipelines.
-
-**Skills &amp; Education**
-======================
-
-This list includes key skills used in this job but is not inclusive of all skills needed for the role. Please see any required education below.
-
-  
-Analytics, Machine Learning (ML), Python (Programming Language)Bachelor's Degree or equivalent experience | Required
-
-Pay Range:
-
-$76,100-$140,000
-
-*Please note that the pay range above is a guideline, and individual total compensation will vary based on factors such as qualifications, skill level, competencies, and work location.*
-
-**Work Arrangement**
-====================
-
-To foster connection while offering continued flexibility, hybrid team members have the following in-office expectations:
-
-Hybrid roles in Birmingham, AL typically work in-office at least 2 days per week, with core in-office days on Wednesdays and Thursdays.
-
-Hybrid roles in Minneapolis, MN typically work in-office at least 1 day per week on either Tuesday, Wednesday, or Thursday.
-
-Hybrid roles in San Francisco, CA typically work in-office at least 1 day per week between Monday and Thursday.
-
-Certain roles may require in-office presence on a full-time basis. Please work with your recruiter to learn more about the classification of this role.
-
-**About Shipt**
-===============
-
-Shipt is a retail tech company that connects people to reliable, high-quality delivery with a personal touch. Shipt connects customers to the things they want from the stores they love, retail businesses to more satisfied customers, and workers to new earning opportunities.
-
-At Shipt, we aim to put our team first to boost a sense of belonging, spark opportunities for growth, provide unique benefits and commit to giving back to our communities in ways that make life better, both personally and professionally. We understand that our service, our culture, and our connection to our communities are only made better by every single person who shows up to work here every day. Learn More.
-
-Shipt is an independently operated, wholly owned subsidiary of Target Corporation and available in more than 5,000 U.S. cities. Shipt was founded and is headquartered in Birmingham, Alabama. For more information, please visit Shipt’s company site at Shipt.com.
-
-*We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, color, national origin, ethnicity, religion or religious belief, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, military or veteran status, disability, or any other characteristic protected by law.*
-
-*Please inform your recruiting contact upon initial connection if you need a reasonable accommo</description>
-        <pubDate>2026-12-11</pubDate>
-    </item>
-    
-    <item>
-        <title>Machine Learning Engineer - Shipt</title>
-        <link>https://www.indeed.com/viewjob?jk=c51c2fc674560895</link>
-        <description>**Impact**
-==========
-
-At Shipt, connecting customers with the products they love relies on an intelligent, agile delivery network. The Network Planning &amp; Strategic Insights Data Science team acts as the analytical engine behind Shipt’s logistics footprint (coverage), delivery bundling simulation systems, and strategic insights across network planning. We combine Operations Research (OR), Reinforcement Learning (RL), Geospatial Modeling, Machine Learning (ML) and Causal Inference to maximize reach, simulate operational trade-offs and drive unit economics — specifically optimizing Cost Per Package (CPP) and Deliveries Per Hour (DPH) — before changes are deployed in the real world.  
-  
-We are seeking a system-minded, curious, and execution-focused Machine Learning Engineer to join our growing team. This role is ideal for an early-to-mid-career practitioner looking to build, deploy, and scale production ML models and simulation engines for complex, real-world logistics and marketplace problems.  
-  
-While no two days are the same, you will support broad strategic initiatives across network expansion, store coverage, and order bundling while bringing specialized depth in ML deployment, model serving, optimization, reinforcement learning, or production simulation pipelines. You will work alongside data scientists, software engineers, and partners across Operations, Product, and Engineering teams to transform models into scalable production systems driving real-time strategic decisions.  
-  
-Key Responsibilities  
-  
-Simulation &amp; Bundling Analysis: Support the development and execution of pre-production bundling and batching simulations. Help evaluate operational trade-offs (e.g., multi-order bundling configurations, hold-time SLAs, store selection) using synthetic data and historical order distributions.  
-  
-Network Coverage &amp; Geospatial Modeling: Assist in building spatial coverage and density models (leveraging H3 hex grids and GIS tools) to evaluate geographic expansion opportunities, dark-mode testing, and store footprint efficiency.  
-  
-Experimentation &amp; Causal Measurement: Design, size, and analyze A/B tests and quasi-experiments (e.g., Difference-in-Differences, Synthetic Controls) to measure the true impact of network and policy changes where traditional randomization isn't feasible.  
-  
-Production MLOps &amp; Engineering Hygiene: Architect, deploy, and maintain scalable ML production pipelines, model serving microservices, real-time stream processing (Kafka), and feature stores. Write clean, modular, and well-tested Python/SQL code adhering to strong software engineering best practices (testing, CI/CD, Docker, automated monitoring).  
-  
-Cross-Functional Storytelling: Translate complex simulation outputs, statistical findings, and unit-economic trade-offs into clear, concise recommendations for stakeholders across Operations, Product, and Finance.
-
-**What You’ll Need to Be Successful**
-=====================================
-
-* **Education:** You have a Bachelor’s degree in Computer Science, Machine Learning, Data Science, Operations Research, Engineering, Mathematics, or a related quantitative field; Master’s degree preferred.
-* **Experience:** You have 2+ years of hands-on industry experience building, deploying, and maintaining production machine learning models and scalable data/software pipelines.
-* **Programming &amp; Systems Infrastructure:** You have strong proficiency in **Python** (pandas, NumPy, PyTorch/TensorFlow, scikit-learn) and **SQL**, along with hands-on experience with Docker, CI/CD pipelines, Git, testing frameworks, and low-latency APIs for ML deployment.
-* **Specialized Technical Exposure:** You have foundational knowledge or practical experience in **at least one** of the following specialized domains:
-  + *Operations Research / Optimization:* Linear/Mixed-Integer Programming (LP/MIP), routing heuristics, or solvers (OR-Tools, Gurobi, PuLP).
-  + *Reinforcement Learning &amp; Adaptive Modeling: Markov Decision Processes (MDPs), multi-armed bandits, Bayesian learning, online learning, or adaptive policy modeling.*
-  + *Simulation Science &amp; Synthetic Modeling: Discrete-event simulation (SimPy), agent-based modeling, Monte Carlo methods, or synthetic data generation for scenario stress-testing.*
-* **Communication:** You have ability to clearly explain technical methodologies and business trade-offs to both technical peers and non-technical partners.
-
-**Preferred Qualifications**
-----------------------------
-
-* You have experience working with geospatial data and discrete global grid systems (e.g., H3, OSRM).
-* You have familiarity with last-mile/same-day delivery, supply chain, logistics, or multi-sided marketplace unit economics (e.g., batching, routing, supply/demand balancing).
-* You have exposure to LLM/Agentic AI workflows for automating analytical or operational decision pipelines.
-
-**Skills &amp; Education**
-======================
-
-This list includes key skills used in this job but is not inclusive of all skills needed for the role. Please see any required education below.
-
-  
-Machine Learning (ML)Bachelor's Degree or equivalent experience | Required
-
-Pay Range:
-
-$76,100-$140,000
-
-*Please note that the pay range above is a guideline, and individual total compensation will vary based on factors such as qualifications, skill level, competencies, and work location.*
-
-**Work Arrangement**
-====================
-
-To foster connection while offering continued flexibility, hybrid team members have the following in-office expectations:
-
-Hybrid roles in Birmingham, AL typically work in-office at least 2 days per week, with core in-office days on Wednesdays and Thursdays.
-
-Hybrid roles in Minneapolis, MN typically work in-office at least 1 day per week on either Tuesday, Wednesday, or Thursday.
-
-Hybrid roles in San Francisco, CA typically work in-office at least 1 day per week between Monday and Thursday.
-
-Certain roles may require in-office presence on a full-time basis. Please work with your recruiter to learn more about the classification of this role.
-
-**About Shipt**
-===============
-
-Shipt is a retail tech company that connects people to reliable, high-quality delivery with a personal touch. Shipt connects customers to the things they want from the stores they love, retail businesses to more satisfied customers, and workers to new earning opportunities.
-
-At Shipt, we aim to put our team first to boost a sense of belonging, spark opportunities for growth, provide unique benefits and commit to giving back to our communities in ways that make life better, both personally and professionally. We understand that our service, our culture, and our connection to our communities are only made better by every single person who shows up to work here every day. Learn More.
-
-Shipt is an independently operated, wholly owned subsidiary of Target Corporation and available in more than 5,000 U.S. cities. Shipt was founded and is headquartered in Birmingham, Alabama. For more information, please visit Shipt’s company site at Shipt.com.
-
-*We are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, color, national origin, ethnicity, religion or religious belief, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, military or veteran status, disability, or any other characteristic protected by law.*
-
-*Please inform your recruiting contact upon initial connection if you need a reasonable accommodation. If you need assistance filling out a job application, please complete this* *form**.*  
-  
-*For technical interviews, Shipt uses an online coding platform. In the event you may need a reasonable accommodation to use the online coding platform, please connect with your recruiter.*
-
-*Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applica</description>
-        <pubDate>2026-12-11</pubDate>
-    </item>
-    
-    <item>
-        <title>(USA) Principal, Data Scientist - Walmart Data Ventures</title>
-        <link>https://www.linkedin.com/jobs/view/4493456843</link>
-        <description>Position Summary...Role summary: We are seeking a Principal Data Scientist to lead the development of computer vision capabilities for Walmart store use cases. In this hands-on role, you will translate complex retail challenges into scalable AI solutions that interpret visual data, generate actionable insights, and support better operational decisions. You will lead the data science lifecycle, from problem framing and data strategy to model development, evaluation, and production deployment. You will partner with product, engineering, data science, and business teams to deliver measurable impact. As a technical leader, you will set direction, mentor team members, and advance computer vision capabilities across store environments. About the team: Walmart Data Ventures powers the data and AI platform supporting the world’s largest retailer’s suppliers. The Walmart Scintilla team transforms extensive data into actionable insights, recommendations, and innovations that enhance customer, merchant, and supplier outcomes. This team leads advancements in generative AI, agentic intelligence, machine learning, measurement, and causal inference to redefine retail experiences, optimize operations, and develop new business models. Joining this team offers the opportunity to lead cutting-edge AI initiatives that set industry standards and drive significant impact across the retail ecosystem.
-  
-  
-What you'll do...What you'll do:
-  
-  
-
-* Lead the development of computer vision capabilities for Walmart store use cases, translating business challenges into well-defined AI problems.
-* Design and develop models for visual recognition, object detection, segmentation, and other relevant tasks.
-* Define data collection, labeling, and evaluation strategies to ensure models perform across store environments.
-* Explore vision foundation models and multimodal techniques where they can improve performance or enable new capabilities.
-* Partner with engineering teams to deploy, monitor, and improve production solutions.
-* Measure technical performance and business impact.
-* Set technical direction, mentor data scientists, and collaborate with product and business stakeholders.
-
-What you'll bring:
-  
-  
-
-* Deep, hands-on expertise in computer vision, including object detection, image classification, segmentation, or visual recognition.
-* Strong understanding of deep learning architectures and experience training, fine-tuning, and evaluating vision models using PyTorch or TensorFlow.
-* Experience building representative image datasets and defining data labeling and quality strategies.
-* Ability to evaluate model performance across real-world conditions and connect technical results to business outcomes.
-* Strong Python programming skills and experience bringing machine learning solutions into production.
-* Ability to frame ambiguous problems, set technical direction, mentor data scientists, and influence cross-functional teams.
-* Experience with vision-language or multimodal models is a plus.
-
-At Walmart, we offer competitive pay as well as performance-based bonus awards and other great benefits for a happier mind, body, and wallet. Health benefits include medical, vision and dental coverage. Financial benefits include 401(k), stock purchase and company-paid life insurance. Paid time off benefits include PTO (including sick leave), parental leave, family care leave, bereavement, jury duty, and voting. Other benefits include short-term and long-term disability, company discounts, Military Leave Pay, adoption and surrogacy expense reimbursement, and more. You will also receive PTO and/or PPTO that can be used for vacation, sick leave, holidays, or other purposes. The amount you receive depends on your job classification and length of employment. It will meet or exceed the requirements of paid sick leave laws, where applicable. For information about PTO, see https://one.walmart.com/notices. Live Better U is a Walmart-paid education benefit program for full-time and part-time associates in Walmart and Sam's Club facilities. Programs range from high school completion to bachelor's degrees, including English Language Learning and short-form certificates. Tuition, books, and fees are completely paid for by Walmart.
-  
-  
-Eligibility requirements apply to some benefits and may depend on your job classification and length of employment. Benefits are subject to change and may be subject to a specific plan or program terms.
-  
-  
-**For Information About Benefits And Eligibility, See One.Walmart.**
-Sunnyvale, California US-11657: The annual salary range for this position is $143,000.00 - $286,000.00
-  
-  
-Bellevue, Washington US-11663: The annual salary range for this position is $132,000.00 - $264,000.00 Additional compensation includes annual or quarterly performance bonuses. Additional compensation for certain positions may also include :
-  
-  
-
-* Stock
-
-ㅤ
-  
-  
-ㅤ
-  
-  
-ㅤ
-  
-  
-ㅤ
-  
-  
-‎
-  
-  
-**Minimum Qualifications...**
-**Outlined below are the required minimum qualifications for this position. If none are listed, there are no minimum qualifications.**
-Option 1: Bachelors degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 5 years' experience in an analytics related field. Option 2: Masters degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 3 years' experience in an analytics related field. Option 3: 7 years' experience in an analytics or related field
-  
-  
-**Preferred Qualifications...**
-**Outlined below are the optional preferred qualifications for this position. If none are listed, there are no preferred qualifications.**
-Data science, machine learning, optimization models, PhD in Machine Learning, Computer Science, Information Technology, Operations Research, Statistics, Applied Mathematics, Econometrics, Publications or active peer reviewer in related journals or conference, Successful completion of one or more assessments in Python, Spark, Scala, or R, Using open source frameworks (for example, scikit learn, tensorflow, torch), We value candidates with a background in creating inclusive digital experiences, demonstrating knowledge in implementing Web Content Accessibility Guidelines (WCAG) 2.2 AA standards, assistive technologies, and integrating digital accessibility seamlessly. The ideal candidate would have knowledge of accessibility best practices and join us as we continue to create accessible products and services following Walmart’s accessibility standards and guidelines for supporting an inclusive culture.
-  
-  
-Primary Location...
-  
-  
-1345 Crossman Ave, Sunnyvale, CA 94089-1114, United States of America
-  
-  
-Walmart and its subsidiaries are committed to maintaining a drug-free workplace and has a no tolerance policy regarding the use of illegal drugs and alcohol on the job. This policy applies to all employees and aims to create a safe and productive work environment.</description>
-        <pubDate>2026-12-17</pubDate>
-    </item>
-    
-    <item>
-        <title>Staff Research Data Scientist - Google</title>
-        <link>https://www.linkedin.com/jobs/view/4486038327</link>
+        <title>Staff Data Scientist, Rider Experience - Lyft</title>
+        <link>https://www.linkedin.com/jobs/view/4503904629</link>
         <description>None</description>
-        <pubDate>2026-12-16</pubDate>
+        <pubDate>2026-12-18</pubDate>
     </item>
     
     <item>
-        <title>Staff Research Data Scientist - Google</title>
-        <link>https://www.linkedin.com/jobs/view/4486043254</link>
-        <description>Applicants in San Francisco: Qualified applications with arrest or conviction records will be considered for employment in accordance with the San Francisco Fair Chance Ordinance for Employers and the California Fair Chance Act.
-  
-  
-Note: By applying to this position you will have an opportunity to share your preferred working location from the following:
-**San Francisco, CA, USA; Sunnyvale, CA, USA**
-.
-**Minimum qualifications:**
-
-* Master's degree in Statistics, Data Science, Mathematics, Physics, Economics, Operations Research, Engineering, or a related quantitative field.
-* 8 years of experience using analytics to solve product or business problems, coding (e.g., Python, R, SQL), querying databases or statistical analysis.
-* Experience with Machine Learning research and developing new methodologies or algorithms.
-* Experience with Large Language Models (LLMs), Natural Language Processing (NLP), or Generative AI.
-* Experience with Machine Learning algorithms and statistical modeling.
-* Experience with cyber threat research.
-
-**Preferred qualifications:**
-
-* PhD in Computer Science, Data Science, Statistics, Electrical Engineering, or a related quantitative field.
-* 7 years of experience designing, validating, and deploying machine learning models, statistical methods, or generative AI systems into production.
-* 2 years of applied experience within cybersecurity, security operations, threat intelligence, fraud/abuse, or vulnerability research.
-* Experience acting as a Technical Lead, workstream owner, or principal researcher directing technical projects end-to-end across cross-functional teams.
-* Experience addressing distribution shifts, concept drift, or adversarial attacks in high-stakes or non-stationary environments.
-* Experience in production-grade development using programming languages and modern deep learning ecosystems.
-
-**About The Job**
-The Google Cloud GUSTO AI Data Science Research team develops innovative, data-driven solutions to today’s most challenging cybersecurity problems. By leveraging data derived from Google's unparalleled view of the threat landscape, our cross-functional, applied research team experiments and delivers impactful findings for both our customers and the broader cybersecurity industry.
-  
-  
-As a Staff Research Data Scientist (Tech Lead) you will define the technical goal, drive applied research agendas, and lead the technical execution of machine learning, deep learning, and generative AI initiatives across Google SecOps, Google Threat Intelligence, and other key cybersecurity product areas in Google Cloud.
-  
-  
-In this role, you will manage high-ambiguity, adversarial security problems at Google scale. You will act as the principal research driver and technical lead across initiatives such as agentic security operations, threat intelligence reasoning and contextualization, security-specialized LLMs/foundation models, and dark web threat detection. As a Tech Lead, you will bridge the gap between breakthrough AI research and enterprise-grade deployment: architecting novel research prototypes, steering data strategy, aligning roadmaps with cross-functional SWE and Product leaders, and mentoring junior researchers. You will represent Google's security research externally through high-impact publications, patents, and conference presentations, shaping how the broader AI Security industry defends against advanced threat actors.
-  
-  
-Individual pay is determined by factors including job-related skills, experience, and relevant education or training.
-  
-  
-US: $207000 - $300000 (USD) + 20% bonus target + equity + benefits
-  
-  
-**Responsibilities**
-Learn more about benefits at Google .
-  
-  
-
-* Define and drive the multi-quarter research strategy and technical roadmap at the nexus of machine learning for security, AI-powered security operations, and autonomous threat investigation and response.
-* Serve as the Technical Lead (TL) for applied research workstreams, translating ambiguous threat challenges into structured, high-impact AI/ML modeling solutions with landed product impact.
-* Architect state-of-the-art model architectures and agentic systems, balancing theoretical novelty with low-latency, resilient inference in adversarial environments.
-* Architect end-to-end data acquisition and curation strategies across massive, heterogeneous security telemetry; establish benchmarks and evaluation pipelines for robust model assessment.
-* Partner with Engineering (SWE) and Product Management (PM) leadership to establish shared architectural roadmaps, govern production ML deployments, and lead continuous post-deployment telemetry and feedback loops.
-
-Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form .</description>
-        <pubDate>2026-12-15</pubDate>
-    </item>
-    
-    <item>
-        <title>Staff Data Scientist, Marketplace Intelligence and Forecasting - Airbnb</title>
-        <link>https://www.linkedin.com/jobs/view/4502250294</link>
+        <title>Principal Data Scientist, Analytics - LiveRamp</title>
+        <link>https://www.linkedin.com/jobs/view/4486791886</link>
         <description>None</description>
-        <pubDate>2026-12-14</pubDate>
+        <pubDate>2026-12-18</pubDate>
     </item>
     
     <item>
-        <title>Principal Data and Applied Scientist, Finance and Spend Autonomous Suite, Palo Alto - SAP</title>
-        <link>https://www.linkedin.com/jobs/view/4458683543</link>
-        <description>None</description>
-        <pubDate>2026-12-14</pubDate>
-    </item>
-    
-    <item>
-        <title>Principal Applied Scientist - Robotics - Oracle</title>
-        <link>https://www.linkedin.com/jobs/view/4448070557</link>
-        <description>**Job Description**
-The IC4 Applied Scientist for Robotics, Perception, and Embodied AI will serve as a senior technical leader responsible for defining, prototyping, and delivering AI capabilities for commercially viable robotic systems. This role partners across science, software engineering, product, and hardware teams to identify high-impact opportunities, translate ambiguous product needs into research and engineering roadmaps, and guide end-to-end solution development from data collection and experimentation through production deployment. The scientist will lead applied research in multi-sensor fusion, real-time signals, perception, multimodal reasoning, reinforcement learning, and action-conditioned planning, with a strong bias for hands-on execution and full-stack delivery.
-  
-  
-**Responsibilities**
-**Key Responsibilities**
-Solution Identification and Strategy
-  
-  
-
-* Partner with science, engineering, product, and hardware leaders to identify strategic product needs where robotics, perception, and embodied AI can create measurable customer and business impact.
-* Evaluate academic literature, industry benchmarks, robotics platforms, and commercially viable robot APIs to assess feasibility, technical difficulty, and delivery risks.
-* Break down ambiguous robotics and AI problems into clear research plans, model architectures, data requirements, evaluation criteria, and production milestones.
-* Set science quality standards for applied robotics workstreams, including perception accuracy, latency, robustness, safety, reliability, and operational feedback metrics.
-* Prioritize solutions using the scientific process, including modeling approaches, evaluation techniques, data collection strategies, and risk/reward tradeoffs.
-
-Applied Research and Model Development
-  
-  
-
-* Lead the design and execution of research programs and POCs for sensors, multi-sensor fusion, real-time signal processing, and perception systems.
-* Develop and guide approaches for object detection, tracking, activity recognition, scene understanding, and related perception capabilities in real-world environments.
-* Advance multimodal AI systems that combine signals such as camera, depth, lidar, audio, telemetry, proprioception, and task context.
-* Apply reinforcement learning, action-conditioned planning, decision-making, and reasoning methods to enable robot behaviors that are robust, measurable, and product-relevant.
-* Define dataset strategy, data quality criteria, labeling approaches, simulation or synthetic data opportunities, and evaluation protocols for robotics and embodied AI use cases.
-* Guide model training, fine-tuning, optimization, inference design, and compute/latency tradeoffs for real-time or near-real-time deployment scenarios.
-
-Solution Delivery and Production Integration
-  
-  
-
-* Lead full-stack execution across experimentation, data pipelines, model development, evaluation, deployment integration, and production monitoring.
-* Partner closely with software engineering, machine learning engineering, hardware teams, and product stakeholders to integrate AI capabilities into robotic systems and services.
-* Evaluate and review high-complexity code, establish best practices for repositories, version control, code review, documentation, testing, and delivery readiness.
-* Define operational metrics and user feedback loops to assess delivered solutions in production and inform future technical strategy.
-* Serve as an escalation point for complex robotics, AI, perception, and systems integration issues, driving root-cause analysis and durable solutions.
-
-Research Leadership and Influence
-  
-  
-
-* Demonstrate thought leadership in at least one business-critical area such as robot perception, multimodal systems, sensor fusion, reinforcement learning, or embodied AI.
-* Translate research insights into clear technical recommendations, patents, white papers, design documents, demos, or conference-quality publications where appropriate.
-* Mentor and guide scientists and engineers, raising the bar for applied research rigor, experimentation quality, and production readiness.
-* Establish productive collaborations with internal teams, external research groups, academic partners, or commercial robotics ecosystem partners where relevant.
-
-Core Competencies
-  
-  
-
-* Bias for action with a strong hands-on orientation; able to move from ambiguous idea to prototype, evaluation, and production path quickly.
-* Ability to execute full-stack AI workflows spanning data, experimentation, modeling, evaluation, APIs, deployment, and feedback loops.
-* Strong cross-functional collaboration with hardware teams, software engineering, ML engineering, product, operations, and leadership stakeholders.
-* Excellent judgment in balancing scientific rigor, product urgency, systems constraints, safety, reliability, and customer impact.
-* Clear executive-level communication; able to explain complex robotics and AI tradeoffs to technical and non-technical audiences.
-
-Required Technical Expertise
-  
-  
-
-* Deep experience in machine learning, artificial intelligence, computer vision, perception, robotics, sensor fusion, real-time signal processing, or a closely related field.
-* Experience with perception capabilities such as object detection, tracking, activity recognition, scene understanding, localization, or state estimation.
-* Experience designing multimodal AI systems that combine heterogeneous data sources and reason over context, actions, and temporal signals.
-* Practical knowledge of reinforcement learning, planning, sequential decision-making, robotics control interfaces, or action-conditioned model behavior.
-* Strong programming capability in applicable languages such as Python and/or C++, and experience with modern ML frameworks and production-oriented software practices.
-* Familiarity with APIs, SDKs, or integration patterns from commercially viable robotics platforms.
-
-**Minimum Qualifications**
-
-* 15 years of experience in data science, machine learning, artificial intelligence, robotics, computer vision, signal processing, statistical modeling, data mining, or a related field; OR
-* Bachelor's degree in Mathematics , Statistics, Computer Science, Data Science, Physics, Robotics, Electrical Engineering, Mechanical Engineering, or related field and 11 years of relevant experience; OR
-* Master's degree in one of the above or related fields and 9 years of relevant experience; OR
-* Doctorate in one of the above or related fields and 7 years of relevant experience.
-* 7+ years of hands-on experience with Python, C++, PyTorch , and ROS for software development, machine learning, and robotics applications.
-* Demonstrated technical leadership guiding teams and stakeholders toward strategic goals.
-
-**Preferred Qualifications**
-
-* 16 years of experience in data science, machine learning, artificial intelligence, robotics, computer vision, perception, signal processing, or related field; OR equivalent degree-based experience aligned to Oracle IC5 guidelines.
-* 2 years of leadership experience with or without direct reports, including technical direction, mentoring, project planning, or cross-functional execution.
-* 2 years of experience working with operating budgets and/or project financials, where applicable.
-* 5+ years of experience creating technical publications, patents, white papers, peer-reviewed conference or journal articles, or equivalent technical documentation.
-* Demonstrated experience delivering robotics, embodied AI, perception, or multimodal systems from research concept into production or customer-facing environments.
-* Hands-on experience with commercial robot platforms, robot SDKs/APIs, simulation environments, telemetry pipelines, and real-time deployment constraints.
-
-**Success Profile**
-
-* Builds credibility as a senior applied science leader who can bridge research depth with pragmatic product delivery.
-* Operates comfortably across sensors, models, APIs, hardware/software bou</description>
-        <pubDate>2026-12-13</pubDate>
-    </item>
-    
-    <item>
-        <title>Director - Data Scientist - Meta</title>
-        <link>https://www.linkedin.com/jobs/view/4492346259</link>
-        <description>None</description>
-        <pubDate>2026-12-13</pubDate>
-    </item>
-    
-    <item>
-        <title>(USA) Distinguished, Data Scientist - Walmart Global Tech</title>
-        <link>https://www.linkedin.com/jobs/view/4465240795</link>
+        <title>(USA) Distinguished, Data Scientist - Walmart Connect</title>
+        <link>https://www.linkedin.com/jobs/view/4468981199</link>
         <description>Position Summary...
   
   
 What you'll do...Role summary:
   
   
-As a Distinguished Data Scientist at Walmart, you will lead the development and deployment of advanced analytical models and machine learning solutions to address complex business challenges. This role requires deep expertise in data strategy, predictive analytics, and visualization to translate business needs into actionable insights. You will collaborate across functions to drive data-driven decision-making, mentor team members, and ensure scalable, high-impact solutions. Your work will directly influence Walmart’s strategic initiatives by leveraging innovative technologies and fostering continuous improvement in data science practices.
+We are hiring a Distinguished Data Scientist to lead the design and development of Walmart Connect's next-generation ads incrementality measurement platform. We are looking for a scientist with rare depth in causal inference, incrementality and RCT experimentation who thrives on doing the hard technical work, not just directing it.
+  
+  
+You will own the methodology end-to-end, partner with engineering and product to carry solutions into production, and serve as the team's go-to authority on the hardest measurement problems. You will help set the bar for what rigorous, causally grounded ads measurement looks like at Walmart Connect.
   
   
 About the team:
   
   
-At Walmart Global Tech, the Marketplace Engineering team drives innovation in global commerce by supporting a fast-growing eCommerce platform. The team enables thousands of sellers to efficiently manage digital storefronts, optimizing product listings, pricing, and inventory. They deliver seamless pre- and post-order experiences through intelligent, resilient systems. Leveraging real-time data and integrating with partner platforms across Walmart’s ecosystem, the team ensures exceptional customer experiences. Focused on scalable, reliable solutions, they collaborate across functions to advance technology roadmaps and support sustained business growth.
-  
-  
-Role summary:
-  
-  
-As a Distinguished Data Scientist in Marketplace Trust team in Walmart, you will lead the design of Trust focused machine learning systems that help develop customer trust in Marketplace. You will be responsible for defining the right architecture, right ML Lifecycle processes that assess millions of transactions and sellers for real-time and near-real time decisioning. You will be responsible for delivering on the business outcomes. In addition, you will lead the development and deployment of advanced ML and agentic models to solve complex business challenges. This role requires deep expertise in data, feature strategy, predictive anomaly detection modelling, and comprehensive experience in building deep learning models. You will collaborate across functions to drive data-driven decision-making, mentor team members, and ensure scalable, high-impact solutions. Your work will directly influence Walmart’s strategic initiatives by leveraging innovative technologies and fostering continuous improvement in data science practices.
-  
-  
-About the team:
-  
-  
-At Walmart Global Tech, the Marketplace Engineering team drives innovation in global commerce by supporting a fast-growing eCommerce platform. The team enables thousands of sellers to efficiently manage digital storefronts, optimizing product listings, pricing, and inventory. They deliver seamless pre- and post-order experiences through intelligent, resilient systems. Leveraging real-time data and integrating with partner platforms across Walmart’s ecosystem, the team ensures exceptional customer experiences. Focused on scalable, reliable solutions, they collaborate across functions to advance technology roadmaps and support sustained business growth.
+The team advances advertising measurement by applying innovative data science and machine learning techniques. It focuses on causal inference and incrementality experimentation to deliver actionable insights.
   
   
 What you'll do:
   
   
 
-* Design Trust-Focused ML Systems: Design and develop machine learning systems to strengthen customer trust and improve trust and safety across Walmart Marketplace.
-* Define ML Architecture: Establish scalable ML architectures to support real-time and near-real-time decision-making across millions of transactions and sellers.
-* Build ML Lifecycle Processes: Define and implement end-to-end ML lifecycle processes, including data preparation, feature engineering, model development, evaluation, deployment, monitoring, and continuous improvement.
-* Collaborate with cross-functional teams to translate business requirements into scalable data solutions and ensure data quality and governance standards.
-* Mentor team members on analytical methods, model validation, and best practices to enhance overall capability and innovation.
+* Design and implement large-scale causal inference methodologies to measure the true incremental lift of advertising across campaigns, channels, and segments
+* Establish evaluation frameworks, exit criteria, and solution readiness standards causal inference methodologies, grounding approach in hypotheses and data validations
+* Author high-quality technical design documents and whitepapers; present to senior leadership
+* Define the science roadmap for incrementality and causal measurement; prioritize the highest-leverage problems and make principled trade-offs
+* Develop event-grain incrementality models (Uplift DNN) to power ads bidding optimization
+* Partner with engineers to design data pipelines and schema that meet the precision requirements of causal measurement at scale
+* Mentor senior/mid-level scientists; Develop technical vision &amp; strategy
 
 What you'll bring:
   
   
-Deep Domain Knowledge in Fraud/Risk/Trust modelling: Extensive knowledge in working and modelling fraud/Risk in an online environment, preferably, marketplace.
-  
-  
-Deep Expertise in Machine Learning: Strong expertise in designing, developing, and deploying advanced machine learning models to solve complex business problems.
-  
-  
- Deep Learning Expertise: Comprehensive experience in building, training, evaluating, and deploying deep learning models for complex real-world applications.
-  
-  
- Strong Data and Feature Engineering Skills: Expertise in data analysis, feature engineering, feature selection, and feature strategy to improve model performance and predictive accuracy.
-  
-  
- ML Architecture and Lifecycle Management: Experience designing scalable ML architectures and establishing end-to-end ML lifecycle processes, from data preparation and model development to deployment, monitoring, and continuous improvement.
-  
-  
- Real-Time and Near-Real-Time ML Systems: Experience developing ML solutions capable of processing large volumes of transactions and seller data to support real-time and near-real-time decision-making.
-  
-  
- Business Acumen and Outcome Orientation: Ability to translate complex business problems into data science solutions that deliver measurable business outcomes and align with strategic business objectives.
-  
-  
- Technical Leadership and Mentorship: Demonstrated ability to lead data science initiatives, provide technical direction, mentor team members, and establish best practices in machine learning.
-  
-  
- Cross-Functional Collaboration: Strong collaboration skills to work effectively with engineering, product, and business teams to deliver scalable, data-driven solutions.
-  
-  
+
+* PhD or Master's in Statistics, Economics, Econometrics, Computer Science, or a related quantitative field — PhD strongly preferred
+* 8+ years in data science or quantitative research , ads industry experience preferred
+* Deep, specialized expertise in causal inference and/or incrementality-based optimization — Randomized control trials, PIE model, instrumental variables, uplift DNN, regression discontinuity and related methods
+* Strong command of experiment design at scale — power analysis, variance reduction, interference and spillover handling, and bias correction
+* Proficiency in Python and SQL for large-scale data analysis and experience with distributed data platforms (Spark, BigQuery, or equivalent)
+* Strong statistical foundations and machine learning knowledge
+
 At Walmart, we offer competitive pay as well as performance-based bonus awards and other great benefits for a happier mind, body, and wallet. Health benefits include medical, vision and dental coverage. Financial benefits include 401(k), stock purchase and company-paid life insurance. Paid time off benefits include PTO (including sick leave), parental leave, family care leave, bereavement, jury duty, and voting. Other benefits include short-term and long-term disability, company discounts, Military Leave Pay, adoption and surrogacy expense reimbursement, and more. You will also receive PTO and/or PPTO that can be used for vacation, sick leave, holidays, or other purposes. The amount you receive depends on your job classification and length of employment. It will meet or exceed the requirements of paid sick leave laws, where applicable. For information about PTO, see https://one.walmart.com/notices. Live Better U is a Walmart-paid education benefit program for full-time and part-time associates in Walmart and Sam's Club facilities. Programs range from high school completion to bachelor's degrees, including English Language Learning and short-form certificates. Tuition, books, and fees are completely paid for by Walmart.
   
   
@@ -2032,7 +1630,7 @@ Eligibility requirements apply to some benefits and may depend on your job class
   
   
 **For Information About Benefits And Eligibility, See One.Walmart.**
-Sunnyvale, California US-11656: The annual salary range for this position is $169,000.00 - $338,000.00
+Sunnyvale, California US-11658: The annual salary range for this position is $169,000.00 - $338,000.00
   
   
 Bellevue, Washington US-11663: The annual salary range for this position is $156,000.00 - $312,000.00 Additional compensation includes annual or quarterly performance bonuses. Additional compensation for certain positions may also include :
@@ -2058,7 +1656,244 @@ Bellevue, Washington US-11663: The annual salary range for this position is $156
   
 **Minimum Qualifications...**
 **Outlined below are the required minimum qualifications for this position. If none are listed, there are no minimum qualifications.**
-Option 1: Bachelor’s degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or rel</description>
+Option 1: Bachelor’s degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 6 years' experience in an analytics related field. Option 2: Master’s degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 4 years' experience in an analytics related field. Option 3: 8 years' experience in an analytics or related field.
+  
+  
+**Preferred Qualifications...**
+**Outlined below are the optional preferred qualifications for this position. If none are listed, there are no preferred qualifications.**
+Data science, machine learning, optimization models, PhD in Machine Learning, Computer Science, Information Technology, Operations Research, Statistics, Applied Mathematics, Econometrics, Publications or active peer reviewer in related journals or conference, Successful completion of one or more assessments in Python, Spark, Scala, or R, Using open source frameworks (for example, scikit learn, tensorflow, torch), We value candidates with a background in creating inclusive digital experiences, demonstrating knowledge in implementing Web Content Accessibility Guidelines (WCAG) 2.2 AA standards, assistive technologies, and integrating digital accessibility seamlessly. The ideal candidate would have knowledge of accessibility best practices and join us as we continue to create accessible products and services following Walmart’s accessibility standards and guidelines for supporting an inclusive culture.
+  
+  
+Primary Location...
+  
+  
+1275 Crossman Ave, Sunnyvale, CA 94089-1103, United States of America
+  
+  
+Walmart and its subsidiaries are committed to maintaining a drug-free workplace and has a no tolerance policy regarding the use of illegal drugs and alcohol on the job. This policy applies to all employees and aims to create a safe and productive work environment.</description>
+        <pubDate>2026-12-18</pubDate>
+    </item>
+    
+    <item>
+        <title>(USA) Principal, Data Scientist - Walmart Data Ventures</title>
+        <link>https://www.linkedin.com/jobs/view/4493456843</link>
+        <description>None</description>
+        <pubDate>2026-12-17</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Data Scientist, GTM - Airwallex</title>
+        <link>https://www.linkedin.com/jobs/view/4493442275</link>
+        <description>**About Airwallex**
+Airwallex is the AI-native financial operating system for a real-time, intelligent economy. More than 675,000 businesses, including McLaren Racing, Qantas, SHEIN, and TikTok, use us, directly or through our platform partners, to run their financial operations or build and monetize financial products of their own.
+  
+  
+We started in Melbourne in 2015 to build the infrastructure global commerce runs on. We're the regulated backbone behind global payments: not by accident, but by design. A decade plus, 85+ licenses, and a financial infrastructure spanning North America, Europe, the Middle East, and Asia-Pacific.
+  
+  
+We're co-headquartered in San Francisco and Singapore, with more than 2,700 people across 27 offices. We hire builders with founder-level energy, people who move fast with good judgment, dig in with real curiosity, and make calls from first principles rather than waiting to be told what to do. Read our operating principles to see it in full.
+  
+  
+**About The Team**
+The GTM Data Science team at Airwallex is a collaborative group of analytics and data science professionals passionate about driving commercial success with cutting-edge solutions. We work closely with Product, Growth, and Commercial teams to accelerate revenue growth, optimize efficiency, and build the data foundations supporting Airwallex’s next phase. Our mandate is to use data-driven methods—not only to understand what changed, but to uncover why, and transform those insights into scalable impact.
+  
+  
+**What You’ll Do**
+As a Staff Data Scientist, GTM, you will be a technical leader within the GTM Data Science team, partnering cross-functionally to develop state-of-the-art solutions to GTM challenges. Your work will span revenue forecasting, causal inference, and embedding AI-driven insights across the commercial lifecycle. You’ll drive proactive, exploratory analysis, translate complex modeling into clear business actions, and help shape the data science operating model at Airwallex.
+  
+  
+**Responsibilities**
+
+* Act as a technical partner to Product, Growth, and Commercial teams to design and implement data science solutions accelerating revenue and improving commercial outcomes.
+* Lead exploratory analysis to identify and scale revenue levers, uncover emerging trends, and operationalize insights into robust, repeatable workflows.
+* Develop and own revenue forecasting models and performance insights (e.g., pipeline health, conversion/retention drivers, scenario planning) that serve as a “source of truth” across the business.
+* Apply advanced causal inference techniques (such as DiD, synthetic control, and DoubleML) to estimate impact and inform strategy when RCTs are infeasible.
+* Design and deploy AI-enabled solutions throughout the sales and customer lifecycle, including sales effectiveness, retention, and expansion initiatives.
+* Communicate technical results and recommendations clearly to both technical and non-technical stakeholders, including executives.
+* Mentor and coach junior data scientists, providing technical guidance on high-impact, cross-functional projects.
+
+**Who You Are**
+We’re looking for people who meet the minimum requirements for this role. The preferred qualifications are a plus, but not required.
+  
+  
+**Minimum Qualifications**
+
+* At least 8 years of industry experience and an advanced degree (MS or PhD) in a quantitative field (e.g., Statistics, Computer Science, Engineering, Economics, or related discipline).
+* Proven experience mentoring or leading data science or analytics teams.
+* Strong analytical intuition and problem-solving skills; able to translate business questions into structured, high-impact analytic projects.
+* Excellent communication skills; able to influence strategy and distill technical insights for varied audiences.
+* Technical proficiency with SQL and Python and/or R; experience with causal inference and revenue forecasting is essential.
+* Experience applying data science in technology, financial services, or high-growth settings.
+
+**Preferred Qualifications**
+
+* Experience with Databricks or similar cloud data platforms/warehouses.
+* Familiarity with Hex or other notebook-based analysis tools.
+* Background in B2B business models, CRM, pipeline, or RevOps data.
+* Experience mentoring teams in fast-paced startup or fintech environments.
+
+**Applicant Safety Policy: Fraud and Third-Party Recruiters**
+*To protect you from recruitment scams, please be aware that Airwallex will not ask for bank details, sensitive ID numbers (i.e. passport), or any form of payment during the application or interview process. All official communication will come from an @*
+*airwallex.com*
+*email address. Please apply only through*
+*careers.airwallex.com*
+*or our official LinkedIn page.*
+*Airwallex does not accept unsolicited resumes from search firms/recruiters. Airwallex will not pay any fees to search firms/recruiters if a candidate is submitted by a search firm/recruiter unless an agreement has been entered into with respect to specific open position(s). Search firms/recruiters submitting resumes to Airwallex on an unsolicited basis shall be deemed to accept this condition, regardless of any other provision to the contrary.*
+**Equal opportunity**
+Airwallex is proud to be an equal opportunity employer. We value diversity and anyone seeking employment at Airwallex is considered based on merit, qualifications, competence and talent. We don’t regard color, religion, race, national origin, sexual orientation, ancestry, citizenship, sex, marital or family status, disability, gender, or any other legally protected status when making our hiring decisions. If you have a disability or special need that requires accommodation, please let us know.
+  
+  
+Compensation Range: $182K - $290K</description>
+        <pubDate>2026-12-17</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Data Scientist, Ads - Reddit, Inc.</title>
+        <link>https://www.linkedin.com/jobs/view/4442732718</link>
+        <description>None</description>
+        <pubDate>2026-12-17</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Research Data Scientist - Google</title>
+        <link>https://www.linkedin.com/jobs/view/4486043254</link>
+        <description>None</description>
+        <pubDate>2026-12-15</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Data Scientist, Algorithm, Growth - Airwallex</title>
+        <link>https://www.linkedin.com/jobs/view/4475687766</link>
+        <description>None</description>
+        <pubDate>2026-12-15</pubDate>
+    </item>
+    
+    <item>
+        <title>Senior Data Scientist II - Shipt</title>
+        <link>https://www.linkedin.com/jobs/view/4502797344</link>
+        <description>None</description>
+        <pubDate>2026-12-15</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Data Scientist, Marketplace Intelligence and Forecasting - Airbnb</title>
+        <link>https://www.linkedin.com/jobs/view/4502250294</link>
+        <description>None</description>
+        <pubDate>2026-12-14</pubDate>
+    </item>
+    
+    <item>
+        <title>Principal Data and Applied Scientist, Finance and Spend Autonomous Suite, Palo Alto - SAP</title>
+        <link>https://www.linkedin.com/jobs/view/4458683543</link>
+        <description>None</description>
+        <pubDate>2026-12-14</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Data Scientist, DocV - Socure</title>
+        <link>https://www.linkedin.com/jobs/view/4476177592</link>
+        <description>None</description>
+        <pubDate>2026-12-14</pubDate>
+    </item>
+    
+    <item>
+        <title>Data Scientist/Senior Data Scientist - C3 AI</title>
+        <link>https://www.linkedin.com/jobs/view/4457296641</link>
+        <description>C3 AI (NYSE: AI) makes C3 Code, the Enterprise AI application builder. Describe the application you need, and C3 Code designs, builds, tests, and deploys it, with security, access controls, and governance built in, so every application and agent stays under the customer’s control. C3 Code brings together 16 years and billions of dollars of C3 AI engineering, pre-built ML and optimization models proven in production at Fortune 500 organizations. Learn more at: c3.ai
+  
+  
+As a member of the
+**C3 AI Data Science team**
+, you will work with some of the largest companies on the planet helping them build the next generation of AI-powered enterprise applications on the C3 AI Platform. You will work directly with data scientists, AI engineers, and subject matter experts to design and deploy AI capabilities that give our customers the information they need to make better decisions and accelerate their digital transformation. You will identify the right AI approaches for each problem and implement them on the C3 AI Platform so they run reliably at enterprise scale.
+  
+  
+Qualified candidates will have deep knowledge of modern AI and ML techniques — including large language models, agentic systems, and classical statistical methods — along with a clear understanding of their limitations and how to adapt them to large-scale production environments.
+  
+  
+**Note: This is a client-facing position. Data Scientists are expected to work on-site with our customers four days per week.**
+**Responsibilities**
+
+* Lead the research, design, implementation, and deployment of AI models, agentic solutions, and optimization algorithms for enterprise applications on the C3 AI Platform.
+* Partner with C3 AI customers to build and scale their own AI applications on the Platform.
+* Contribute to the design and implementation of new AI capabilities within the C3 AI Platform.
+* Analyze model performance across enterprise deployments, diagnose issues such as poor recall or false positive rates, and recommend targeted improvements.
+* Collaborate with data engineers and subject matter experts from C3 AI and customer teams to source, validate, and correctly leverage new data assets.
+
+**Qualifications**
+
+* MS or PhD in Computer Science, Electrical Engineering, Statistics, Operations Research, or a related field.
+* Hands-on AI experience spanning generative AI, agentic systems, supervised and unsupervised learning, and classical regression and classification.
+* Strong mathematical foundation in linear algebra, calculus, probability, and statistics.
+* Experience building and deploying models at scale in distributed or cloud-native environments.
+* Ability to drive projects independently and collaborate effectively across technical and non-technical teams.
+* Sharp, motivated, and focused on making a real impact.
+* Excellent verbal and written communication skills.
+
+**Preferred Qualifications**
+
+* Proficiency in Python; experience with JavaScript, Java, or Scala is a plus.
+* Familiarity with LLM frameworks (e.g., LangChain, LlamaIndex), vector databases, or RAG architectures.
+* A portfolio of AI projects (GitHub, publications, or open-source contributions) is a plus.
+
+C3 AI provides excellent benefits, a competitive compensation package and generous equity plan.
+  
+  
+California Base Pay Range
+  
+  
+$136,000—$183,000 USD
+  
+  
+C3 AI is proud to be an Equal Opportunity and Affirmative Action Employer. We do not discriminate on the basis of any legally protected characteristics, including disabled and veteran status.</description>
+        <pubDate>2026-12-14</pubDate>
+    </item>
+    
+    <item>
+        <title>Senior Data Scientist - Nash</title>
+        <link>https://www.linkedin.com/jobs/view/4449921929</link>
+        <description>None</description>
+        <pubDate>2026-12-14</pubDate>
+    </item>
+    
+    <item>
+        <title>Principal Applied Scientist - Robotics - Oracle</title>
+        <link>https://www.linkedin.com/jobs/view/4448070557</link>
+        <description>None</description>
+        <pubDate>2026-12-13</pubDate>
+    </item>
+    
+    <item>
+        <title>Director - Data Scientist - Meta</title>
+        <link>https://www.linkedin.com/jobs/view/4492346259</link>
+        <description>None</description>
+        <pubDate>2026-12-13</pubDate>
+    </item>
+    
+    <item>
+        <title>(USA) Principal, Data Scientist - Walmart</title>
+        <link>https://www.linkedin.com/jobs/view/4457765083</link>
+        <description>None</description>
+        <pubDate>2026-12-12</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Data Scientist - Martech Platform (ML/Algos) - Airbnb</title>
+        <link>https://www.linkedin.com/jobs/view/4493206355</link>
+        <description>None</description>
+        <pubDate>2026-12-12</pubDate>
+    </item>
+    
+    <item>
+        <title>Senior Data Scientist, Medical Imaging - Heartflow</title>
+        <link>https://www.linkedin.com/jobs/view/4468777775</link>
+        <description>None</description>
+        <pubDate>2026-12-12</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Data Scientist - SurveyMonkey</title>
+        <link>https://www.linkedin.com/jobs/view/4500189264</link>
+        <description>None</description>
         <pubDate>2026-12-11</pubDate>
     </item>
     
