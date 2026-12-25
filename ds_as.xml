@@ -6,6 +6,55 @@
     <description>jobs</description>
     
     <item>
+        <title>Staff Data Scientist, Supply Chain Optimization - Sourcerer</title>
+        <link>https://www.indeed.com/viewjob?jk=bdbbc1e87ab37d8b</link>
+        <description>**About Sourcerer**
+
+Sourcerer is building the autonomous supply chain for physical goods. Distributors and retailers buy from us like any other supplier. Behind each order, our AI agents find factories, vet suppliers, manage purchasing and book freight, and we stand behind every delivery. We began by importing goods ourselves in 2020. Today we handle millions of dollars in orders each month. We’re backed by a16z speedrun, Madrona and Breakwater Ventures.
+
+**How We Work**
+
+* We work hard. Late nights are common and we often work weekends. Factories in Asia start their day as San Francisco ends its own, and we’d rather solve a problem tonight than next week.
+* We stay small on purpose. A small team moves millions of dollars in orders a month because an AI agent works on every one.
+* You own the outcome. You’ll work directly with the founders, make real decisions in your first week and see your work reach live orders.
+* We move fast. We ship, watch what happens on a real order and fix it the same day.
+* The bar is high. We hire few people, and we expect each one to raise the level of everyone else.
+
+**About the Role**
+
+We’re looking for a Staff Data Scientist to build the models that decide when to combine orders across customers and when to keep them separate. Those decisions shape which factory we use, how much we buy and when we ship.
+
+**What You’ll Do**
+
+* Translate specifications, minimum order quantities, factory capacity and shipping deadlines into constraints a planning system can use.
+* Compare the cost of production, freight, storage and delay across feasible plans, and show which constraint drives the price.
+* Define how we measure savings after delivery.
+* Work with engineers to put the best recommendations into production.
+* Start with one product category: compare your optimizer’s plans with the ones we used, and find where pooling could have cut delivered cost without missing a delivery window.
+
+**What We’re Looking For**
+
+* 5+ years of experience solving optimization or machine learning problems in production.
+* A shipped decision system that influenced purchasing, routing, scheduling, inventory or a similar operation.
+* Fluency in Python, SQL and mathematical optimization.
+* Ability to explain why a model chose a plan to the person who has to carry it out.
+
+**Nice to Have**
+
+* A degree in operations research, applied mathematics, computer science or a related field.
+* Experience with procurement, manufacturing or freight data.
+
+**Compensation and Benefits**
+
+* Competitive salary and equity
+* Comprehensive health benefits
+* Work setup budget
+
+Compensation Range: $170K - $220K</description>
+        <pubDate>2026-12-24</pubDate>
+    </item>
+    
+    <item>
         <title>Staff, Data Scientist (Ads Analytics) - Coupang</title>
         <link>https://www.indeed.com/viewjob?jk=607e1d6eba94585c</link>
         <description>We exist to wow our customers. We know we're doing the right thing when we hear our customers say, "How did I ever live without Coupang?" Born out of an obsession to make shopping, eating, and living easier than ever, we're collectively disrupting the multi-billion-dollar e-commerce industry from the ground up. We are one of the fastest-growing e-commerce companies that established an unparalleled reputation for being a dominant and reliable force in South Korean commerce.
@@ -167,6 +216,54 @@ Apple accepts applications to this posting on an ongoing basis.</description>
     </item>
     
     <item>
+        <title>Senior Research Data Scientist, Search Ads Agentic - Google</title>
+        <link>https://www.indeed.com/viewjob?jk=25b63ac42b630756</link>
+        <description>### **Minimum qualifications:**
+
+* Master's degree in Statistics, Data Science, Mathematics, Physics, Economics, Operations Research, Engineering, or a related quantitative field.
+* 5 years of work experience using analytics to solve product or business problems, coding (e.g., Python, R, SQL), querying databases or statistical analysis, or 3 years of work experience with a PhD degree.
+* Expierence utilizing Agentic AI frameworks or developer kits to build and deploy autnoumous AI systems.
+* Experience with large language models, NLP, or Generative AI.
+* Experience with statistical modeling, causal inference, A/B testing, or experimental design.
+* Experience solving business problems using statistical methods, predictive analytics, or machine learning.
+
+  
+
+### **Preferred qualifications:**
+
+* 8 years of experience using analytics to solve product or business problems, coding (e.g., Python, R, SQL), querying databases or statistical analysis, or 6 years of work experience with a PhD degree.
+* Experience designing and shipping maintainable analytical infrastructure or software systems alongside fluency in statistical methodology and experimentation.
+* Experience providing technical leadership building, evaluating, and scaling AI-assisted analytical systems or statistically sound AI evaluation frameworks.
+* Experience establishing analytical and engineering quality standards, driving adoption, and communicating technical trade-offs to stakeholders and leadership.
+* Experience in Generative AI agent development.
+* Experience in Online Marketplace Design, AdTech, or Causal Inference.
+
+**About the job**
+-----------------
+
+Search Ads DS Agentic is part of the Ads Metrics organization supporting Google's core Search Ads products. We build reliable analytical tools, AI-assisted workflows, and core measurement infrastructure that help teams across Search Ads deliver faster, rigorous, and reproducible data-driven decisions at scale.
+
+Individual pay is determined by factors including job-related skills, experience, and relevant education or training.
+  
+  
+US: $174000 - $252000 (USD) + 15% bonus target + equity + benefits  
+  
+Learn more about benefits at Google.
+
+**Responsibilities**
+--------------------
+
+* Institutionalize statistical accurary in production systems, strengthening core Search Ads measurement infrastructure and anchoring AI-assisted analyses in verifiable, mathematically sound methodologies.
+* Advance applied statistical methodology for AI evaluation, establishing quality standards for AI-assisted analysis and developing rigorous, statistically grounded evaluation frameworks.
+* Own ambiguous measurement and tooling initiatives end-to-end, framing complex problems and delivering reusable analytical systems spanning experiment evaluation, metric diagnostics, and AI-assisted workflows.
+* Drive cross-team technical leverage, partnering with Data Science, Engineering, and Product teams to identify recurring analytical bottlenecks and scale shared solutions across the organization.
+* Elevate analytical and engineering quality, advocating for methodology and code reviews and translating complex statistical and technical insights into clear recommendations for cross-functional stakeholders and leadership.
+
+Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form.</description>
+        <pubDate>2026-12-23</pubDate>
+    </item>
+    
+    <item>
         <title>Staff, Data Scientist (Ads Analytics) - Coupang Internal</title>
         <link>https://www.indeed.com/viewjob?jk=02c9b75d844db937</link>
         <description>**Please complete** **the attached** **Internal Transfer Request Form** **and submit.**
@@ -273,54 +370,6 @@ As a Staff Data Scientist at Coupang Ads, you will be responsible for :
 
 * **Product and Monetization strategy**: develop and test various auction and monetization models. Provide simulations of the possible impact of changes to be introduced on revenue
 * **Metrics**: deliver a set of Key Performance Indicators, used fo</description>
-        <pubDate>2026-12-23</pubDate>
-    </item>
-    
-    <item>
-        <title>Senior Research Data Scientist, Search Ads Agentic - Google</title>
-        <link>https://www.indeed.com/viewjob?jk=25b63ac42b630756</link>
-        <description>### **Minimum qualifications:**
-
-* Master's degree in Statistics, Data Science, Mathematics, Physics, Economics, Operations Research, Engineering, or a related quantitative field.
-* 5 years of work experience using analytics to solve product or business problems, coding (e.g., Python, R, SQL), querying databases or statistical analysis, or 3 years of work experience with a PhD degree.
-* Expierence utilizing Agentic AI frameworks or developer kits to build and deploy autnoumous AI systems.
-* Experience with large language models, NLP, or Generative AI.
-* Experience with statistical modeling, causal inference, A/B testing, or experimental design.
-* Experience solving business problems using statistical methods, predictive analytics, or machine learning.
-
-  
-
-### **Preferred qualifications:**
-
-* 8 years of experience using analytics to solve product or business problems, coding (e.g., Python, R, SQL), querying databases or statistical analysis, or 6 years of work experience with a PhD degree.
-* Experience designing and shipping maintainable analytical infrastructure or software systems alongside fluency in statistical methodology and experimentation.
-* Experience providing technical leadership building, evaluating, and scaling AI-assisted analytical systems or statistically sound AI evaluation frameworks.
-* Experience establishing analytical and engineering quality standards, driving adoption, and communicating technical trade-offs to stakeholders and leadership.
-* Experience in Generative AI agent development.
-* Experience in Online Marketplace Design, AdTech, or Causal Inference.
-
-**About the job**
------------------
-
-Search Ads DS Agentic is part of the Ads Metrics organization supporting Google's core Search Ads products. We build reliable analytical tools, AI-assisted workflows, and core measurement infrastructure that help teams across Search Ads deliver faster, rigorous, and reproducible data-driven decisions at scale.
-
-Individual pay is determined by factors including job-related skills, experience, and relevant education or training.
-  
-  
-US: $174000 - $252000 (USD) + 15% bonus target + equity + benefits  
-  
-Learn more about benefits at Google.
-
-**Responsibilities**
---------------------
-
-* Institutionalize statistical accurary in production systems, strengthening core Search Ads measurement infrastructure and anchoring AI-assisted analyses in verifiable, mathematically sound methodologies.
-* Advance applied statistical methodology for AI evaluation, establishing quality standards for AI-assisted analysis and developing rigorous, statistically grounded evaluation frameworks.
-* Own ambiguous measurement and tooling initiatives end-to-end, framing complex problems and delivering reusable analytical systems spanning experiment evaluation, metric diagnostics, and AI-assisted workflows.
-* Drive cross-team technical leverage, partnering with Data Science, Engineering, and Product teams to identify recurring analytical bottlenecks and scale shared solutions across the organization.
-* Elevate analytical and engineering quality, advocating for methodology and code reviews and translating complex statistical and technical insights into clear recommendations for cross-functional stakeholders and leadership.
-
-Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form.</description>
         <pubDate>2026-12-23</pubDate>
     </item>
     
@@ -785,59 +834,6 @@ Apple accepts applications to this posting on an ongoing basis.</description>
     </item>
     
     <item>
-        <title>Applied Scientist, Numerical &amp; Floating-Point Verification, Annapurna Neuron ARG - Amazon Web Services</title>
-        <link>https://www.indeed.com/viewjob?jk=20664f11776e6dc6</link>
-        <description>**DESCRIPTION**
----------------
-
-AWS Neuron is the software stack that runs AI models on Amazon's custom AI accelerators, Trainium and Inferentia. This role is for scientists who reason rigorously about how numbers behave on hardware. To run faster on Trainium, models are often compiled into reduced-precision formats such as fp16 and bf16. You will make sure those choices never quietly cost customers accuracy. You will build analyses and proofs that bound numerical error, and verify that precision-changing transformations preserve the properties customers rely on.  
-You will partner closely with compiler engineers and the Trainium hardware team, prototype new verification ideas, publish when there is novelty, and then harden those ideas into robust tools the team and our customers depend on. You will also mentor engineers and scientists and help set technical direction for automated reasoning in Neuron. The team works heavily in Lean, and you will develop and verify Lean code as a core part of this role; experience with any interactive theorem prover transfers well.  
-  
-Key job responsibilities  
-Reason formally about floating-point and reduced-precision (e.g., fp32/fp16/bf16) arithmetic in the Neuron compiler and generated kernels.  
-Build analyses and proofs that bound numerical error and verify that precision-changing and accuracy-affecting transformations are sound.  
-Develop verification tooling (theorem proving, SMT-based reasoning, model checking) for numerical properties of compiled code.  
-Work with the Trainium hardware team and kernel developers to define and prove accuracy guarantees for reduced-precision formats (fp16, bf16) and the kernels that use them.  
-Translate research into production-grade tools; opportunity to publish novel results at leading venues.  
-Mentor engineers and scientists and help shape the group's technical direction.
-
-**BASIC QUALIFICATIONS**
-------------------------
-
-* PhD, or Master's degree and 6+ years of applied research experience
-* PhD, or Master's degree and equivalent experience, in Computer Science, Mathematics, or a related field, OR equivalent practical experience in formal methods and numerical/floating-point reasoning.
-* Strong background in formal verification, theorem proving, or program analysis.
-* Experience reasoning about floating-point arithmetic, numerical methods, or high-precision/high-performance computation.
-* Experience with an interactive theorem prover or proof assistant (e.g., Lean, Rocq/Coq, Dafny, Isabelle).
-* Proficiency in a systems or functional programming language (e.g., C++, Rust, OCaml, Haskell, Scala).
-
-**PREFERRED QUALIFICATIONS**
-----------------------------
-
-* Experience with floating-point verification, numerical-error analysis, or formally verified arithmetic (e.g., in hardware, Formal verification, avionics/aerospace, automotive, or HPC/simulation contexts).
-* Experience with theorem provers and SMT solvers for numerical properties.
-* Publications at top-tier programming-languages, verification, or numerical-methods venues (PLDI, POPL, OOPSLA, CAV, ARITH, MLSys).
-* Experience applying these techniques to machine-learning workloads, compilers, or custom accelerators.
-* Background adjacent to AI that transfers into this space, e.g., high-performance computing, simulation, hardware formal verification.
-
-  
-Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
-  
-Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
-  
-Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
-
-The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
-
-  
-USA, CA, Cupertino - 192,200.00 - 260,000.00 USD annually  
-USA, NY, New York - 183,800.00 - 248,700.00 USD annually  
-USA, TX, Austin - 167,100.00 - 226,100.00 USD annually  
-USA, WA, Seattle - 167,100.00 - 226,100.00 USD annually</description>
-        <pubDate>2026-12-19</pubDate>
-    </item>
-    
-    <item>
         <title>Sr. Applied Scientist, Amazon Customer Service - Amazon.com</title>
         <link>https://www.indeed.com/viewjob?jk=2e4c6b9c72094b4a</link>
         <description>**DESCRIPTION**
@@ -890,6 +886,59 @@ The base salary range for this position is listed below. Your Amazon package wil
 
   
 USA, CA, Santa Clara - 192,200.00 - 260,000.00 USD annually  
+USA, WA, Seattle - 167,100.00 - 226,100.00 USD annually</description>
+        <pubDate>2026-12-19</pubDate>
+    </item>
+    
+    <item>
+        <title>Applied Scientist, Numerical &amp; Floating-Point Verification, Annapurna Neuron ARG - Amazon Web Services</title>
+        <link>https://www.indeed.com/viewjob?jk=20664f11776e6dc6</link>
+        <description>**DESCRIPTION**
+---------------
+
+AWS Neuron is the software stack that runs AI models on Amazon's custom AI accelerators, Trainium and Inferentia. This role is for scientists who reason rigorously about how numbers behave on hardware. To run faster on Trainium, models are often compiled into reduced-precision formats such as fp16 and bf16. You will make sure those choices never quietly cost customers accuracy. You will build analyses and proofs that bound numerical error, and verify that precision-changing transformations preserve the properties customers rely on.  
+You will partner closely with compiler engineers and the Trainium hardware team, prototype new verification ideas, publish when there is novelty, and then harden those ideas into robust tools the team and our customers depend on. You will also mentor engineers and scientists and help set technical direction for automated reasoning in Neuron. The team works heavily in Lean, and you will develop and verify Lean code as a core part of this role; experience with any interactive theorem prover transfers well.  
+  
+Key job responsibilities  
+Reason formally about floating-point and reduced-precision (e.g., fp32/fp16/bf16) arithmetic in the Neuron compiler and generated kernels.  
+Build analyses and proofs that bound numerical error and verify that precision-changing and accuracy-affecting transformations are sound.  
+Develop verification tooling (theorem proving, SMT-based reasoning, model checking) for numerical properties of compiled code.  
+Work with the Trainium hardware team and kernel developers to define and prove accuracy guarantees for reduced-precision formats (fp16, bf16) and the kernels that use them.  
+Translate research into production-grade tools; opportunity to publish novel results at leading venues.  
+Mentor engineers and scientists and help shape the group's technical direction.
+
+**BASIC QUALIFICATIONS**
+------------------------
+
+* PhD, or Master's degree and 6+ years of applied research experience
+* PhD, or Master's degree and equivalent experience, in Computer Science, Mathematics, or a related field, OR equivalent practical experience in formal methods and numerical/floating-point reasoning.
+* Strong background in formal verification, theorem proving, or program analysis.
+* Experience reasoning about floating-point arithmetic, numerical methods, or high-precision/high-performance computation.
+* Experience with an interactive theorem prover or proof assistant (e.g., Lean, Rocq/Coq, Dafny, Isabelle).
+* Proficiency in a systems or functional programming language (e.g., C++, Rust, OCaml, Haskell, Scala).
+
+**PREFERRED QUALIFICATIONS**
+----------------------------
+
+* Experience with floating-point verification, numerical-error analysis, or formally verified arithmetic (e.g., in hardware, Formal verification, avionics/aerospace, automotive, or HPC/simulation contexts).
+* Experience with theorem provers and SMT solvers for numerical properties.
+* Publications at top-tier programming-languages, verification, or numerical-methods venues (PLDI, POPL, OOPSLA, CAV, ARITH, MLSys).
+* Experience applying these techniques to machine-learning workloads, compilers, or custom accelerators.
+* Background adjacent to AI that transfers into this space, e.g., high-performance computing, simulation, hardware formal verification.
+
+  
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.  
+  
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+
+  
+USA, CA, Cupertino - 192,200.00 - 260,000.00 USD annually  
+USA, NY, New York - 183,800.00 - 248,700.00 USD annually  
+USA, TX, Austin - 167,100.00 - 226,100.00 USD annually  
 USA, WA, Seattle - 167,100.00 - 226,100.00 USD annually</description>
         <pubDate>2026-12-19</pubDate>
     </item>
@@ -988,38 +1037,6 @@ We use automated decision systems (ADS) as part of our recruitment and hiring pr
     </item>
     
     <item>
-        <title>Data Scientist - CLERA</title>
-        <link>https://www.indeed.com/viewjob?jk=9fcbf568291815e2</link>
-        <description>### **About the Role**
-
-As an early Data Scientist on an applied AI team, you will turn human reaction data into reliable signals and training data for behavioral analytics models and AI agents. You will work across data, machine learning, and product, owning workflows from data quality through modeling and evaluation.
-
-### **What You'll Do**
-
-* Build pipelines that transform video, audio, and behavioral response data into clean, labeled datasets and feedback for model training.
-* Define labeling taxonomies, annotation guidelines, and quality controls to improve data consistency and reliability.
-* Create evaluation frameworks and metrics to measure model and agent performance against human judgment.
-* Develop models that interpret nonverbal reactions, including attention, emotion, and engagement, and quantify uncertainty.
-* Work with enterprise customers to turn their questions into experiments and analyses.
-* Partner with engineering to productionize data and modeling workflows.
-
-### **What We're Looking For**
-
-* At least 3 years of industry experience as a Data Scientist or ML Scientist.
-* Hands-on experience generating training data, human-in-the-loop labeling, preference data, RLHF, or model evaluation.
-* Experience at an AI data or labeling organization, or on an applied machine learning team.
-* Strong Python and SQL skills, with experience using pandas, NumPy, and PyTorch or a similar framework.
-* A solid foundation in statistics and experimental design, and comfort working with messy, multimodal data.
-* Experience with computer vision, affective computing, behavioral signals, enterprise customers, or evaluations for LLMs and agents is a plus.
-* Ownership, comfort with ambiguity, and willingness to engage directly with customers are important.
-
-### **Location**
-
-On-site in San Francisco, California, United States.</description>
-        <pubDate>2026-12-18</pubDate>
-    </item>
-    
-    <item>
         <title>Sr. Applied Scientist, Foundation Modeling, Search - Amazon.com</title>
         <link>https://www.indeed.com/viewjob?jk=b6efdc9cdd3f0f13</link>
         <description>**DESCRIPTION**
@@ -1071,62 +1088,303 @@ USA, WA, Seattle - 167,100.00 - 226,100.00 USD annually</description>
     </item>
     
     <item>
-        <title>Data Scientist, Product &amp; Operation Analytics - TikTok USDS JV</title>
-        <link>https://www.indeed.com/viewjob?jk=f4c498603ad970af</link>
-        <description>San JoseRegularProduct - Data analysisJob ID: A230864A
+        <title>Principal Data Scientist - Warner Bros. Discovery</title>
+        <link>https://www.linkedin.com/jobs/view/4455588265</link>
+        <description>None</description>
+        <pubDate>2026-12-24</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff, Data Scientist | Machine Learning (Fraud &amp; Risk) | Sunnyvale - Walmart Global Tech</title>
+        <link>https://www.linkedin.com/jobs/view/4488200090</link>
+        <description>None</description>
+        <pubDate>2026-12-24</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Data Scientist - Earnest</title>
+        <link>https://www.linkedin.com/jobs/view/4490037287</link>
+        <description>***Earnest empowers ambitious professionals to make confident financial decisions and build the life they envision.***
 
-to this job
+*Earnies are committed to helping borrowers move forward with confidence by offering smarter borrowing options with a clearer path to taking control of their debt. If you’re as passionate as we are about our mission, read more below, and let’s build something great together.*
 
-Responsibilities
+**The**
+**Staff Data Scientist**
+**will report to**
+**Sr. Manager, Data Science + Pricing.**
 
-The Core Business Data Science at TikTok USDS is responsible for building high-quality and timely data analytics solutions for the TikTok main app to support business growth. Responsibilities - Conduct product analytics to provide product recommendations that drive product growth - Deep dive into data sources, understand their limitations, and communicate complex data insights through exploratory analysis and research to suggest improvement - Design and monitor core metrics; understand root causes of metric movements - Design and build advanced analytical solutions and models to deliver superior business outcomes
+You will be the primary owner of risk data science at Earnest, driving the development of sophisticated credit risk, underwriting, fraud detection, collections, and loss forecasting frameworks that directly shape portfolio health and the unit economics of our lending products. You will lead high-impact modeling initiatives, mentor junior team members, and serve as a key cross-functional partner to senior stakeholders across Risk, Product, Capital Markets, Engineering, and Finance.
 
-Qualifications
+**As the**
+**Staff Data Scientist,**
+**you will:**
 
-Minimum Qualifications: - BS/MS in Computer Science, Math, Economics, Statistics, or other science and engineering fields - Experience with SQL, Python, or R - Experience navigating and working with large data sets using SQL - Self-motivated, detail-oriented, learn autonomously, and highly organized - Ability to conduct rigorous analysis and communicate conclusions to both technical and non-technical audiences
+* Own the end-to-end development and delivery of Risk Science systems — including credit risk scoring, default prediction (PD/LGD), fraud detection, and collection scores — that balance loan volume growth with risk-adjusted profitability.
+* Lead the design, backtesting, and validation of credit risk models and loss forecasting frameworks, applying advanced statistical techniques and machine learning to evaluate portfolio performance.
+* Serve as the internal subject matter expert on credit risk modeling, loss dynamics, and risk-based decisioning engines, shaping how the organization approaches credit policy and risk management.
+* Independently lead high-visibility, cross-functional risk modeling projects from conception through production deployment, proactively managing timelines and stakeholder expectations.
+* Translate complex risk models, loss projections, and analytical findings into clear, compelling narratives for senior leadership, the Risk Committee, and non-technical stakeholders.
+* Mentor and provide technical guidance to junior and senior data scientists, helping establish modeling standards, robust governance, and a culture of analytical rigor.
+* Partner closely with Risk, Pricing, Product, Capital Markets, Engineering, and Compliance leadership to align risk strategies with company-wide growth, funding requirements, and regulatory obligations.
+* Oversee the deployment of scalable, production-grade risk and fraud pipelines in collaboration with data and ML engineering teams, including automated monitoring, stress testing, and alerting.
+* Partner closely with the MRM team for best practices in model validation, fair lending analysis, model governance, and comprehensive technical documentation across the data science team.
 
-Job Information
+**About You:**
 
-【For Pay Transparency】Compensation Description (Annually)
+* 8+ years of experience in Python/R and SQL.
+* 7+ years of professional experience in quantitative risk modeling, credit risk analytics, fraud analytics, or applied data science
+* Master's/PhD in Economics, Statistics, Computer Science, Operations Research, or a related quantitative field
+* Prior experience in consumer lending, fintech, or financial services with direct technical ownership of credit underwriting or fraud models.
+* Strong expertise in credit risk modeling, default prediction (PD, LGD, EAD), survival analysis, machine learning algorithms (e.g., Gradient Boosted Trees, Logistic Regression), and risk-adjusted return frameworks.
+* Deep proficiency in model lifecycle management, model validation, backtesting, and monitoring applied to credit or fraud risk environments.
+* Proven track record of independently owning and delivering complex, cross-functional modeling initiatives end-to-end.
+* Experience mentoring/managing junior data scientists and contributing to team-wide technical and governance standards.
+* Strong communication skills with the ability to influence stakeholders and present technical concepts clearly to senior audiences.
 
-The base salary range for this position in the selected city is $136800 - $216000 annually.
+**Even Better:**
 
-Compensation may vary outside of this range depending on a number of factors, including a candidate’s qualifications, skills, competencies and experience, and location. Base pay is one part of the Total Package that is provided to compensate and recognize employees for their work, and this role may be eligible for additional discretionary bonuses/incentives, and restricted stock units.
+* Solid understanding of financial metrics, consumer credit regulations (e.g., FCRA, ECOA/Fair Lending).
+* Experience with cloud production platforms such as AWS, GCP, or Azure.
+* Proficiency with modern data engineering and analytics tooling such as Looker, Airflow, and dbt.
+* Experience leveraging non-traditional data sources or LLM/NLP tools applied to underwriting, fraud detection, or document processing.
 
-Benefits may vary depending on the nature of employment and the country work location. Employees have day one access to medical, dental, and vision insurance, a 401(k) savings plan with company match, paid parental leave, short-term and long-term disability coverage, life insurance, wellbeing benefits, among others. Employees also receive 10 paid holidays per year, 10 paid sick days per year and 17 days of Paid Personal Time (prorated upon hire with increasing accruals by tenure).
+**Where:**
 
-The Company reserves the right to modify or change these benefits programs at any time, with or without notice.
+* This role will be based in the US.
 
-For Los Angeles County (unincorporated) Candidates:
+**Compensation:**
 
-Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal history may have a direct, adverse and negative relationship on the following job duties, potentially resulting in the withdrawal of the conditional offer of employment:
+A little about our pay philosophy: We take pride in compensating our employees fairly and equitably. We are showcasing a range of your potential base salary based on the roles location. The successful candidate’s starting pay will also be determined based on job-related qualifications, internal compensation, candidate location and budget. This range may be modified in the future.
 
-1. Interacting and occasionally having unsupervised contact with internal/external clients and/or colleagues;
+Salary Range:
+**$216k - $262k**
 
-2. Appropriately handling and managing confidential information including proprietary and trade secret information and access to information technology systems; and
+USD.
+Employees are also eligible for an annual performance-based bonus and equity.
 
-3. Exercising sound judgment.
+SM
 
-About USDS
+**Earnest believes in enabling our employees to live their best lives. We offer a variety of perks and competitive benefits, including:**
 
-TikTok USDS Joint Venture LLC is dedicated to the safety and security of millions of Americans who create, discover, and connect with what they love on the apps we operate. The Joint Venture has been established in compliance with the Executive Order signed by President Trump on September 25, 2025. Our foundation is a comprehensive data privacy and cybersecurity program we operate under defined safeguards to protect national security and secure U.S. user data, apps and the algorithm. We safeguard the U.S. content ecosystem, holding decision-making authority for trust and safety policies and moderation. USDS Joint Venture helps ensure Americans can continue to express their creativity, discover new hobbies and interests, and build thriving communities and businesses on a global scale.
+* Health, Dental, &amp; Vision benefits plus savings plans
+* Mac computers + work-from-home stipend to set up your home office
+* Monthly internet and phone reimbursement
+* Employee Stock Purchase Plan
+* Restricted Stock Units (RSUs)
+* 401(k) plan to help you save for retirement plus a company match
+* Robust tuition reimbursement program
+* $1,000 travel perk on each Earnie-versary to anywhere in the world
+* Competitive days of annual PTO
+* Competitive parental leave
 
-On-site presence across teams allows the company to operate with greater speed, alignment, and agility — especially in areas like real-time decision-making, team development, and integrated execution. As such, the company is shifting from a hybrid work model to a fully in-person schedule up to 5 days a week.
+**What Makes an Earnie:**
 
-Why Join Us
+At Earnest, our people bring our cultural principles to life. These principles define how we work, how we win, and what we expect of ourselves and each other:
 
-Inspiring creativity is at the core of TikTok's mission. Our innovative product is built to help people authentically express themselves, discover and connect – and our global, diverse teams make that possible. Together, we create value for our communities, inspire creativity and bring joy - a mission we work towards every day.
+* ****Every Second Counts****
+  : Speed is our competitive advantage. Our customers need better solutions, and the faster we execute, the greater our chance of success.
+* ****Choose To Do Hard Things****
+  : We win by tackling the hard things that others avoid, fueled by grit and resilience.
+* ****Pursue Excellence****
+  : Great companies, teams, and individuals never settle and are proud of the work that they do. What’s good enough today won’t be good enough tomorrow. Excellence isn’t a destination; it’s a mindset of continuous improvement.
+* ****Lead Together****
+  : Our success comes from how we work together. Leadership is not about titles—it is about action. We take ownership, drive results, and move forward as a team.
+* ****Don’t Take Yourself Too Seriously****
+  : We take our work seriously, not ourselves. The stakes are high, but a sense of humor keeps us grounded, creative, and resilient.
 
-We strive to do great things with great people. We lead with curiosity, humility, and a desire to make impact in a rapidly growing tech company. Every challenge is an opportunity to learn and innovate as one team. We're resilient and embrace challenges as they come. By constantly iterating and fostering an "Always Day 1" mindset, we achieve meaningful breakthroughs for ourselves, our company, and our users. When we create and grow together, the possibilities are limitless. Join us.
+**At Earnest, we are committed to building an environment where our employees feel included, valued, and heard. Our belief is that a strong commitment to diversity, inclusion, equity, and belonging enables us to move forward with our mission. We are dedicated to adding new perspectives to the team and encourage anyone to apply if your experience is close to what we are looking for.**
 
-Diversity &amp; Inclusion
+*Earnest provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion, sex, national origin, age, sexual orientation, gender identity, veteran status, disability or genetics. Qualified applicants with criminal histories will be considered for the position in a manner consistent with the Fair Chance Ordinance.*</description>
+        <pubDate>2026-12-24</pubDate>
+    </item>
+    
+    <item>
+        <title>Payer Healthcare Data Scientist, Director - PwC</title>
+        <link>https://www.linkedin.com/jobs/view/4504870590</link>
+        <description>The Opportunity
+  
+  
+As a Payer Healthcare Data Scientist you will apply advanced data science methods to complex health payer challenges, using statistical modeling, data visualization, and exploratory analysis to translate large, varied data sources into insights that support strategic decisions within our Advisory practice. As a Director you will set direction for client work, shape solution ideas, and guide teams while maintaining executive client relationships, business growth focus, and a culture grounded in quality, integrity, inclusion, and commercial awareness.
+  
+  
+In this role at PwC, you will contribute to payer modernization efforts across the health services sector, helping teams design data-driven approaches that improve operational performance and support decision-making. You will also collaborate across the PwC Network and across one or more workstreams, bringing a balanced view of business needs, technical approach, and future growth opportunities while mentoring others and advancing the firm’s presence in data and analytics engineering.
+  
+  
+**Responsibilities**
 
-TikTok is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects people from across the globe and so does our workplace. At TikTok, our mission is to inspire creativity and bring joy. To achieve that goal, we are committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope you are too.
+* Leading payer-focused data science engagements that translate complex health services data into actionable findings for client decision making
+* Shaping analytical strategy for healthcare claims, member, provider, and utilization data across modernization and operating model initiatives
+* Developing statistical models, machine learning workflows, and predictive approaches to address payer business questions and operational challenges
+* Directing exploratory analysis, pattern detection, and data visualization to communicate trends, risks, and opportunities for improvement
+* Overseeing data preparation, feature engineering, and model validation across large-scale healthcare data sources and interoperable formats
+* Applying knowledge of payer regulations, HIPAA requirements, Medicare and Medicaid programs, and claims processing workflows in solution design
+* Guiding teams through data quality review, model troubleshooting, and technical problem solving across analytics deliverables
+* Building executive client relationships, identifying new service opportunities, and advancing growth across payer modernization programs
+* Coaching emerging leaders and contributing thought leadership on artificial intelligence, advanced analytics, and payer transformation
 
-USDS Reasonable Accommodation
+What You Must Have
+  
+  
 
-USDS is committed to providing reasonable accommodations in our recruitment processes for candidates with disabilities, pregnancy, sincerely held religious beliefs or other reasons protected by applicable laws. If you need assistance or a reasonable accommodation, please reach out to us at https://tinyurl.com/USDS-RA</description>
-        <pubDate>2026-12-17</pubDate>
+* At least a Bachelor's degree
+* At least 9 years of experience
+
+What Sets You Apart
+  
+  
+
+* Preference for at least one of the following fields of study: Accounting, Analytics/Data Science, Artificial Intelligence/Robotics, Business Administration/Management, Computer Science/Information Systems, Cybersecurity, Engineering, Mathematics/Statistics, Operations/Supply Chain, Project/Technology Management, Risk Management/Insurance
+* Applying advanced analytics, statistical modeling, and data visualization in payer settings
+* Translating healthcare data into insights for payer modernization decisions
+* Developing machine learning, predictive modeling, or NLP solutions for client needs
+* Leading executive-level client conversations across multiple healthcare data efforts
+* Mentoring teams while shaping strategy, innovation, and growth for engagements
+
+The salary range for this position is: $155,000 - $410,000. Actual compensation within the range will be dependent upon the individual's skills, experience, qualifications and location, and applicable employment laws. All hired individuals are eligible for an annual discretionary bonus. PwC offers a wide range of benefits, including medical, dental, vision, 401k, holiday pay, vacation, personal and family sick leave, and more. To view our benefits at a glance, please visit the following link: https://pwc.to/benefits-at-a-glance
+  
+  
+As PwC is an equal opportunity employer, all qualified applicants will receive consideration for employment at PwC without regard to race; color; religion; national origin; sex (including pregnancy, sexual orientation, and gender identity); age; disability; genetic information (including family medical history); veteran, marital, or citizenship status; or, any other status protected by law.
+  
+  
+PwC does not intend to hire experienced or entry level job seekers who will need, now or in the future, PwC sponsorship through the H-1B lottery, except as set forth within the following policy: https://pwc.to/H-1B-Lottery-Policy.
+  
+  
+Learn more about how we work: https://pwc.to/how-we-work
+  
+  
+For only those qualified applicants that are impacted by the Los Angeles County Fair Chance Ordinance for Employers, the Los Angeles' Fair Chance Initiative for Hiring Ordinance, the San Francisco Fair Chance Ordinance, San Diego County Fair Chance Ordinance, and the California Fair Chance Act, where applicable, arrest or conviction records will be considered for Employment in accordance with these laws. At PwC, we recognize that conviction records may have a direct, adverse, and negative relationship to responsibilities such as accessing sensitive company or customer information, handling proprietary assets, or collaborating closely with team members. We evaluate these factors thoughtfully to establish a secure and trusted workplace for all.
+  
+  
+Applications will be accepted until the position is filled or the posting is removed, unless otherwise set forth on the following webpage. Please visit this link for information about anticipated application deadlines: https://pwc.to/us-application-deadlines</description>
+        <pubDate>2026-12-22</pubDate>
+    </item>
+    
+    <item>
+        <title>Sr Data Scientist - PayPal</title>
+        <link>https://www.linkedin.com/jobs/view/4496546408</link>
+        <description>None</description>
+        <pubDate>2026-12-22</pubDate>
+    </item>
+    
+    <item>
+        <title>Data Scientist - Behavior Evaluation - Zoox</title>
+        <link>https://www.linkedin.com/jobs/view/4387480569</link>
+        <description>We are seeking a highly skilled and experienced Data Scientist to join our team and play a pivotal role in developing and deploying cutting-edge autonomous driving technologies. As a Data Scientist, you will be responsible for tackling complex data challenges, driving innovation in machine learning and statistical modeling, and contributing to the advancement of our self-driving systems. You will work closely with a team of talented engineers and researchers in a fast-paced, collaborative environment.
+  
+  
+**In This Role, You Will**
+
+* Analyze large-scale datasets from various sources, such as fleet and simulation data, to extract actionable insights.
+* Develop and evaluate novel algorithms and methodologies for data processing, feature engineering, model training, and performance optimization.
+* Evaluate and validate model performance through rigorous testing and analysis, ensuring the safety and reliability of our systems.
+* Communicate complex technical findings and recommendations to both technical and non-technical audiences.
+* Mentor and provide technical guidance to junior data scientists and engineers.
+
+**Qualifications**
+
+* Master's or Ph.D. in Computer Science, Statistics, Mathematics, or a related quantitative field with 8+ years of experience as a Data Scientist.
+* Strong programming skills in Python, including experience with relevant libraries such as scikit-learn, and Pandas &amp; SQL.
+* Expertise in a wide range of machine learning techniques, including deep learning, reinforcement learning, and statistical modeling.
+* Experience working with large-scale datasets and distributed computing platforms (e.g., Spark, Hadoop) with solid understanding of data processing, feature engineering, and data visualization techniques.
+* Strong communication and presentation skills, with the ability to effectively convey technical information to diverse audiences.
+
+**Bonus Qualifications**
+
+* Experience working with autonomous driving data and algorithms, robotics, control systems or related fields.
+* Experience with real-time data processing and low-latency systems.
+* Publications in top-tier machine learning or autonomous driving conferences.
+
+$227,000 - $307,000 a year
+  
+  
+Base Salary Range
+  
+  
+There are three major components to compensation for this position: salary, Amazon Restricted Stock Units (RSUs), and Zoox Stock Appreciation Rights. A sign-on bonus may be offered as part of the compensation package. The listed range applies only to the base salary. Compensation will vary based on geographic location and level. Leveling, as well as positioning within a level, is determined by a range of factors, including, but not limited to, a candidate's relevant years of experience, domain knowledge, and interview performance. The salary range listed in this posting is representative of the range of levels Zoox is considering for this position.
+  
+  
+Zoox also offers a comprehensive package of benefits, including paid time off (e.g. sick leave, vacation, bereavement), unpaid time off, Zoox Stock Appreciation Rights, Amazon RSUs, health insurance, long-term care insurance, long-term and short-term disability insurance, and life insurance.
+  
+  
+**About Zoox**
+Zoox is developing the first ground-up, fully autonomous vehicle fleet and the supporting ecosystem required to bring this technology to market. Sitting at the intersection of robotics, machine learning, and design, Zoox aims to provide the next generation of mobility-as-a-service in urban environments. We’re looking for top talent that shares our passion and wants to be part of a fast-moving and highly execution-oriented team.
+  
+  
+Follow us on LinkedIn
+  
+  
+**Accommodations**
+If you need an accommodation to participate in the application or interview process please reach out to [email protected] or your assigned recruiter.
+  
+  
+**A Final Note**
+*You do not need to match every listed expectation to apply for this position. Here at Zoox, we know that diverse perspectives foster the innovation we need to be successful, and we are committed to building a team that encompasses a variety of backgrounds, experiences, and skills.*
+We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.</description>
+        <pubDate>2026-12-21</pubDate>
+    </item>
+    
+    <item>
+        <title>Principal Data and Applied Scientist, SCM Autonomous Suite, Palo Alto - SAP</title>
+        <link>https://www.linkedin.com/jobs/view/4461380798</link>
+        <description>**We help the world run better**
+At SAP, we keep it simple: you bring your best to us, and we'll bring out the best in you. We're builders touching over 20 industries and 80% of global commerce, and we need your unique talents to help shape what's next. The work is challenging – but it matters. You'll find a place where you can be yourself, prioritize your wellbeing, and truly belong. What's in it for you? Constant learning, skill growth, great benefits, and a team that wants you to grow and succeed.
+  
+  
+**The context engine that makes AI enterprise ready.**
+Anyone can build an AI agent. What makes SAP's agents different is accuracy grounded in the richest enterprise data and process context in the world. As a Data and Applied Scientist at SAP, you'll build the context engine grounded in SAP’s Business ontology: the semantic infrastructure that transforms raw business data into the knowledge layer powering SAP's AI agents and assistants.
+  
+  
+**What You'll Build**
+The semantic and contextual foundation of SAP's AI. While generic AI agents operate on surface-level patterns, SAP agents are accurate because they understand the real semantics of enterprise business master data, process flows, and domain relationships. You'll build and scale the layer that makes that possible.
+  
+  
+
+* Design and maintain enterprise ontologies and semantic models that give AI agents accurate, grounded understanding of SAP and connected business landscapes harmonizing data from SAP, Salesforce, Workday, ServiceNow, MES/IoT systems, and external providers into unified semantic layers.
+* Build AI capabilities including RAG pipelines, embeddings, vector databases, and enterprise knowledge grounding that make SAP's agents accurate and reliable in production.
+* Develop AI capabilities including generative AI and LLM-based solutions using enterprise business data, knowledge graphs, business process intelligence, and other structured and unstructured data assets.
+* Leverage SAP's deep data and process context including SAP data models, metadata structures, and business process semantics across Order-to-Cash, Procure-to-Pay, Record-to-Report, and Plan-to-Produce to ground AI solutions in real enterprise reality.
+* Work with cloud and data platforms including Databricks, SAP Datasphere, SAP HANA Cloud, AWS, Azure, and GCP to support reliable, scalable AI workflows.
+* Partner across product, engineering, business, and customer-facing teams to translate ambiguous business challenges into concrete AI solutions from concept through deployment and continuous improvement.
+* Apply machine learning, deep learning, and statistical modeling to develop and evaluate AI solutions using real-world enterprise datasets.
+
+**What You'll Bring**
+*Required Qualifications*
+
+* 8+ years of experience in knowledge engineering, semantic data systems, applied AI, or data science in industry, research labs, or advanced academic environments.
+* Master's or PhD in Computer Science, Applied Mathematics, Statistics, Engineering, or a related quantitative field
+* Hands-on experience designing enterprise ontologies and semantic models; proficiency in at least one graph query language (SPARQL, Cypher, or GQL); understanding of trade-offs between RDF triple stores and property graph databases.
+* Hands-on experience with modern GenAI systems RAG, embeddings, vector databases, semantic retrieval, and enterprise knowledge grounding.
+* Strong Python and SQL skills with production-grade development practices; experience with ML libraries such as PyTorch, TensorFlow, or scikit-learn.
+* Proven track record deploying and operating AI/ML solutions in production including handoff, lifecycle support, and continuous improvement.
+* Experience with big data infrastructure and cloud environments Databricks or equivalent, plus at least one major cloud (AWS, Azure, or GCP).
+* Excellent communication and stakeholder management skills, with the ability to work cross-functionally in agile environments.
+
+**Preferred Qualifications**
+
+* Deep working knowledge of SAP data models, metadata structures, and core business processes end-to-end. (SAP knowledge is a strong accelerator)
+* Hands-on experience with the SAP data and AI platform stack SAP Datasphere, SAP HANA Cloud Knowledge Graph Engine, SAP Business Data Cloud, SAP One Domain Model, SAP Graph API, and SAP Business Accelerator Hub.
+* Deep expertise across the W3C stack (OWL, RDF/RDFS, SKOS, SHACL) and/or property graph query languages (Cypher, GQL).
+* Demonstrated experience with data, semantics, and business processes of one or more major supply-chain domains (e.g.: demand, supply and inventory planning; product and bill-of-materials data; manufacturing and capacity; logistics and fulfillment; or asset and service operations) and connect entities, events, KPIs, constraints, and decisions across data domains.
+* Deep expertise in one or more data science fields, including time-series analysis and forecasting, anomaly detection, causal inference, operations research, mathematical optimization, probabilistic modeling, or simulation and scenario search. Track record of productionizing models and measuring calibration, decision quality, and business outcomes.
+* Deep expertise in machine learning and deep learning, with experience developing, evaluating, and improving models on real-world datasets.
+* Experience with agentic AI, reasoning frameworks, planning, orchestration, tool use, or multi-agent architectures.
+* Experience contributing to reusable AI platforms, foundation model initiatives, or shared AI services adopted across multiple product areas.
+* Ability to design upper-level and mid-level ontologies aligned with industry standards and apply semantic interoperability frameworks across complex application landscapes.
+
+#dlhiring
+  
+  
+**Where you belong**
+Data Labs is building the data, semantic, and decision-intelligence foundation for SAP’s next generation of autonomous supply-chain capabilities. You'll work with large-scale planning and execution data and transform it into governed decision context, enabling AI agents to understand disruptions, trace their impact across applications, evaluate feasible responses, and act within enterprise guardrails. Products span supply-chain ontology packs, reusable semantic data products, forecasting and optimization models, typed agent interfaces, and rigorous evaluation suites. SAP Data Scientists work alongside domain experts, data engineers, ML engineers, and application teams across planning, manufacturing, logistics, product design, and asset operations. This is an opportunity to shape foundational technology used across SAP IBP, Joule, and Autonomous SCM agents — and to see that work translate directly into faster, higher-quality supply-chain decisions for customers.
+  
+  
+**Bring out your best**
+SAP innovations help more than four hundred thousand customers worldwide work together more efficiently and use business insight more effectively. Originally known for leadership in enterprise resource planning (ERP) software, SAP has evolved to become a market leader in end-to-end business application software and related services for database, analytics, intelligent technologies, and experience management. As a cloud company with two hundred million users and more than one hundred thousand employees worldwide, we are purpose-driven and future-focused, with a highly collaborative team ethic and commitment to personal development. Whether connecting global industries, people, or platforms, we help ensure every challenge gets the solution it deserves. At SAP, you can bring out your best.
+  
+  
+**We win with inclusion**
+SAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone – regardless of background – feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our </description>
+        <pubDate>2026-12-19</pubDate>
     </item>
     
 </channel>
