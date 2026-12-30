@@ -180,141 +180,379 @@ Job Requisition ID: R0073020</description>
     </item>
     
     <item>
-        <title>WPC Apple Card Data Scientist - Apple</title>
-        <link>https://www.indeed.com/viewjob?jk=9d412497480bfdff</link>
-        <description>Summary
+        <title>Lead Data Scientist - Air</title>
+        <link>https://www.linkedin.com/jobs/view/4491436575</link>
+        <description>**Company Description**
+Air is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for government agencies and industrial suppliers. By revealing true capacity, exposing real constraints, coordinating resources, and executing at the speed of operational demands, the front line gets what it needs to succeed.
   
   
-Apple is a place where extraordinary people gather to do their best work. Together we craft products and experiences people once couldn’t have envisioned — and now can’t imagine living without. If you’re excited by the idea of making a real impact and joining a team where we pride ourselves in being one of the most diverse and expansive companies in the world, a career with Apple might be your perfect job.
+**Job Description**
+We are seeking an exceptional Applied AI modeling leader to technically lead and own major areas of Air’s Applied AI and Data Science, advancing the modeling, algorithms, and scientific foundations that power our products, including the data science behind Enterprise Readiness. This role will develop foundational AI capabilities that become core building blocks of Air’s products and can be leveraged by Forward Deployed Data Science teams across dozens of deployments and clients.
   
   
-Description
+This leader will set the strategic direction for Core Data Science and Applied AI, identify and prioritize high-impact technical opportunities, and drive the development of reusable modeling capabilities. The role will own the end-to-end Data Science lifecycle, from problem formulation and model development and training through evaluation and validation in real-world, end-to-end use cases. We are seeking a leader who can combine deep technical expertise with strong organizational leadership to build a high-impact core science function and translate advanced Data Science into capabilities that scale across the company.
   
   
-The Wallets, Payments, and Commerce (WPC) team at Apple is looking for a full-stack Data Scientist who is passionate about crafting and implementing data solutions that have a direct and measurable impact on Apple customers. In this role, you will help chart the future direction of Apple Card by identifying and investigating new opportunities, projecting future results, and ensuring the business can execute against its long-term strategy. You will partner directly with product, marketing, finance, and credit teams, working cross-functionally to deliver results, as well as working with external partners such as issuing banks to help deliver on our product strategy and roadmap. You should have experience and subject matter expertise in financial modeling, payments, banking, credit, risk operations, data science, and finance. Previous experience working in the credit card industry at an issuer, network or co-brand partner is highly preferred. Experience with a variety of financial products is a plus.
+In order to do this job well, you should have a broad foundation across AI modeling and Data Science and deep expertise in one or more core areas such as optimization, simulation, forecasting, reinforcement learning, causal inference, or foundation modeling. You should be able to lead large-scale Data Science initiatives end to end, from identifying opportunities and working directly with clients, through partnering with Forward Deployed Data Science teams to understand their needs, to model development, evaluation, and deployment aligned with client outcomes. You should be comfortable leading cross-functional efforts spanning Data Science, platforms, Agentic AI, and data engineering, bringing together diverse technical disciplines to solve complex problems. You will also drive the scientific roadmap for the areas you own, establish technical direction and best practices, and mentor and develop other Data Scientists to build deep expertise and advance the organization’s scientific capabilities.
   
   
-Minimum Qualifications  
+This role is a full-time position located out of our office in Arlington, VA / Pittsburgh, PA / San Francisco, CA.
   
   
-
-* Minimum of bachelor’s degree in engineering, data science, economics, statistics, computer science, or related quantitative field
-* Minimum of 8 years of experience with a proven track record of success in data science roles focused on financial modeling, business analysis, finance, and data analysis
-* Deep understanding of product valuation modeling and marginal decisioning
-* Expert data wrangler in Python (e.g., Pandas, Polars) with experience working with relational databases, including SQL, and large-scale distributed systems such as Redshift
-* Proficient in cloud data platforms such as Snowflake and Databricks
-* Strong experience in building scalable production ready workflows, end-to-end ETL pipelines and predictive models that enable data-driven decisions
-* Exceptional data visualization and storytelling abilities, capable of translating complex analyses into clear, executive-ready insights
-* Excellent written and verbal communication skills, adept at translating technical results into clear, compelling narratives for non-technical and executive audiences
-* Highly organized, self-driven, and effective at prioritizing and delivering multiple initiatives under tight timelines
-
+This role may require up to 10% travel
   
   
-  
-Preferred Qualifications  
+Scope of Responsibilities
   
   
 
-* Advanced degree in Applied Econometrics, Statistics, Machine Learning, Analytics, Mathematics, Operations Research, Industrial Engineering, or related field preferred.
-* Previous experience working in the credit card industry at an issuer, network or co-brand partner is highly preferred
-* Experience with a variety of financial products
+* Lead Applied AI Science Strategy: Define and drive the technical roadmap for core Applied AI and Data Science capabilities, translating complex client and business challenges into scalable data science and Applied AI across the Air Enterprise readiness.
+* Set Scientific Standards and Drive Innovation: Establish best practices for model architecture, experimentation, evaluation, and deployment; assess emerging research and technologies; and translate scientific advances into robust, cost-effective, production-ready capabilities.
+* Advance Core Modeling Capabilities: Drive the development of state-of-the-art methods across specialized areas such as simulation, optimization, forecasting, predictive modeling, reinforcement learning, and foundation models, applying deep expertise in one or more domains.
+* Own End-to-End Scientific Execution: Lead large-scale Data Science projects from problem formulation and ideation through model development, training, evaluation, and production deployment, ensuring solutions deliver measurable client impact.
+* Build Scalable Decision Intelligence Platforms: Working together with MLOps team, guide the development of reusable modeling capabilities that integrate with data platforms, Agentic AI systems, and client workflows to power complex decision intelligence solutions across diverse defense use cases.
+* Drive Cross-Functional Technical Leadership: Align Data Science, Applied AI, Forward Deployed Data Science, Product, Platform, and Engineering teams on scientific priorities, technical architecture, project execution, and evaluation criteria tied to client and product objectives.
+* Develop Talent and Organizational Excellence: Mentor and develop Data Scientists across experience levels, foster deep expertise in core scientific disciplines, and cultivate a culture of technical excellence, rigorous experimentation, knowledge sharing, and continuous learning.
 
-  
-  
-  
-At Apple, base pay is one part of our total compensation package and is determined within a range. This provides the opportunity to progress as you grow and develop within a role. The base pay range for this role is between $175,500 and $311,700, and your base pay will depend on your skills, qualifications, experience, and location.  
-  
-Apple employees also have the opportunity to become an Apple shareholder through participation in Apple’s discretionary employee stock programs. Apple employees are eligible for discretionary restricted stock unit awards, and can purchase Apple stock at a discount if voluntarily participating in Apple’s Employee Stock Purchase Plan. You’ll also receive benefits including: Comprehensive medical and dental coverage, retirement benefits, a range of discounted products and free services, and for formal education related to advancing your career at Apple, reimbursement for certain educational expenses — including tuition. Additionally, this role might be eligible for discretionary bonuses or commission payments as well as relocation. Learn more about Apple Benefits  
-  
-Note: Apple benefit, compensation and employee stock programs are subject to eligibility requirements and other terms of the applicable plan or program.  
-  
-  
+**Qualifications**
 
-Apple is an equal opportunity employer that is committed to inclusion and diversity. We seek to promote equal opportunity for all applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, Veteran status, or other legally protected characteristics. Learn more about your EEO rights as an applicant
+* U.S. Citizenship is required
 
-  
-  
-  
+**Required Skills**
 
-At Apple, we believe accessibility is a fundamental human right. You’ll find that idea reflected in everything here — in our culture, our benefits and our digital tools. By welcoming as many perspectives as possible, we help you build a career where you feel like you belong.  
-  
-Learn about accessibility in Apple’s workplace  
-  
-Learn about reasonable accommodations for job applicants
+* 7+ years of experience in Data Science or Applied AI, with a proven track record of leading large-scale, company-wide Data Science initiatives from ideation to production and delivering significant impact on products and business outcomes.
+* Broad understanding of Data Science foundations, with deep expertise in one or more core areas such as optimization, simulation, reinforcement learning, forecasting, causal inference, computer vision, natural language processing, decision science, and/or foundation model training.
+* Proven ability to lead complex Data Science projects end to end, define scientific roadmaps, establish technical direction, and drive execution from problem formulation and model development through evaluation and production deployment.
+* Strong understanding of AI system architectures and internals, including agentic systems, with the ability to design and implement customized, scalable, and highly optimized solutions.
+* Experience with AI-assisted software development tools such as Claude Code to accelerate development, improve engineering productivity, and scale the delivery capacity of Data Science and Applied AI teams.
+* Demonstrated ability to lead cross-functional initiatives involving Data Science, AI Research, Data Engineering, Software Engineering, Platform, and Product teams, translating product requirements into technical roadmaps, robust architectures, and production-ready solutions integrated with client data platforms and workflows.
+* Strong technical leadership and communication skills, with the ability to align AI strategy with client and business needs, drive timely delivery, mentor and develop Data Scientists, and promote technical excellence, innovation, and continuous learning across the organization.
+* Demonstrated ability to influence technical strategy across organizational boundaries, build alignment among senior technical and product stakeholders, and establish standards adopted across multiple teams.
 
-  
-  
-  
+**Desired Skills**
 
-Apple accepts applications to this posting on an ongoing basis.</description>
-        <pubDate>2026-12-23</pubDate>
+* Current possession of a U.S. security clearance, or the ability to obtain one with our sponsorship
+* Experience in or exposure to the nuances of a startup or other entrepreneurial environment
+* Experience developing and deploying advanced AI models for logistics operations, including demand forecasting, supply chain optimization, inventory management, resource allocation, transportation planning, and predictive analytics. Ability to combine machine learning, optimization, simulation, and foundation models to improve end-to-end logistics planning and execution.
+* Experience building and scaling reusable AI modeling and Data Science capabilities and modeling platforms that support multiple products, clients, and deployment environments.
+* Experience designing and evaluating agentic AI systems, including tool use, orchestration, long-horizon execution, retrieval, and integration with specialized models and analytical tools.
+* Familiarity with modern AI research and development practices, including</description>
+        <pubDate>2026-12-30</pubDate>
     </item>
     
     <item>
-        <title>Senior Staff Research Data Scientist, Search Ads Metrics - Google</title>
-        <link>https://www.indeed.com/viewjob?jk=66a61302d63c760d</link>
-        <description>In most instances, this position requires in-person interviews as part of the hiring process.
-
-### **Minimum qualifications:**
-
-* Master's degree in Statistics, Data Science, Mathematics, Physics, Economics, Operations Research, Engineering, or a related quantitative field.
-* 10 years of experience applying machine learning techniques to search ranking performance and information retrieval systems.
-* Experience with statistical data analysis, experimental design (e.g., A/B testing), and causal inference.
-* Experience applying causal inference techniques to estimate treatment effects or perform counterfactual analysis.
-
-  
-
-### **Preferred qualifications:**
-
-* Experience in Online Marketplace Design, AdTech, or Causal Inference.
-* Experience in search and information retrieval.
-* Experience conducting Machine Learning research to develop new methodologies or algorithms.
-* Experience in quantitative research design utilizing more than one method (e.g., descriptive statistics, multivariate data visualization, multivariate regression, bootstrap methods, logs analytics, and text analytics).
-* Experience in building and architecting ML systems and infrastructure (e.g., for model training, evaluation, deployment, serving).
-* One or more scientific publication submission(s) to Machine Learning conferences (e.g., ICML, NeurIPS, ACL).
-
-**About the job**
------------------
-
-Search Ads is the Data Science organization powering Search and Google Owned &amp; Operated (O&amp;O) Ads within SAGE (Search Ads and Google Experience). At the heart of Google's $200B+ ads business, we guide product innovation and executive strategy across classic Search, Shopping, Demand Gen, and next-generation AI-powered Search experiences.
-
-Our mission is twofold: advance the frontier of ads products and build Google's most AI-native Data Science organization.
-
-* On the methodology front, we design innovative experiments to measure long-term impacts across users, advertisers, and Google's ads systems, uncover major growth levers, and establish principled frameworks for whole-page tradeoffs.
-* In parallel, we are transforming how Data Science itself is practiced. We build and adopt agentic workflows, reusable analytical skills, and Large Language Model (LLM)-powered evaluation and experiment-analysis systems so our scientists spend less time on routine execution and more time on high-leverage research and strategy.
-
-Partnering closely with Engineering, Product, and SAGE leadership, we turn deep statistical excellence and AI-native execution into durable long-term growth for Google.  
-  
-As an L6+ Staff Data Scientist in Ads Metrics, you will combine the statistical excellence with AI-native leadership at the center of Google's $200B+ Search Ads business. This is a high-visibility technical leadership role defining how Google measures and grows AI-era Search and whole-page ad experiences, while setting the blueprint for an AI-native Data Science organization. You will shape north-star metrics, pioneer LLM-powered evaluation and agentic analytical workflows, and advise SAGE executives on the highest-stakes product and tradeoffs.
-
-Google Ads is at the forefront of AI innovation, applying cutting-edge machine learning and Generative AI models like Gemini to power a multi-billion dollar global business.
-
-Our work directly impacts billions of users by protecting users from harm, improving ad quality, and optimizing campaigns for advertiser return-on-investment. We foster a culture of deep collaboration, partnering closely with teams like Google Research and DeepMind to solve complex challenges. Join us to work on state-of-the-art AI, take on problems at an unparalleled scale, and build the next generation of advertising technology.
-
-Individual pay is determined by factors including job-related skills, experience, and relevant education or training.
+        <title>Principal, Data Scientist - Applied Machine Learning - VIZIO</title>
+        <link>https://www.linkedin.com/jobs/view/4474001054</link>
+        <description>Position Summary...As a Principal Data Scientist, you will lead the design and delivery of machine learning solutions that power personalization and ad targeting across VIZIO. You'll own complex, ambiguous problems end to end—translating product and customer needs into scalable ML models and iterating them through rigorous evaluation and experimentation. You will work closely with Product and Engineering partners to influence direction, navigate technical tradeoffs, and advance long term ML strategy. You will set the technical standard for modeling and experimentation, contribute hands on advanced deep learning models at scale, and mentor other data scientists with a focus on quality and impact.
   
   
-US: $262000 - $364000 (USD) + 25% bonus target + equity + benefits  
+**About The Team**
+We are a machine learning team focused on personalization across VIZIO’s platform. Leveraging expertise in deep learning and statistical data analysis, the group focuses on creating scalable and powerful deep learning models using frameworks like PyTorch and MLflow. Collaborating closely with cross-functional partners, the team continuously enhances model performance and deployment to deliver impactful user experiences. This environment encourages innovation, rigorous testing, and application of best practices to solve complex challenges in recommender systems and ad targeting, contributing to the platform’s growth and customer engagement.
   
-Learn more about benefits at Google.
+  
+What you'll do...
+  
+  
 
-**Responsibilities**
---------------------
+* Tackle ambiguous, high-impact problems by translating product and business questions into scalable machine learning solutions.
+* Build, evaluate, and iterate on advanced deep learning models for personalization, recommendation, and targeting.
+* Design and apply rigorous offline metrics and online experimentation frameworks to measure model and system performance.
+* Partner closely with Product and Engineering to align on scope, navigate technical tradeoffs, and drive execution across multiple teams.
+* Define and champion best practices for modeling, experimentation, and ML development, with a focus on robustness, scalability, and maintainability.
+* Provide technical leadership through design reviews, collaboration, and hands-on problem solving while helping raise the quality and impact of machine learning solutions.
 
-* Lead strategic research initiatives to improve search ad auction mechanisms and marketplace efficiency.
-* Design advanced causal inference frameworks to measure the long-term impact of ad targeting algorithms.
-* Develop novel machine learning architectures to optimize click-through rate predictions for search advertisements.
-* Formulate mathematical models to optimize advertiser budget allocation and bidding strategies.
-* Establish the technical roadmap for large-scale experimental design and A/B testing methodologies.
+What you'll bring - Extensive experience designing, training, and deploying machine learning models for real-world systems, particularly in personalization, recommendation, ranking, or targeting. - Deep technical foundations in machine learning and statistics, including representation learning, deep learning architectures, optimization, experimentation, and model evaluation. - Production Python experience, expertise with distributed data tools such as PySpark, and proficiency with modern ML frameworks such as PyTorch, TensorFlow, or JAX. - Proven ability to lead ambiguous, technically complex initiatives spanning multiple stakeholders from problem formulation through deployment and evolution. - Experience influencing technical direction, establishing best practices, and driving high-quality machine learning solutions through technical leadership.
+  
+  
+At Walmart, we offer competitive pay as well as performance-based bonus awards and other great benefits for a happier mind, body, and wallet. Health benefits include medical, vision and dental coverage. Financial benefits include 401(k), stock purchase and company-paid life insurance. Paid time off benefits include PTO (including sick leave), parental leave, family care leave, bereavement, jury duty, and voting. Other benefits include short-term and long-term disability, company discounts, Military Leave Pay, adoption and surrogacy expense reimbursement, and more. You will also receive PTO and/or PPTO that can be used for vacation, sick leave, holidays, or other purposes. The amount you receive depends on your job classification and length of employment. It will meet or exceed the requirements of paid sick leave laws, where applicable. For information about PTO, see https://one.walmart.com/notices. Live Better U is a Walmart-paid education benefit program for full-time and part-time associates in Walmart and Sam's Club facilities. Programs range from high school completion to bachelor's degrees, including English Language Learning and short-form certificates. Tuition, books, and fees are completely paid for by Walmart.
+  
+  
+Eligibility requirements apply to some benefits and may depend on your job classification and length of employment. Benefits are subject to change and may be subject to a specific plan or program terms.
+  
+  
+**For Information About Benefits And Eligibility, See One.Walmart.**
+San Francisco, California US-11873: The annual salary range for this position is $143,000.00 - $286,000.00
+  
+  
+New York, New York US-11882: The annual salary range for this position is $132,000.00 - $264,000.00 Additional compensation includes annual or quarterly performance bonuses. Additional compensation for certain positions may also include :
+  
+  
 
-Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form.</description>
-        <pubDate>2026-12-23</pubDate>
+* Stock
+
+ㅤ
+  
+  
+ㅤ
+  
+  
+ㅤ
+  
+  
+ㅤ
+  
+  
+‎
+  
+  
+**Minimum Qualifications...**
+**Outlined below are the required minimum qualifications for this position. If none are listed, there are no minimum qualifications.**
+Option 1- Bachelor’s degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology, or related field and 3 years' experience in an analytics related field. Option 2- Master’s degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology, or related field and 1 years' experience in an analytics related field. Option 3 - 5 years' experience in an analytics or related field.
+  
+  
+**Preferred Qualifications...**
+**Outlined below are the optional preferred qualifications for this position. If none are listed, there are no preferred qualifications.**
+Data science, machine learning, optimization models, PhD in Machine Learning, Computer Science, Information Technology, Operations Research, Statistics, Applied Mathematics, Econometrics, Publications or active peer reviewer in related journals or conference, Successful completion of one or more assessments in Python, Spark, Scala, or R, Using open source frameworks (for example, scikit learn, tensorflow, torch), We value candidates with a background in creating inclusive digital experiences, demonstrating knowledge in implementing Web Content Accessibility Guidelines (WCAG) 2.2 AA standards, assistive technologies, and integrating digital accessibility seamlessly. The ideal candidate would have knowledge of accessibility best practices and join us as we continue to create accessible products and services following Walmart’s accessibility standards and guidelines for supporting an inclusive culture.
+  
+  
+Primary Location...
+  
+  
+180 Montgomery St, Ste 1520 San Francisco, CA 94104-4230, United States of America
+  
+  
+Walmart and its subsidiaries are committed to maintaining a drug-free workplace and has a no tolerance policy regarding the use of illegal drugs and alcohol on the job. This policy applies to all employees and aims to create a safe and productive work environment.</description>
+        <pubDate>2026-12-30</pubDate>
+    </item>
+    
+    <item>
+        <title>Data Scientist, Ads Marketplace - Unity</title>
+        <link>https://www.linkedin.com/jobs/view/4499004657</link>
+        <description>**The opportunity**
+We're growing the Data Science team behind Unity's ads business, transforming large-scale data into actionable insights. The team informs every stage of the ads product lifecycle: from identifying opportunities to evaluating performance and shaping long-term strategy across supply, demand, and customer insights. We do that in partnership with PM, Engineering, Sales, and Finance, and directly with the C-level leaders who set direction for Ads and AI.
+  
+  
+As a Staff or Principal Data Scientist, you'll take ownership of the questions that matter most to Unity's ads business. Working across Vector initiatives, supply-side analytics, and sales insights, you'll turn complex data into recommendations that move revenue and inform C-level decisions. You'll take ownership of high-impact ML products, define how success is measured, and shape how data drives decisions across Ads and AI. As a technical role model, you'll also mentor fellow Data Scientists and raise the bar for analytical and ML rigor, without managing a team.
+  
+  
+**What You’ll Be Doing**
+
+* Own the analysis behind Unity's ads business, across supply, demand, and advertiser outcomes, staying hands-on in the data on the highest-impact work
+* Set the quality bar for analytical and ML work, and serve as a mentor and subject matter expert on complex questions
+* Present analysis and recommendations directly to C-level and executive leaders, and shape the decisions that follow
+* Collaborate closely with PM, Engineering, Sales, and other cross-functional leaders to inform strategy and support decisions
+* Transform large-scale datasets into actionable insights, using quantitative analysis, experimentation, and data mining to support product and business success
+* Define success metrics, track performance, and measure the impact of ML and product initiatives
+* Guide product decisions by uncovering trends, identifying opportunities, and providing data-driven recommendations that influence product roadmaps
+
+**What We’re Looking For**
+
+* 8+ years of experience in data science, including significant time in AdTech or a two-sided marketplace
+* Track record of owning complex, end-to-end analytical workstreams and mentoring other Data Scientists, with the ability to influence direction without formal authority
+* Deep experience in AdTech, analyzing an advertising business or a two-sided marketplace, with the ability to reason about how supply, demand, and advertiser behavior interact in an ads ecosystem
+* Experience presenting analysis and recommendations directly to C-level and executive leaders, and influencing decisions at that level
+* Strong statistical analysis and experimentation practice in Python, R, or equivalent, applied to large-scale data and user behavior
+* Advanced degree in Computer Science, Machine Learning, Statistics, Mathematics, or a related field, or equivalent practical experience
+
+**You might also have**
+
+* Modeling experience in production environments, including developing, deploying, or analyzing ML products and models
+* Solid grasp of the full ads delivery process (e.g., auction mechanics, bidding, pacing, ranking)
+* Hands-on work with agentic or LLM-based analytics tooling
+
+**Additional Information**
+Annual Gross Pay: USD $ $168,900 – $278,700
+  
+  
+*This range reflects the anticipated base salary for this position. Beyond base salary, this role may be eligible for equity awards and participation in our company incentive plans (such as annual discretionary bonuses or sales commissions). The final offer amount will depend on several factors, including geographic location and the candidate’s relevant experience, professional background, and skill set.*
+**Benefits**
+At Unity, we want our team members to thrive. We offer a wide range of benefits designed to support well-being and work-life balance.
+  
+  
+Please note: Benefits eligibility, specific offerings, and coverage vary based on the country and employment status.
+  
+  
+While specific benefits vary, here are some of the ways we strive to take care of our eligible team members globally: Comprehensive health, life, and disability insurance | Commute subsidy | Employee stock ownership | Competitive retirement/pension plans | Generous vacation and personal days | Support for new parents through leave and family-care programs | Office food snacks | Mental Health and Wellbeing programs and support | Employee Resource Groups | Global Employee Assistance Program | Training and development programs | Volunteering and donation matching program
+  
+  
+**Life at Unity**
+Unity [NYSE: U] is the world’s leading game engine, powering play for more than 3 billion consumers each month. The top mobile games in the world, the most played PC indie titles, the most innovative console games, and virtually all of the top XR and Web Games are developed, deployed, and grown in Unity. Unity also enables teams across industries like automotive, manufacturing, and healthcare to design, simulate, and collaborate in 3D — closing the gap between ideas and reality. For more information, please visit www.unity.com.
+  
+  
+*Unity is a proud equal opportunity employer. We are committed to fostering an inclusive, innovative environment and celebrate our employees across age, race, color, ancestry, national origin, religion, disability, sex, gender identity or expression, sexual orientation, or any other protected status in accordance with applicable law. Our differences are strengths that enable us to support the growing and evolving needs of our customers, partners, and collaborators. If you have a disability that means there are preparations or accommodations we can make to help ensure you have a comfortable and positive interview experience, please fill out*
+*this form*
+*to let us know.*
+*Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.*
+*This position requires the incumbent to have a sufficient knowledge of English to have professional verbal and written exchanges in this language since the performance of the duties related to this position requires frequent and regular communication with colleagues and partners located worldwide and whose common language is English.*
+*Headhunters and recruitment agencies may not submit resumes/CVs through this Web site or directly to managers. Unity does not accept unsolicited headhunter and agency resumes. Unity will not pay fees to any third-party agency or company that does not have a signed agreement with Unity.*
+*Your privacy is important to us. Please take a moment to review our*
+*Prospect*
+*and*
+*Applicant*
+*Privacy Policies. Should you have any concerns about your privacy, please contact us at DPO@unity.com.*</description>
+        <pubDate>2026-12-30</pubDate>
     </item>
     
     <item>
         <title>Lead Principal Applied Scientist - Robotics - Oracle</title>
         <link>https://www.linkedin.com/jobs/view/4496807082</link>
-        <description>None</description>
+        <description>**Job Description**
+Partners with science, engineering, and product experts and leaders to identify strategic business and product needs, and drives and plans the identification of solutions to address product and/or business problems. Leads the design and execution of research programs; surveying state of the art, preparing high-quality datasets, running POCs/experiments, and designing, training, and optimizing ML/AI models and solution architectures. Guides technical teams to deliver and deploy solutions into production, and ensures delivered solutions successfully solve product and/or business problems. Participates in the research community by publishing and presenting research findings and serving as a keynote speaker.
+  
+  
+**Responsibilities**
+**Key Responsibilities**
+**Solution Identification:**
+–Partners with science, engineering, and product experts and leaders to establish processes for teams to identify and address strategic business and product needs related to the use of machine learning (ML) and/or artificial intelligence (AI).
+  
+  
+–Evaluates the literature and market to understand the difficulty and scope of problems. Leverages understanding and expertise to break down problems for others.
+  
+  
+–Sets science quality standards for the Line of Business (LOB), and leads the end-to-end execution of science strategy to address product and/or business problems.
+  
+  
+–Drives and plans the identification and prioritization of solutions based on the scientific process (e.g., including modeling approaches, evaluation techniques, data collections).
+  
+  
+–Identifies opportunities to apply delivered solutions across product and/or business problems.
+  
+  
+**Solution Development – Applied Research:**
+–Ensures research proofs-of-concept (POCs) or research experiments are designed to validate proposed solutions, gather robust supporting evidence, and assess the risks and rewards of solutions. Gains buy-in for applied research.
+  
+  
+–Leverages subject matter expertise to establish criteria used to select and prepare datasets for use in applied research. Provides expert review of datasets to ensure high quality data is being leveraged and addresses gaps in the data.
+  
+  
+–Leads the design and execution of research programs on new theories, tools, and methodologies to transfer and apply state-of-the-art technologies into products and services or make advancements in the field.
+  
+  
+**Solution Development:**
+–Guides the design, development, and optimization of ML and AI technologies, such as model training/fine-tuning and computation optimizations.
+  
+  
+–Leverages subject matter expertise to refine the architecture of ML and AI solutions, such as data, model, training, and evaluation, employing best practices.
+  
+  
+**Solution Development – Articulating Research Insights:**
+–Identifies meaningful insights from highly complex data and metadata sources from analysis and experiments.
+  
+  
+–Interprets and communicates insights and findings throughout Oracle.
+  
+  
+–Leads the creation of patents, white papers, or other technical documentation related to applied research outcomes.
+  
+  
+**Solution Delivery – Coding and Documentation:**
+–Evaluates and offers guidance on high-complexity code written by team and properly maintains and organizes existing codebase.
+  
+  
+–Establishes best practices for version control, code review, and code delivery/deployment and guides less experienced team members.
+  
+  
+–Builds, maintains, and reviews professional documentation for technical processes (experimentation, data collection and analyses, model building).
+  
+  
+–Owns the repository for the team.
+  
+  
+**Solution Delivery:**
+–Guides technical teams to ensure the successful and timely delivery of solutions and integration of services.
+  
+  
+–Ensures successful collaboration with software engineers and/or machine learning engineers to deploy solutions into production environments.
+  
+  
+–Leads the peer review of solutions prior to delivery.
+  
+  
+–Coordinates the delivery of solutions with applied science team members.
+  
+  
+–Ensures delivered solutions successfully solve product and/or business problems.
+  
+  
+–Guides the definition of operational and user feedback metrics and analyzes metrics to inform the technical strategy of the LOB.
+  
+  
+–Facilitates partnerships with operational teams to evaluate and monitor solutions in production.
+  
+  
+**Building Research Capability – Research Excellence:**
+–Demonstrates expertise and thought leadership within Oracle in at least one business-critical applied research technology area.
+  
+  
+–Leverages subject matter expertise to apply and guide others to apply domain knowledge and industry best practices to applied research.
+  
+  
+**Building Research Capability – Research Community Presence:**
+–Leads the publication, presentation, and review of research findings and papers in top-tier conferences, research and industry outlets, etc.
+  
+  
+–Serves as a keynote speaker in conferences or panels.
+  
+  
+–Participates in the scientific community by providing peer review and feedback.
+  
+  
+–Establishes collaboration with external research labs in industry, where plausible, or academia.
+  
+  
+**Core Responsibilities**
+**Planning &amp; Execution:**
+–Manages and provides direction on timelines, deliverables, and budgets when applicable for critical high-impact projects or initiatives that impact the line of business, ensuring timely completion and adherence to requirements.
+  
+  
+–Anticipates and plans for shifts in resources or timelines based on changing business priorities, ensuring optimal outcomes.
+  
+  
+**Collaboration &amp; Partnership:**
+–Influences cross-functional leaders and external stakeholders to gain alignment on strategic objectives.
+  
+  
+–Fosters partnerships with key business leaders, stakeholders, and/or customers, identifying opportunities for expanding partnerships and promoting long-term organizational success.
+  
+  
+–Champions transparency and inclusivity by actively seeking, listening to, and incorporating diverse perspectives.
+  
+  
+**Problem Solving:**
+–Leads specialized, advanced problem-solving efforts, serving as an escalation point for complex issues.
+  
+  
+–Guides others to leverage innovative data-driven techniques to address ambiguous or novel issues, identify root causes, and drives the implementation of solutions that prevent future issues.
+  
+  
+**Continuous Learning:**
+–Leverages deep industry knowledge and expertise to serve as a thought leader within the organization.
+  
+  
+–Contributes to the advancement of the field or industry through thought leadership (e.g., conference presentations, white papers, research contributions).
+  
+  
+–Maintains and evolves expertise in relevant areas by proactively monitoring emerging trends, technologies, and industry standards, ensuring the organization remains current with best practices.
+  
+  
+–Champions continuous learning and knowledge sharing, promoting professional development across teams.
+  
+  
+–Applies new knowledge to drive advancement and mentors others to do the same.
+  
+  
+**Continuous Improvement:**
+–Develops innovative solutions and drives the implementation of ideas that increase the efficiency and effectiveness of processes, protocols, and workflows across the organization.
+  
+  
+–Evaluates effectiveness of updated approaches and methods for continued improvement to enhance efficiencies and ensure changes align with organizational goals.
+  
+  
+–Designs and develops metrics to measure success of improvement initiatives.
+  
+  
+**Performance and Development:**
+–Serves as a subject matter expert regarding talent needs and organizational talent strategy.
+  
+  
+–Imparts leadership and expert knowledge throughout the talent development pipeline including candidate interviews, candidate assessment, and hiring decisions, ensuring alignment with organizational talent strategy.
+  
+  
+**Qualifications**
+Disclaimer:
+  
+  
+**Certain U.S. based or U.S. cust</description>
         <pubDate>2026-12-29</pubDate>
     </item>
     
@@ -492,6 +730,99 @@ Disclaimer:
     </item>
     
     <item>
+        <title>(USA) Principal, Data Scientist - Walmart</title>
+        <link>https://www.linkedin.com/jobs/view/4464245321</link>
+        <description>None</description>
+        <pubDate>2026-12-29</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Data Scientist - PayPal</title>
+        <link>https://www.linkedin.com/jobs/view/4499462089</link>
+        <description>**The Company**
+PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.
+  
+  
+We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.
+  
+  
+We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade.
+  
+  
+Our beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities.
+  
+  
+**Job Summary:**
+This job will design and implement advanced data science models to support business needs. You will work with stakeholders to understand requirements and deliver solutions. Your role involves driving best practices in data science, ensuring data quality, and mentoring junior scientists.
+  
+  
+**Job Description:**
+**Essential Responsibilities:**
+
+* Lead and manage data science projects, ensuring timely delivery and alignment with business goals.
+* Develop and maintain data models, algorithms, and reporting systems to support data analysis and decision-making.
+* Analyze complex datasets to identify trends, patterns, and insights that drive strategic initiatives.
+* Collaborate with cross-functional teams to understand data needs and provide actionable insights.
+* Ensure data quality and integrity through regular audits and validation processes.
+* Mentor and guide junior data scientists, fostering a culture of continuous learning and improvement.
+
+**Minimum Qualifications:**
+
+* 5+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.
+
+**Additional Responsibilities &amp; Preferred Qualifications:**
+**Subsidiary:**
+PayPal
+  
+  
+**Travel Percent:**
+0
+  
+  
+The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is:
+  
+  
+**Primary Location : Pay Range:**
+San Jose, California: ($176,500.00 - $262,350.00 Annually)
+  
+  
+**Additional Location(s) : Pay Range:**
+Chicago, Illinois: ($160,500.00 - $238,700.00 Annually)
+  
+  
+Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable.
+  
+  
+PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us.
+  
+  
+For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations.
+  
+  
+**Our Benefits:**
+At PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health.
+  
+  
+**Who We Are:**
+Click Here to learn more about our culture and community.
+  
+  
+**Commitment to Diversity and Inclusion**
+PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacquisition@paypal.com.
+  
+  
+**Belonging at PayPal:**
+Our employees are central to advancing our mission, and we strive to create an environment where everyone can do their best work with a sense of purpose and belonging. Belonging at PayPal means creating a workplace with a sense of acceptance and security where all employees feel included and valued. We are proud to have a diverse workforce reflective of the merchants, consumers, and communities that we serve, and we continue to take tangible actions to cultivate inclusivity and belonging at PayPal.
+  
+  
+Any general requests for consideration of your skills, please Join our Talent Community.
+  
+  
+We know the confidence gap and imposter syndrome can get in the way of meeting spectacular candidates. Please don’t hesitate to apply.</description>
+        <pubDate>2026-12-29</pubDate>
+    </item>
+    
+    <item>
         <title>Principal Data Scientist (AI-ML Data Science - ADEM) - Palo Alto Networks</title>
         <link>https://www.linkedin.com/jobs/view/4496428538</link>
         <description>**Our Mission**
@@ -648,39 +979,60 @@ During the interview, we will collect the following categories of personal infor
     </item>
     
     <item>
-        <title>(USA) Distinguished, Data Scientist - Walmart Connect</title>
-        <link>https://www.linkedin.com/jobs/view/4495747326</link>
-        <description>Position Summary...Role summary: Join Walmart as a Distinguished Data Scientist and leverage advanced analytics, machine learning, and predictive modeling to address complex business challenges. This role requires deep expertise in data strategy, statistical modeling, and data visualization to translate business requirements into impactful technology solutions. You will lead the development and deployment of innovative models, guide teams in best practices, and influence decision-making through clear, data-driven insights. Collaborating across functions, you will drive measurable business value while ensuring data quality, scalability, and alignment with strategic objectives. About the team: The Data Science team at Walmart Connect leads the development of advanced machine learning, optimization, and AI solutions to improve advertising relevance, ranking, bidding, and monetization. This team applies expertise in machine learning, deep learning, natural language processing, and reinforcement learning to maximize advertiser return on investment and drive incremental sales. By leveraging innovative, data-driven strategies and scalable technologies, the team supports sustainable business growth and delivers impactful solutions that enhance advertising effectiveness and overall performance across Walmart’s platforms.
+        <title>Principal Data Scientist, Economy Recommendations - Roblox</title>
+        <link>https://www.linkedin.com/jobs/view/4489088220</link>
+        <description>None</description>
+        <pubDate>2026-12-25</pubDate>
+    </item>
+    
+    <item>
+        <title>Senior Data Scientist - Discovery - Roblox</title>
+        <link>https://www.linkedin.com/jobs/view/4436517375</link>
+        <description>None</description>
+        <pubDate>2026-12-25</pubDate>
+    </item>
+    
+    <item>
+        <title>Sr Data Scientist, Risk Strategy - OKX</title>
+        <link>https://www.linkedin.com/jobs/view/4343211176</link>
+        <description>None</description>
+        <pubDate>2026-12-25</pubDate>
+    </item>
+    
+    <item>
+        <title>(USA) Principal, Data Scientist - Walmart Connect</title>
+        <link>https://www.linkedin.com/jobs/view/4495734840</link>
+        <description>Position Summary...Role summary: As a Principal Data Scientist at Walmart, you will lead the development and deployment of advanced analytical models and machine learning solutions to address complex business challenges. This role requires deep expertise in statistical analysis, AI, and data strategy to translate business needs into impactful technology-driven insights. You will guide teams in coding, testing, and validating models while collaborating cross-functionally to drive data-informed decisions. Your leadership will foster innovation, ensure solution scalability, and contribute to Walmart’s commitment to operational excellence and continuous improvement. About the team: The Data Science team at Walmart Connect drives the creation of advanced machine learning, optimization, and AI solutions to enhance advertising relevance, ranking, bidding, and monetization. Utilizing expertise in machine learning, deep learning, natural language processing, and reinforcement learning, the team focuses on maximizing advertiser return on investment and boosting incremental sales. By applying innovative, data-driven strategies and scalable technologies, the team supports sustainable business growth and delivers impactful solutions that improve advertising effectiveness and overall performance across Walmart’s platforms.
   
   
 What you'll do...
   
   
-This is a onsite role and can be based in either of these locations - Sunnyvale,CA/Hoboken,NJ/Bellevue,WA
+Note - This is a onsite role based in either of these locations- Sunnyvale,CA /Hoboken,NJ/Bellevue,WA
   
   
 What you'll do:
   
   
 
-* Analyze complex business problems using advanced data science techniques to identify root causes and recommend effective technology-driven solutions.
-* Develop and implement predictive models and machine learning algorithms to support strategic business initiatives and optimize outcomes.
-* Translate business requirements into data strategies, ensuring alignment with organizational objectives and measurable success criteria.
-* Design and deliver compelling data visualizations and narratives to communicate insights clearly to stakeholders and influence decision-making.
-* Lead model validation, deployment, and lifecycle management to ensure accuracy, scalability, and sustainability of analytical solutions.
-* Mentor team members on analytical methods, data interpretation, and emerging industry practices.
+* Develop, test, and deploy advanced machine learning and AI models to address complex business challenges.
+* Analyze business problems and translate requirements into scalable data-driven solutions.
+* Identify, assess, and validate data sources ensuring quality and relevance for modeling efforts.
+* Lead feature engineering, exploratory data analysis, and model evaluation to optimize performance.
+* Collaborate with stakeholders to design effective data visualizations and communicate insights clearly.
+* Mentor team members on analytical techniques, coding standards, and best practices.
+* Drive continuous improvement by integrating emerging technologies and methodologies into workflows.
 
 What you'll bring:
   
   
 
-* Extensive experience in data science, including advanced statistical modeling, machine learning, and predictive analytics.
-* Proficiency in data analysis, feature engineering, and data preprocessing to develop robust analytical models.
-* Strong knowledge of data visualization tools and techniques to communicate complex insights effectively.
-* Ability to translate business requirements into data-driven strategies and actionable solutions.
-* Expertise in model assessment, validation, deployment, and lifecycle management to ensure sustainable performance.
-* Familiarity with big data ecosystems, data governance, and quality standards to support scalable solutions.
-* Proven skills in coding languages such as Python, R, and SQL for model development and testing.
+* Extensive experience in machine learning, deep learning, and advanced statistical analysis to develop and deploy scalable AI solutions.
+* Proficiency in Python programming and familiarity with AWS SageMaker for model development and production deployment.
+* Strong expertise in natural language processing, reinforcement learning, and agentic AI techniques.
+* Ability to analyze complex business problems, translate requirements into data-driven strategies, and quantify business impact.
+* Demonstrated skills in data visualization, model validation, and continuous model improvement.
+* Proven leadership in mentoring technical teams and driving cross-functional collaboration to achieve business objectives.
 
 At Walmart, we offer competitive pay as well as performance-based bonus awards and other great benefits for a happier mind, body, and wallet. Health benefits include medical, vision and dental coverage. Financial benefits include 401(k), stock purchase and company-paid life insurance. Paid time off benefits include PTO (including sick leave), parental leave, family care leave, bereavement, jury duty, and voting. Other benefits include short-term and long-term disability, company discounts, Military Leave Pay, adoption and surrogacy expense reimbursement, and more.
   
@@ -698,10 +1050,10 @@ Eligibility requirements apply to some benefits and may depend on your job class
   
   
 **For Information About Benefits And Eligibility, See One.Walmart.**
-Sunnyvale, California US-11658: The annual salary range for this position is $169,000.00 - $338,000.00
+Sunnyvale, California US-11657: The annual salary range for this position is $143,000.00 - $286,000.00
   
   
-Hoboken, New Jersey US-10279: The annual salary range for this position is $156,000.00 - $312,000.00
+Bellevue, Washington US-11663: The annual salary range for this position is $132,000.00 - $264,000.00
   
   
 **Additional Compensation Includes Annual Or Quarterly Performance Bonuses.**
@@ -728,7 +1080,7 @@ Additional compensation for certain positions may also include :
   
 **Minimum Qualifications...**
 **Outlined below are the required minimum qualifications for this position. If none are listed, there are no minimum qualifications.**
-Option 1: Bachelor’s degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 6 years' experience in an analytics related field. Option 2: Master’s degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 4 years' experience in an analytics related field. Option 3: 8 years' experience in an analytics or related field.
+Option 1: Bachelors degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 5 years' experience in an analytics related field. Option 2: Masters degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 3 years' experience in an analytics related field. Option 3: 7 years' experience in an analytics or related field
   
   
 **Preferred Qualifications...**
@@ -739,7 +1091,7 @@ Data science, machine learning, optimization models, PhD in Machine Learning, Co
 Primary Location...
   
   
-1275 Crossman Ave, Sunnyvale, CA 94089-1103, United States of America
+1345 Crossman Ave, Sunnyvale, CA 94089-1114, United States of America
   
   
 Walmart and its subsidiaries are committed to maintaining a drug-free workplace and has a no tolerance policy regarding the use of illegal drugs and alcohol on the job. This policy applies to all employees and aims to create a safe and productive work environment.</description>
@@ -747,236 +1099,205 @@ Walmart and its subsidiaries are committed to maintaining a drug-free workplace 
     </item>
     
     <item>
-        <title>Principal Data Scientist, Economy Recommendations - Roblox</title>
-        <link>https://www.linkedin.com/jobs/view/4489088220</link>
-        <description>Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.
-  
-  
-At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.
-  
-  
-A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.
-  
-  
-At Roblox, we’re building the tools and platform that empower a global community of creators and developers to build immersive experiences and a dynamic virtual economy. Our Data Science &amp; Engineering organization sits at the heart of this mission, delivering the strategic, causal, and algorithmic insights that power personalization, pricing, and content understanding across all Economy surfaces.
-  
-  
-We are looking for a Principal Data Scientist to lead the measurement, strategic, and algorithmic foundations for our Economy Recommendation systems. Roblox operates multiple two-sided marketplaces, from the Avatar Marketplace where creators sell expressive items, to in-experience economies driven by developers. You will own the ranking initiatives that power these critical canvases. You will build the economic and social frameworks that decide which experiences and items thrive. You will serve as a technical leader driving the roadmap for our most critical consumer and developer touchpoints.
-  
-  
-Why Economy Recommendations?
-  
-  
-
-* Real-world scale: Power millions of daily economic interactions across a complex, two-sided marketplace where millions of creators meet over 100 million daily active users.
-* Complex surfaces, rich signals: Design algorithms and measurement frameworks that account for the nuances of a two-sided marketplace, social network effects, long-term user attachment, and supply response.
-* Strategic ownership: Lead projects from scratch, translating ambiguous business and policy questions into rigorous quantitative frameworks that directly influence high-stakes company decisions.
-* Impact meets innovation: Partner with ML Engineering and Product to shape the future of the Roblox economy, building measurement solutions that optimize for long-term ecosystem health and growth.
-
-**You Will**
-
-* Set the Technical Direction: Lead the development of retrieval and ranking solutions that power the Economy recommendation engine and surfaces.
-* Measure Long-Term Impact: Build rigorous measurement and causal inference solutions to enable ranking models to optimize for long-term ecosystem health, creator growth, and platform economics rather than just short-term conversion.
-* Drive Strategy: Partner with product and engineering leaders as a primary scientific advocate, providing unbiased measurement and insights to accelerate innovation and strategic prioritization.
-* Prototype &amp; Productize: Develop ranking prototypes to demonstrate what is possible, and partner closely with ML Engineering (MLE) to productize these solutions at scale.
-* Elevate the Team: Mentor and grow other data scientists on the team, create a culture of scientific excellence, and drive alignment on the long-term technical direction of the Economy space.
-
-**You Have (at Least Some Of) The Following**
-
-* 8+ years of industry or research experience in Data Science, Economics, or ML Engineering, specifically within large-scale recommendation systems, pricing, or UGC content platforms.
-* Deep Methodological Expertise in quantitative methodologies, causal inference (observational and experimental), and modern data stack tools (Python, R, SQL, Hive, Spark, Airflow), along with a deep theoretical and practical understanding of Deep Learning.
-* Marketplace Intuition with a proven track record of working with large-scale transactional or platform data to analyze micro-level user behavior and isolate its impact on long-term outcomes and platform health.
-* Executive Communication &amp; Leadership skills to distill high-dimensional problems into succinct, actionable narratives for non-technical executive audiences. You are a systems thinker and a deep collaborator who can initiate and facilitate challenging technical decisions across multiple teams.
-* An Advanced Degree (Master’s or PhD) in Economics, Econometrics, Quantitative Finance, Statistics, Operations Research, Physics, Computer Science, or a related quantitative field.
-
-For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on
-**this page**
-.
-  
-  
-Annual Salary Range
-  
-  
-$329,280—$381,150 USD
-  
-  
-Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).
-  
-  
-Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.
-  
-  
-For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</description>
-        <pubDate>2026-12-25</pubDate>
-    </item>
-    
-    <item>
         <title>Principal Data Scientist - Warner Bros. Discovery</title>
         <link>https://www.linkedin.com/jobs/view/4455588265</link>
-        <description>**Storytelling is, and will always be, the heart of what we do at Skydance.**
-
-Our vision is to build a thriving entertainment ecosystem where stories and worlds are imagined, brought to life and experienced. We create for every age and audience, anchored by the strength of our content and experiences and the depth of our connection with fans. We are creator-first, audience-focused, tech-forward, globally scaled.
-
-Here, you’ll work with talented teams that move fast, think boldly and collaborate with purpose to deliver results. We aim high, champion the best ideas and win together, earning the trust of our employees, creators, partners and audiences every day.
-
-If you’re energized by the opportunity to help build the next-generation global media and entertainment company powered by creativity and technology, we’d be thrilled to welcome you aboard. LET’S GO!
-
-ㅤ
-
-*Every great story has a new beginning, and yours starts here.*
-
-*Welcome to Warner Bros. Discovery… the stuff dreams are made of.*
-
-Who We Are…
-
-When we say, “the stuff dreams are made of,” we’re not just referring to the world of wizards, dragons and superheroes, or even to the wonders of Planet Earth. Behind WBD’s vast portfolio of iconic content and beloved brands, are the
-*storytellers*
-
-bringing our characters to life, the
-*creators*
-
-bringing them to your living rooms and the
-*dreamers*
-
-creating what’s next…
-
-From brilliant creatives, to technology trailblazers, across the globe, WBD offers career defining opportunities, thoughtfully curated benefits, and the tools to explore and grow into your best selves. Here you are supported, here you are celebrated, here you can thrive.
-
-**Principal Research Scientist (Recommender Systems)**
-
-**The Job**
-
-The Principal Research Scientist (Recommender systems) will lead large and complex technical projects by developing innovative machine learning algorithms and directing the work of talented Machine Learning (ML) and Artificial Intelligence (AI) researchers and engineers towards building scalable ML solutions for HBO Max. This role will be focused on advancing personalization and recommender systems and search to drive user experience and growth.
-
-The person in the role will partner closely with product, engineering, content, marketing, and research stakeholders across WBD to identify ML opportunities, accelerate AI innovation, and to ensure delivery of impactful solutions for the business.
-
- 
-  
-
-**The Daily**
-
-* Develop innovative data science solutions that utilize machine learning and deep learning algorithms, statistical and quantitative modeling approaches to support product, engineering and marketing initiatives.
-* Be a hands-on leader to mentor the team in the latest machine learning approaches, and to introduce new technologies and processes.
-* Partner with ML engineering leadership to design and develop scalable machine learning systems to accelerate the learning cycle.
-* Identify data science opportunities that deliver business value.
-* Formulate key areas of the ML/AI roadmap, and educate both internal and external stakeholders at all levels to drive implementation and measurement.
-* Provide thought leadership to enable ML/AI applications.
-* Develop and evangelize best practices for scoping, building, validating, deploying, and monitoring ML/AI products.
-* Prepare and present ML modeling results and analytical insights that help drive the business to senior leadership.
-
-**The Essentials**
-
-* Masters in Computer Science, Mathematics, Physics, Engineering, Statistics, Operations Research, or other equivalent quantitative fields (PhD preferred)
-* 8 + years of work experience in Machine Learning, AI and Data Science with a proven track record to drive innovation and business impacts
-* Strong experience in Recommender systems, personalization systems, collaborative filtering and information retrieval systems.
-* Strong machine learning, deep learning, and statistical modeling expertise, such as causal inference modeling, ensembles, neural networks, NLP, reinforcement learning and bandits
-* Familiarity and experience with modern large language model based techniques for recommender systems and personalization.
-* Advanced knowledge of SQL and experience with big data platform (AWS, Snowflake, Spark, Google Cloud etc.)
-* Proficiency in machine learning and deep learning languages and platforms (Python, TensorFlow, Keras, PyTorch etc.)
-* Experience in deploying machine learning algorithms and advanced modeling solutions
-* Proven ability to deliver results in a fast-paced, high-energy environment
-* Strong communication skills and the ability to explain complex analysis and algorithms to non-technical audience
-* Works effectively cross functional teams to build trusted partnership
-* Working experience in digital media and entertainment industry preferred
-
-**About Skydance**
-
-Skydance is a next-generation global media and entertainment company, comprised of three business segments: Studios, Direct-to-Consumer, and TV Media. Skydance's portfolio unites legendary brands, including Paramount, Warner Bros., HBO and HBO Max, Paramount+, Pluto TV, CBS, CNN, CBS Sports, TNT Sports, Nickelodeon, Cartoon Network, MTV, Food Network, BET, HGTV, and Comedy Central.
-
-**Some Important Details**
-
-We embrace the opportunity to build a workforce that reflects a wide array of perspectives, backgrounds and experiences. Being an equal opportunity employer means that we take seriously our responsibility to consider qualified candidates on the basis of merit. In line with the laws of the country or region in which the role is based, this includes consideration without regard to race, color, ethnicity, national origin, citizenship status, religion or belief, sex, gender, gender identity or expression, sexual orientation, age, marital status, pregnancy, parenthood, physical or mental disability, genetic information, military or protected veteran status, union status or any other category protected by applicable law.
-
-If you’re a qualified candidate with a disability and you require adjustments or accommodations during the job application and/or recruitment process, please visit our accessibility page for instructions to submit your request.
-
-Hiring Salary Range: $227,850.00 - $423,150.00 per yearIn compliance with local law, we are disclosing compensation, or a range thereof, for roles where legally required. Actual salaries will vary based on a variety of job-related factors, including but not limited to geographic location, external market data, internal equity, skill set, experience, training, education, and/or performance. Base pay is just one component of our total compensation package. Other rewards may include annual bonuses, short- and long-term incentives, and program-specific awards. In addition, Warner Bros. Discovery provides a variety of benefits to employees, including health insurance coverage, an employee wellness program, life and disability insurance, a retirement savings plan, paid holidays and sick time and vacation.If you’re a qualified candidate with an arrest or conviction record, please know that your application will be considered in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act.</description>
+        <description>None</description>
         <pubDate>2026-12-24</pubDate>
     </item>
     
     <item>
-        <title>Sr Data Scientist - PayPal</title>
-        <link>https://www.linkedin.com/jobs/view/4497236517</link>
-        <description>**The Company**
-PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.
+        <title>Staff, Data Scientist | Machine Learning (Fraud &amp; Risk) | Sunnyvale - Walmart Global Tech</title>
+        <link>https://www.linkedin.com/jobs/view/4488200090</link>
+        <description>Position Summary...
   
   
-We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.
+What you'll do...
   
   
-We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade.
-  
-  
-Our beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do – and they push us to ensure we take care of ourselves, each other, and our communities.
-  
-  
-**Job Summary:**
-This job will lead the development and implementation of advanced data science models and algorithms. You will work with stakeholders to understand requirements and deliver solutions. Your role involves driving best practices in data science, ensuring data quality, and mentoring junior scientists.
-  
-  
-**Job Description:**
-**Essential Responsibilities:**
 
-* Lead the development and implementation of advanced data science models.
-* Collaborate with stakeholders to understand requirements.
-* Drive best practices in data science.
-* Ensure data quality and integrity in all processes.
-* Mentor and guide junior data scientists.
-* Stay updated with the latest trends in data science.
+* Immigration sponsorship is not available for this role. Applicants must be authorized to work for any employer in the United States without current or future visa sponsorship. This is a full-time onsite role based in Sunnyvale, California; remote and hybrid options are not available.\*\*
 
-**Minimum Qualifications:**
+*Are you a hands-on, full-stack Data Scientist who can architect machine learning solutions for complex business challenges, own the journey from model development to production deployment, and drive large-scale impact using AI, deep learning, and GenAI at Walmart?*
+Role summary:
+  
+  
+As a Staff Data Scientist, you will architect machine learning solutions for complex and ambiguous business problems, perform hands-on data exploration, processing, and analysis on massive datasets, and leverage state-of-the-art machine learning, deep learning, data mining, and GenAI techniques to develop scalable predictive models. You will design low-latency services to host and productionize models on the cloud, research advanced algorithms to solve challenging business problems, and communicate results to stakeholders through impactful presentations, publications, and internal or external conferences, while contributing to the team's core machine learning and software engineering capabilities.
+  
+  
+About the Team:
+  
+  
+Our team collaborates closely with Walmart U.S. stores and eCommerce to enhance customer experiences by empowering associates, stores, and merchants through technological innovation. We support a broad product range, including groceries, entertainment, sporting goods, and crafts, available online and in-store. Key focus areas include customer engagement, store operations, merchant tools, data science, and personalized search solutions. Leveraging advanced analytics and data-driven insights, the team drives continuous improvement to meet business goals and deliver value across multiple channels, ensuring Walmart remains a trusted and convenient shopping destination.
+  
+  
+What you'll do:
+  
+  
 
-* 3+ years relevant experience and a Bachelor’s degree OR Any equivalent combination of education and experience.
+* Identify and source relevant data from multiple business domains and databases to support analytics initiatives.
+* Perform data quality assessments and ensure data integrity for accurate model development.
+* Develop, validate, and tune predictive models using advanced statistical, machine learning, deep learning, LLM techniques.
+* Design and implement data visualizations to effectively communicate insights to stakeholders.
+* Collaborate with cross-functional teams to translate business requirements into data-driven solutions.
+* Deploy and monitor models in production environments, ensuring scalability and performance.
+* Mentor team members on analytical methods, coding best practices, and solution design.
 
-**Additional Responsibilities &amp; Preferred Qualifications:**
-**Subsidiary:**
-PayPal
+What you'll bring:
   
   
-**Travel Percent:**
-0
+
+* Ph.D. in Computer Science, Data Science, Statistics, Machine Learning, Artificial Intelligence, Mathematics, or a related quantitative field with 5+ years of relevant industry experience, or a Master's degree in a related quantitative discipline with 7+ years of experience architecting, building, and deploying machine learning solutions in production.
+* Proven expertise in data science, including predictive analytics, machine learning algorithms, and deep learning techniques.
+* Proficiency in programming languages such as Python and experience with data visualization tools like Matplotlib, Plotly, Tableau, or PowerBI.
+* Strong knowledge of data strategy, data quality standards, and data governance principles.
+* Experience with big data analytics, unstructured data processing, and MLOps for model deployment and scaling.
+* Ability to assess, validate, and tune models using statistical methods and evaluation metrics.
+* Skilled in translating complex business requirements into data-driven solutions and actionable insights.
+* Effective communication skills to present data findings clearly to stakeholders and guide junior team members.
+
+About Walmart Global Tech:
   
   
-The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is:
+Imagine working in an environment where one line of code can make life easier for hundreds of millions of people. That’s what we do at Walmart Global Tech. We’re a team of software engineers, data scientists, cybersecurity expert's and service professionals within the world’s leading retailer who make an epic impact and are at the forefront of the next retail disruption. People are why we innovate, and people power our innovations. We are people-led and tech-empowered. We train our team in the skillsets of the future and bring in experts like you to help us grow. We have roles for those chasing their first opportunity as well as those looking for the opportunity that will define their career. Here, you can kickstart a great career in tech, gain new skills and experience for virtually every industry, or leverage your expertise to innovate at scale, impact millions and reimagine the future of retail. Walmart’s culture is a competitive advantage, and it’s fostered by being together. Working together in person allows us to collaborate, align quickly and innovate with greater speed. We use our campuses to create purposeful connection rooted in deepening understanding and investing in the development of our associates.
   
   
-**Primary Location : Pay Range:**
-San Jose, California: ($143,500.00 - $212,850.00 Annually)
+Our hubs: Walmart is a global company with offices across the United States and around the world. Our global headquarters is in Bentonville, Arkansas, with primary hubs in the San Francisco Bay area and New York/New Jersey.
   
   
-**Additional Location(s) : Pay Range:**
-No other locations are assigned to this requisition currently.
+Benefits:
   
   
-Additional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable.
+Benefits: Beyond our great compensation package, you can receive incentive awards for your performance. Other great perks include 401(k) match, stock purchase plan, paid maternity and parental leave, PTO, multiple health plans, and much more.
   
   
-PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us.
+Equal Opportunity Employer:
   
   
-For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations.
+Walmart, Inc. is an Equal Opportunity Employer – By Choice. We believe we are best equipped to help our associates, customers, and the communities we serve live better when we really know them. That means understanding, respecting, and valuing unique styles, experiences, identities, ideas, and opinions – while being inclusive of all people.
   
   
-**Our Benefits:**
-At PayPal, we’re committed to building an equitable and inclusive global economy. And we can’t do this without our most important asset-you. That’s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing—physical, emotional, and financial—delivering meaningful value where it matters most. We strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health.
+*The above information has been designed to indicate the general nature and level of work performed in the role. It is not designed to contain or be interpreted as a comprehensive inventory of all responsibilities and qualifications required of employees assigned to this job. The full Job Description can be made available as part of the hiring process.*
+ㅤ
   
   
-**Who We Are:**
-Click Here to learn more about our culture and community.
+ㅤ
   
   
-**Commitment to Diversity and Inclusion**
-PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law. In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us at paypalglobaltalentacquisition@paypal.com.
+ㅤ
   
   
-**Belonging at PayPal:**
-Our employees are central to advancing our mission, and we strive to create an environment where everyone can do their best work with a sense of purpose and belonging. Belonging at PayPal means creating a workplace with a sense of acceptance and security where all employees feel included and valued. We are proud to have a diverse workforce reflective of the merchants, consumers, and communities that we serve, and we continue to take tangible actions to cultivate inclusivity and belonging at PayPal.
+ㅤ
   
   
-Any general requests for consideration of your skills, please Join our Talent Community.
+‎
   
   
-We know the confidence gap and imposter syndrome can get in the way of meeting spectacular candidates. Please don’t hesitate to apply.</description>
-        <pubDate>2026-12-23</pubDate>
+**Minimum Qualifications...**
+**Outlined below are the required minimum qualifications for this position. If none are listed, there are no minimum qualifications.**
+Option 1: Bachelors degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 4 years' experience in an analytics related field. Option 2: Masters degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 2 years' experience in an analytics related field. Option 3: 6 years' experience in an analytics or related field
+  
+  
+**Preferred Qualifications...**
+**Outlined below are the optional preferred qualifications for this position. If none are listed, there are no preferred qualifications.**
+Data science, machine learning, optimization models, PhD in Machine Learning, Computer Science, Information Technology, Operations Research, Statistics, Applied Mathematics, Econometrics, Successful completion of one or more assessments in Python, Spark, Scala, or R, Using open source frameworks (for example, scikit learn, tensorflow, torch), We value candidates with a background in creating inclusive digital experiences, demonstrating knowledge in implementing Web Content Accessibility Guidelines (WCAG) 2.2 AA standards, assistive technologies, and integrating digital accessibility seamlessly. The ideal candidate would have knowledge of accessibility best practices and join us as we continue to cre</description>
+        <pubDate>2026-12-24</pubDate>
+    </item>
+    
+    <item>
+        <title>Staff Data Scientist - Earnest</title>
+        <link>https://www.linkedin.com/jobs/view/4490037287</link>
+        <description>***Earnest empowers ambitious professionals to make confident financial decisions and build the life they envision.***
+
+*Earnies are committed to helping borrowers move forward with confidence by offering smarter borrowing options with a clearer path to taking control of their debt. If you’re as passionate as we are about our mission, read more below, and let’s build something great together.*
+
+**The**
+**Staff Data Scientist**
+**will report to**
+**Sr. Manager, Data Science + Pricing.**
+
+You will be the primary owner of risk data science at Earnest, driving the development of sophisticated credit risk, underwriting, fraud detection, collections, and loss forecasting frameworks that directly shape portfolio health and the unit economics of our lending products. You will lead high-impact modeling initiatives, mentor junior team members, and serve as a key cross-functional partner to senior stakeholders across Risk, Product, Capital Markets, Engineering, and Finance.
+
+**As the**
+**Staff Data Scientist,**
+**you will:**
+
+* Own the end-to-end development and delivery of Risk Science systems — including credit risk scoring, default prediction (PD/LGD), fraud detection, and collection scores — that balance loan volume growth with risk-adjusted profitability.
+* Lead the design, backtesting, and validation of credit risk models and loss forecasting frameworks, applying advanced statistical techniques and machine learning to evaluate portfolio performance.
+* Serve as the internal subject matter expert on credit risk modeling, loss dynamics, and risk-based decisioning engines, shaping how the organization approaches credit policy and risk management.
+* Independently lead high-visibility, cross-functional risk modeling projects from conception through production deployment, proactively managing timelines and stakeholder expectations.
+* Translate complex risk models, loss projections, and analytical findings into clear, compelling narratives for senior leadership, the Risk Committee, and non-technical stakeholders.
+* Mentor and provide technical guidance to junior and senior data scientists, helping establish modeling standards, robust governance, and a culture of analytical rigor.
+* Partner closely with Risk, Pricing, Product, Capital Markets, Engineering, and Compliance leadership to align risk strategies with company-wide growth, funding requirements, and regulatory obligations.
+* Oversee the deployment of scalable, production-grade risk and fraud pipelines in collaboration with data and ML engineering teams, including automated monitoring, stress testing, and alerting.
+* Partner closely with the MRM team for best practices in model validation, fair lending analysis, model governance, and comprehensive technical documentation across the data science team.
+
+**About You:**
+
+* 8+ years of experience in Python/R and SQL.
+* 7+ years of professional experience in quantitative risk modeling, credit risk analytics, fraud analytics, or applied data science
+* Master's/PhD in Economics, Statistics, Computer Science, Operations Research, or a related quantitative field
+* Prior experience in consumer lending, fintech, or financial services with direct technical ownership of credit underwriting or fraud models.
+* Strong expertise in credit risk modeling, default prediction (PD, LGD, EAD), survival analysis, machine learning algorithms (e.g., Gradient Boosted Trees, Logistic Regression), and risk-adjusted return frameworks.
+* Deep proficiency in model lifecycle management, model validation, backtesting, and monitoring applied to credit or fraud risk environments.
+* Proven track record of independently owning and delivering complex, cross-functional modeling initiatives end-to-end.
+* Experience mentoring/managing junior data scientists and contributing to team-wide technical and governance standards.
+* Strong communication skills with the ability to influence stakeholders and present technical concepts clearly to senior audiences.
+
+**Even Better:**
+
+* Solid understanding of financial metrics, consumer credit regulations (e.g., FCRA, ECOA/Fair Lending).
+* Experience with cloud production platforms such as AWS, GCP, or Azure.
+* Proficiency with modern data engineering and analytics tooling such as Looker, Airflow, and dbt.
+* Experience leveraging non-traditional data sources or LLM/NLP tools applied to underwriting, fraud detection, or document processing.
+
+**Where:**
+
+* This role will be based in the US.
+
+**Compensation:**
+
+A little about our pay philosophy: We take pride in compensating our employees fairly and equitably. We are showcasing a range of your potential base salary based on the roles location. The successful candidate’s starting pay will also be determined based on job-related qualifications, internal compensation, candidate location and budget. This range may be modified in the future.
+
+Salary Range:
+**$216k - $262k**
+
+USD.
+Employees are also eligible for an annual performance-based bonus and equity.
+
+SM
+
+**Earnest believes in enabling our employees to live their best lives. We offer a variety of perks and competitive benefits, including:**
+
+* Health, Dental, &amp; Vision benefits plus savings plans
+* Mac computers + work-from-home stipend to set up your home office
+* Monthly internet and phone reimbursement
+* Employee Stock Purchase Plan
+* Restricted Stock Units (RSUs)
+* 401(k) plan to help you save for retirement plus a company match
+* Robust tuition reimbursement program
+* $1,000 travel perk on each Earnie-versary to anywhere in the world
+* Competitive days of annual PTO
+* Competitive parental leave
+
+**What Makes an Earnie:**
+
+At Earnest, our people bring our cultural principles to life. These principles define how we work, how we win, and what we expect of ourselves and each other:
+
+* ****Every Second Counts****
+  : Speed is our competitive advantage. Our customers need better solutions, and the faster we execute, the greater our chance of success.
+* ****Choose To Do Hard Things****
+  : We win by tackling the hard things that others avoid, fueled by grit and resilience.
+* ****Pursue Excellence****
+  : Great companies, teams, and individuals never settle and are proud of the work that they do. What’s good enough today won’t be good enough tomorrow. Excellence isn’t a destination; it’s a mindset of continuous improvement.
+* ****Lead Together****
+  : Our success comes from how we work together. Leadership is not about titles—it is about action. We take ownership, drive results, and move forward as a team.
+* ****Don’t Take Yourself Too Seriously****
+  : We take our work seriously, not ourselves. The stakes are high, but a sense of humor keeps us grounded, creative, and resilient.
+
+**At Earnest, we are committed to building an environment where our employees feel included, valued, and heard. Our belief is that a strong commitment to diversity, inclusion, equity, and belonging enables us to move forward with our mission. We are dedicated to adding new perspectives to the team and encourage anyone to apply if your experience is close to what we are looking for.**
+
+*Earnest provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, color, religion, sex, national origin, age, sexual orientation, gender identity, veteran status, disability or genetics. Qualified applicants with criminal histories will be considered for the position in a manner consistent with the Fair Chance Ordinance.*</description>
+        <pubDate>2026-12-24</pubDate>
     </item>
     
 </channel>
