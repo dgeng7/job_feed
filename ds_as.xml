@@ -176,75 +176,103 @@ IDMe maintains a work environment free from discrimination, where employees are 
     </item>
     
     <item>
-        <title>Principal Data &amp; Applied Scientist – Ontologies, Knowledge Graphs &amp; AI Research - SAP</title>
-        <link>https://www.linkedin.com/jobs/view/4482559704</link>
-        <description>**Job Description**
-**Teach AI how business actually works**
-AI agents are starting to take on real business work: releasing blocked invoices, re-planning supply, preparing the financial close. To do it safely, they need more than access to data. They need to know what an order, a supplier and a cost center are, how they connect, which rules and authorizations apply, and what happened the last time someone made a similar decision. When executing mission-critical business processes, an answer or action that is right 90% of the time is not good enough.
+        <title>Staff Data Scientist - Martech Platform (ML/Algos) - Airbnb</title>
+        <link>https://www.linkedin.com/jobs/view/4493206355</link>
+        <description>Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way.
   
   
-SAP systems hold the context for many of the world's largest companies. SAP's knowledge graph for SAP S/4HANA alone is based on 452,000 tables, 80,000 CDS views (semantic data models) and 7.3 million fields. Yet much of the meaning, especially in each company's own extensions, configuration and decision history, is still implicit. A 'customer' in sales, a 'business partner' in finance and an 'account' in CRM can be the same company described three ways, and an agent deciding whether to raise a credit limit has to know that. This is not a data-cleaning problem, it is a knowledge-representation problem. Today that context, the semantic layer agents rely on, is mostly modeled by hand, one company at a time. We think it can be learned, so AI agents can act on business data, not just read it. SAP's Autonomous Enterprise depends on that, and it is what makes the agents people work with in Joule Work, SAP's AI workspace, accurate enough to trust.
+**The Community You Will Join**
+Marketing Data Science Measurement empowers Airbnb to optimize marketing ROI through data-informed decision-making. We lead the way in defining and advancing best practices for measuring and optimizing marketing impact. We collaborate with Marketing, Finance, Engineering, and Product to provide actionable recommendations and tools based on effective, timely, and granular measurements.
   
   
-As Principal Data Scientist, you will define and lead our research toward that goal and work with product teams to ship the results. This is a research and modeling role, not product analytics.
+**The Difference You Will Make**
+As a Data Scientist working on algorithms on the Marketing Data Science team, you will develop the models and measurement behind Airbnb’s AI-driven marketing system where AI agents run campaigns within guardrails set by marketers. These systems shape how Airbnb acquires, retains, and re-engages its guest and host community across owned and paid channels. Your models will inform targeting, creative and spend across channels, audiences, and time.
   
   
-**What You Will Work On**
-
-* A research agenda with a point of view. Pick the two or three bets where SAP can lead in AI on business data, agree up front how we will know each one is working, and stop the ones that aren't. Closely collaborate with top universities and institutes such as Stanford HAI.
-* What comes next. Track emerging research, such as relational and graph foundation models, neuro-symbolic agents and context graphs, test it on SAP data before the market settles, and make the case for the next bet.
-* Business semantics that can be learned. New methods to learn, align and evolve ontologies and knowledge graphs of business objects, rules and actions from SAP metadata, master data, documents and process data, combining LLM-assisted ontology learning, schema matching and entity resolution with targeted expert review.
-* Agents grounded in business semantics. Graph-grounded retrieval; semantic parsing into SQL, SPARQL and OData calls, including finding the right API, across very large schemas; and governed actions: checks that an agent's plan respects business rules and the user's authorizations before it runs.
-* Models that combine structure and statistics. Graph learning and relational foundation models (such as SAP-RPT-1.6), using knowledge-graph structure to predict, explain and simulate business outcomes.
-* The yardstick. Benchmarks and simulation environments for agents on ERP data, where today's public benchmarks fall short, so SAP knows when AI is accurate and reliable enough to act on.
-* Results that land. Work directly with data teams and domain experts in co-innovation projects, turning messy enterprise data problems into tractable ontology problems, and work with the teams behind SAP Knowledge Graph, SAP Business Data Cloud and Joule, SAP's AI assistant, to ship what works.
-* A stronger research community. Publish at top venues, release code and benchmarks where we can, co-lead university collaborations, and mentor scientists and PhD interns.
-
-**In Your First Year, Success Could Look Like**
-
-* Two or three research directions you defined, agreed with leadership, at least one with a product partner and one longer-horizon
-* A result running in an SAP product or pilot
-* Papers submitted, and a benchmark or open-source release others use
-* Scientists doing better work because of you
-
-**Qualifications**
-**What you'll bring**
-**Required**
-
-* Typically 8+ years in applied research, data science or machine learning, or a PhD and 5+ years, including research you led that changed a product or platform. An MS or PhD in computer science, machine learning, statistics, mathematics or a related field, or equivalent practical experience.
-* Deep expertise in one of these areas and hands-on experience in another, with at least one of the two in knowledge graphs, ontologies or semantic data integration:
-
-+ Knowledge graphs, ontologies and semantic data integration: RDF, OWL, SHACL, SPARQL or property graphs; ontology and schema matching; entity resolution; semantic layers; you have made the hard modeling calls yourself (entity boundaries, inheritance, relationship semantics), not just queried existing graphs
-+ Machine learning on relational, graph or tabular data: GNNs, relational deep learning, relational or tabular foundation models
-+ LLM systems over structured data: retrieval, tool and API discovery, text-to-SQL and schema linking, tool-using agents, fine-tuning or post-training
-+ Evaluation and benchmark design for AI systems
-
-* Strong foundations in machine learning and statistics; fluent in Python and SQL, with PyTorch or JAX; at ease with schemas spanning thousands of related tables.
-* Strong problem solving skills, shown by concrete examples: you have turned an ambiguous business question into a crisp, testable research problem, started with the simplest approach that could work, and stopped or redirected work, including your own, when the evidence said so.
-* Strong communication skills, shown by concrete examples: you can explain a trade-off to an executive concisely and clearly. A paper, design doc or memo of yours led a team outside your own to adopt, fund or drop something. You are able to work through a design with skeptical engineers.
-
-**Preferred**
-
-* Publications at venues such as NeurIPS, ICML, ICLR, KDD, ACL/EMNLP, SIGMOD/VLDB, ISWC, WWW, or widely used open-source software, datasets or semantic standards work.
-* LLM-assisted ontology learning, neuro-symbolic methods, agent memory, context graphs and decision traces, or reinforcement learning for tool-using agents.
-* Process mining (including object-centric event data), causal inference, forecasting, or privacy-preserving and synthetic data.
-* Familiarity with how enterprises run (finance, supply chain, procurement, HR), and experience mentoring scientists or leading university collaborations.
-* SAP experience is a plus, not a requirement.
-
-In addition to the skills and experience specific to this role, all positions at SAP require candidates who are comfortable using AI tools, including agentic AI, in their day-to-day work, from crafting effective inputs and automating routine tasks to evaluating AI-generated outputs for quality and driving adoption of AI practices within their teams.
+We are seeking a senior technical leader in ML-driven marketing systems to serve as the data science technical lead across these efforts. You will guide the measurement and optimization approaches for these systems, help develop the models that power them, set the scientific bar, and raise the capability of the team and our partners.
   
   
-If you recognize yourself here but do not match every line, apply.
+
+* Define with Marketing the objectives these systems optimize and the guardrails they operate within, so automated decisions on bids, budgets, audiences, content, and timing target incremental value rather than proxy metrics.
+* Lead the measurement strategy for these programs, combining channel, program, and campaign experiment results into a meta-analytic view of incremental impact.
+* Define how predictive models and causal measurement work together so budget decisions rest on both.
+* Drive large, ambiguous, cross-functional initiatives from problem framing through production.
+* Mentor and set technical standards for data scientists across the team.
+
+**A Typical Day**
+
+* Identify and prioritize the highest-value modeling and optimization opportunities across marketing, translating ambiguous business problems into multi-quarter scientific roadmaps.
+* Partner with Marketing, Finance, Engineering, and Product to align on metrics, methodology, and investment decisions.
+* Architect and review models and pipelines for batch and real-time decisions at scale, such as bidding and message selection; stay hands-on where it matters.
+* Define how automated decisions are evaluated before and after launch and the evidence a channel needs to move from marketer-approved proposals to autonomous operation.
+* Influence senior leadership with clear recommendations that include uncertainty and trade-offs.
+* Mentor DS teammates through design reviews, code reviews, and project scoping.
+* Use AI and agentic coding to improve the team’s workflows and velocity.
+
+**Your Expertise**
+
+* 6+ years of relevant industry experience and a PhD in a quantitative field.
+* Track record of building and deploying machine learning models to optimize advertising outcomes that drive automated decisions at scale.
+* Experience designing experiments or incrementality measurement (e.g., holdouts, geo tests) for ML-driven decision systems.
+* Deep expertise in the ML lifecycle and algorithms: gradient boosted trees, probabilistic and Bayesian approaches, deep learning, optimization.
+* Strong fluency in Python and SQL; experience with modern ML and data infrastructure.
+* Fluency in marketing economics (CAC, LTV/CAC, payback, ROAS) and how models connect to budget allocation.
+* Demonstrated technical leadership: setting direction across teams, mentoring senior and junior DS, and influencing leadership.
+* Clear communication with audiences from engineers to executives.
+
+**Preferred Expertise**
+
+* Causal ML, uplift modeling, and integrating predictive models with experimentation and incrementality measurement.
+* Contextual bandits, reinforcement learning, or other sequential decision methods for bidding, budget pacing, or next-best-action.
+* Hands-on experience with paid media platforms (e.g., Amazon, Google Ads, Meta), including value-based bidding and conversion signals, or with lifecycle channels (email, push).
+* Marketplace, travel, subscription, or e-commerce domain experience.
+* LLM and agentic AI applications in marketing or measurement, including evaluation of agent outputs.
+* Publications, patents, or external presentations that show thought leadership in quantitative marketing and related fields.
+
+**Your Location:**
+Due to the nature of this position, the successful applicant will need to be based in San Francisco, California to be able to conduct their work. Currently, employees can not be located in: Alaska, Indiana, Nebraska, North Dakota, Ohio, South Dakota, Wisconsin, Alabama, Mississippi, Oklahoma, Delaware And Rhode Island. This list is continuously being updated, please check back with us if the state you live in is on the exclusion list. If your position is employed by another Airbnb entity, your recruiter will inform you what states you are eligible to work from.
   
   
-**Where you belong**
-We are SAP Research &amp; Innovation North America, a team of scientists and engineers at SAP Labs in Palo Alto, minutes from Stanford. We look a few years ahead and scout emerging technologies, take the early, riskier bets that product teams can’t always take, and prove or drop them fast. SAP's product teams build and run SAP Knowledge Graph, we look beyond and find and prove methods that demonstrate improvement or paradigm shifts. Our job is to spot the opportunities that will matter most to SAP and our customers, and to get there early. We prototype with dedicated GPU compute on realistic business data and, in co-innovation projects, on real data for training and evaluating models. We publish research, work with startups, universities and institutes including Stanford HAI and UC Irvine, and hand what works to SAP's product teams. We move like a small lab, with the reach of a company whose software runs finance</description>
-        <pubDate>2027-01-01</pubDate>
+**Our Commitment To Inclusion &amp; Belonging**
+Airbnb is committed to working with the broadest talent pool possible. We believe diverse ideas foster innovation and engagement, and allow us to attract creatively-led people, and to develop the best products, services and solutions. All qualified individuals are encouraged to apply.
+  
+  
+We strive to also provide a disability inclusive application and interview process. If you are a candidate with a disability and require reasonable accommodation in order to submit an application, please contact us at: reasonableaccommodations@airbnb.com. Please include your full name, the role you’re applying for and the accommodation necessary to assist you with the recruiting process.
+  
+  
+We ask that you only reach out to us if you are a candidate whose disability prevents you from being able to complete our online application.
+  
+  
+**How We'll Take Care Of You**
+Our job titles may span more than one career level. The benefits and compensation listed below are subject to change and may be modified in the future.
+  
+  
+**Benefits**
+- Live and Work Anywhere flexibility, Employee Travel Credits, Lifestyle Allowance, health coverage, mental health &amp; wellbeing support, family &amp; caregiving benefits, time away offerings, financial wellness support and more
+  
+  
+**Compensation**
+- Actual base pay is dependent upon many factors, such as: training, transferable skills, work experience, business needs and market demands. The base pay range shown below is annualized.
+  
+  
+USA Annual Base Pay Hiring Range
+  
+  
+$200,000—$242,000 USD
+  
+  
+**Reasonable Accommodations:**
+We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.
+  
+  
+**A Note on Recruiting Scams:**
+Scammers sometimes pose as Airbnb recruiters to get money or personal information from candidates. A few things that will always be true for Airbnb’s hiring process: our open roles are posted on Airbnb’s Career’s Page at careers.airbnb.com, and our recruiters correspond only from @airbnb.com or @ext.airbnb.com email addresses. Our recruiters will never ask for your Social Security number, bank account details, passport, or payment app information while you are interviewing. We’ll also never ask you to pay a fee, send money, deposit or cash a check, or purchase work-related equipment (such as a company laptop) during the interview process. We encourage candidates </description>
+        <pubDate>2027-01-02</pubDate>
     </item>
     
     <item>
-        <title>(USA) Principal, Data Scientist - Walmart Connect</title>
-        <link>https://www.linkedin.com/jobs/view/4466244439</link>
+        <title>Principal Data &amp; Applied Scientist – Ontologies, Knowledge Graphs &amp; AI Research - SAP</title>
+        <link>https://www.linkedin.com/jobs/view/4482559704</link>
         <description>None</description>
         <pubDate>2027-01-01</pubDate>
     </item>
@@ -259,210 +287,21 @@ We are SAP Research &amp; Innovation North America, a team of scientists and eng
     <item>
         <title>Principal Data Scientist, Creator - Roblox</title>
         <link>https://www.linkedin.com/jobs/view/4491873496</link>
-        <description>Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.
-  
-  
-At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.
-  
-  
-A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.
-  
-  
-**WHY DATA SCIENCE &amp; ANALYTICS?**
-The Data Science &amp; Analytics organization's mission is to increase our speed, frequency, and acumen of making decisions at scale by instilling a data-influenced approach to building products. We cover a wide area of the data spectrum including analytical data engineering, product analytics, experimentation, causal inference, statistical modeling, and machine learning. Aligned and partnering with product verticals, we use this extensive toolbelt to discover new opportunities and unmet use cases, influence and shape the product roadmap and prioritization, build data products, and measure impact on our community of players and creators.
-  
-  
-**WHY CREATOR?**
-At Roblox, the Creator team is responsible for the systems that determine how creators generate and distribute games, license and share their IP, protect against clones, and thrive on the platform. As we move into a new era of AI tooling, game creation becomes much more accessible to a broad audience. We need to develop new tools and products to harness these new capabilities, and put new thought into protection against clones. As a Principal Data Scientist, you will be the primary strategic data partner across some of the most business-critical areas in the Creator space.
-  
-  
-This is a high-ownership, high-autonomy role. You will work across economy, measurement, data infrastructure, and AI-enabled analytics — owning end-to-end problem framing, model development, and executive-facing recommendations in areas that directly shape platform integrity and creator success.
-  
-  
-**You Will**
-
-* Drive Build Analytics: Develop and refine the suite of metrics used to track product success for Build — our new platform for generating games directly from user prompts. Define success metrics, guardrail metrics, and directly inform the product direction, from model spec decisions, to UI improvements, to pricing structure.
-* Own Clone Detection: Serve as the primary DS owner for clone detection modeling and consequencing — developing systems that distinguish between derivatives and full-on clones, and informing policies for how to intervene when clones are discovered. Innovate on which signals to use to identify clones in production.
-* Own IP Licensing Measurement: establish framework for tracking adoption and impact of IP licensing. Help define the strategy for broader IP sharing, through avatars and licensed assets.
-* Drive Creator Data Foundations: Serve as DRI for core creator data infrastructure — documenting all key creator tables, designing trustworthy data contracts, and building the semantic layers and analytical frameworks that enable reliable self-serve analysis across the team.
-* Enable Agentic &amp; AI-Powered Analytics: Lead DS AI enablement for the creator org — building skills, evaluation frameworks, and scalable AI-enabled workflows that reduce analyst toil and elevate the team's analytical capacity.
-* Create Zero-to-One Frameworks: Define analytical standards and measurement approaches for new, ambiguous product areas — translating complex technical systems into interpretable, movable metrics for product and engineering leadership.
-
-**You Have**
-
-* Seniority &amp; Breadth: Principal DS experience, with a track record of owning complex, cross-functional data problems end-to-end — from problem framing and data infrastructure through modeling, experimentation, and executive communication.
-* Communication &amp; Influence: Excellent written and verbal communication skills; able to translate technical findings into clear product and business recommendations for senior executives. Experience interacting directly with VPs and Senior VPs.
-* Comfort with Ambiguity: Experience operating independently in zero-to-one environments — defining the problem, building the data, and owning the answer without a playbook.
-* Technical Leadership: Ideally, someone who can raise the bar for adjacent DS workstreams through mentorship, code review, and cross-functional partnership.
-* ML &amp; Generative AI Chops: Proven ability to build, evaluate, and maintain ML models, especially for game generation and asset similarity modeling. Experience with ecosystem or marketplace settings is a strong plus.
-* Experimentation &amp; Causal Inference: Strong statistical rigor, experimentation design, and causal inference skills — ideally applied in complex, mediated settings where simple A/B tests don't tell the full story.
-* AI for Analytics: Deep understanding of agentic and self-serve analytics use cases, including how to turn DS workflows into scalable, AI-enabled products. Familiarity with evaluation frameworks for AI outputs.
-* Data Foundation Expertise: Ability to contribute to the data foundation layer for AI — including table documentation, semantic layer design, data contracts, and trustworthy infrastructure for AI-enabled analysis.
-* Technical Depth: Expert-level SQL and Python, with enough engineering fluency to work effectively across data pipelines, model outputs, and production-facing systems.
-* Academic Background: BS, MSc, or PhD in Computer Science, Statistics, Applied Math, or a related quantitative field.
-
-For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on
-**this page**
-.
-  
-  
-Annual Salary Range
-  
-  
-$329,280—$381,150 USD
-  
-  
-Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted).
-  
-  
-Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process.
-  
-  
-For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time.</description>
+        <description>None</description>
         <pubDate>2026-12-31</pubDate>
     </item>
     
     <item>
         <title>Principal Applied Scientist, Amazon Devices - Amazon</title>
         <link>https://www.linkedin.com/jobs/view/4498826827</link>
-        <description>**Description**
-At Amazon, our devices (Echo, Kindle, Fire TV, Ring, Blink and more) reach millions of customers worldwide. Getting every new and existing device to the right place at the right time starts with knowing how much customers will buy. The Devices Demand Planning team is seeking a Principal Applied Scientist to design, evangelize and implement state-of-the-art forecasting solutions for never-before-solved problems: forecasting demand across a product's full lifecycle, from before launch through maturity. This role will be a key scientific leader on a team supporting supply, inventory, planning and pricing decisions.
-  
-  
-**About The Hiring Group**
-Devices Demand Planning, Decision Science builds the science behind how Amazon plans its devices business. We forecast demand for every device, in every country and channel, and turn those forecasts into decisions on what to build, where to place it, and how to price and promote it. Our work spans new product launches, portfolio planning, promotions and peak shopping events. We combine forecasting, machine learning and economics to help customers find the devices they want, when they want them.
-  
-  
-Job responsibilities
-  
-  
-The Principal Applied Scientist will work closely with other scientists, engineers and economists to research new algorithms, design rigorous backtests and find new ways to improve forecast accuracy and stability. The Scientist will partner with technology, product and planning leaders to replace a collection of specialized models with a unified, scalable forecasting approach. An Applied Scientist at Amazon applies scientific principles to support significant invention, develops software code and is deeply involved in bringing their algorithms to production. They also work on cross-disciplinary efforts with other scientists within Amazon.
-  
-  
-**The Key Strategic Objectives For This Role Include**
-
-* Building forecasting models that cover a product's full lifecycle, from new, unlaunched products through mature ones, in a single consistent approach.
-* Understanding how demand shifts across related products as new products launch, existing ones retire, and prices change.
-* Continuously incorporating new sales data so forecasts adapt quickly as the market responds.
-* Setting the science vision and technical direction across multiple teams, and mentoring senior scientists.
-* Helping to build production systems that combine multiple models and planning inputs into reliable forecasts at scale.
-* Using Amazon systems and tools to work effectively with large, global datasets.
-
-**Basic Qualifications**
-
-* PhD in Computer Science, Machine Learning, Statistics or related field.
-* 10+ years of research experience after PhD in forecasting, machine learning, econometrics or statistics, leading organization-wide science strategy.
-* Hands-on expertise building and deploying large-scale forecasting or deep learning systems in production using Python, PyTorch, SQL, Spark, or other similar distributed frameworks.
-* Strong track record of high-impact publications, invited talks, or external leadership.
-* Proven ability to influence senior leaders and align multiple teams on a long-term science vision.
-
-**Preferred Qualifications**
-
-* 15+ years of relevant experience in forecasting, machine learning, statistics, or econometrics.
-* Deep expertise in time series forecasting, including deep learning, foundation models and probabilistic forecasting.
-* Experience modeling demand across product portfolios, including new product introduction, substitution and price response.
-* Track record of delivering large-scale science systems to production and setting technical direction across multiple teams.
-* Expertise in designing rigorous backtests and evaluating models on both experimental and observational data.
-* Skilled with Python, PyTorch, Spark, SQL, or other programming languages and distributed computing frameworks.
-* Ability to deal with ambiguity, juggle competing priorities, and mentor and develop senior scientists.
-
-Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
-  
-  
-Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
-  
-  
-Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
-  
-  
-The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
-  
-  
-USA, CA, Sunnyvale - 228,700.00 - 309,400.00 USD annually
-  
-  
-USA, VA, Arlington - 198,900.00 - 269,000.00 USD annually
-  
-  
-USA, WA, Seattle - 198,900.00 - 269,000.00 USD annually
-  
-  
-  
-**Company**
-- Amazon.com Services LLC
-  
-  
-Job ID: A10621244</description>
+        <description>None</description>
         <pubDate>2026-12-31</pubDate>
     </item>
     
     <item>
         <title>Principal Applied Scientist, Prime Video Personalization &amp; Discovery - Amazon</title>
         <link>https://www.linkedin.com/jobs/view/4455900717</link>
-        <description>**Description**
-Are you interested in shaping the future of entertainment through cutting-edge AI? Prime Video’s technology teams are redefining the digital video experience at scale.
-  
-  
-As a Principal Applied Scientist at Prime Video, you will be a technical and strategic leader responsible for inventing, developing, and deploying groundbreaking AI solutions that power personalized, relevant, and delightful experiences for millions of global customers. You will help shape the vision and direction of key ML systems that support Prime Video’s mission to deliver AI-powered customer experiences.
-  
-  
-This role demands a unique blend of deep technical expertise in machine learning and recommendation systems, industry leadership, and strong collaboration skills. You will guide the development of high-impact systems end-to-end - leading innovation from foundational research through production deployment - while mentoring scientists and influencing product and engineering roadmaps.
-  
-  
-We are looking for a thought leader who brings a strong track record of delivering ML innovations at scale, along with the curiosity and drive to push boundaries. This is a rare opportunity to drive meaningful impact at one of the largest streaming services in the world.
-  
-  
-Key job responsibilities
-  
-  
-
-* Invent, prototype, and productionize large-scale AI solutions across Prime Video’s personalization and discovery ecosystem using deep learning, generative AI, reinforcement learning, and optimization techniques;
-* Provide technical leadership and influence product vision by collaborating closely with engineers, product managers, and senior stakeholders;
-* Design and lead high-impact A/B tests and data analyses to validate hypotheses and guide product direction;
-* Drive technical bar-raising across science and engineering teams through mentorship, design reviews, and collaboration;
-* Stay ahead of industry trends and emerging research; leverage them to evolve long-term strategy and architecture;
-* Publish impactful research internally and externally (e.g. top-tier conferences and journals).
-
-**About The Team**
-Prime Video Personalization and Discovery (PVPD) is dedicated to creating a highly personalized content discovery experience that not only delights our customers but also drives both short-and long-term business goals. Our scope includes personalized recommendations, search, marketing, and the advanced machine learning technology and infrastructure that underpins these experiences. Our mission is to automate and enhance customer engagement through personalization, using ML and Generative AI.
-  
-  
-**Basic Qualifications**
-
-* PhD (or Master’s with 10+ years of applied experience) in machine learning, computer science, statistics, or a related field
-* 8+ years experience designing, building, and deploying ML models for real-world business applications at scale
-* Proven leadership in driving cross-functional ML/AI initiatives from ideation through production
-* in Python, Java, or C++, and experience with ML frameworks (e.g., TensorFlow, PyTorch)
-* Deep expertise in recommendation systems, search relevance, or large-scale personalization systems
-
-**Preferred Qualifications**
-
-* Strong publication record in top-tier conferences (e.g. NeurIPS, ICML, KDD, RecSys, SIGIR)
-* Experience with large-scale distributed systems (e.g. Hadoop, Spark)
-* Demonstrated ability to influence technical roadmaps and mentor other scientists and engineers
-* Experience defining and delivering strategic AI vision for consumer-facing products
-
-Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
-  
-  
-Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
-  
-  
-Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
-  
-  
-The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
-  
-  
-USA, CA, Sunnyvale - 228,700.00 - 309,400.00 USD annually
-  
-  
-  
-**Company**
-- Amazon.com Services LLC
-  
-  
-Job ID: A10389713</description>
+        <description>None</description>
         <pubDate>2026-12-31</pubDate>
     </item>
     
@@ -476,7 +315,89 @@ Job ID: A10389713</description>
     <item>
         <title>Sr. Applied Scientist, Prime Video - Personalization and Discovery Science, Prime Video - Personalization and Discovery Science - Prime Video &amp; Amazon MGM Studios</title>
         <link>https://www.linkedin.com/jobs/view/4461528118</link>
-        <description>None</description>
+        <description>**Description**
+Prime Video is a first-stop entertainment destination offering customers a vast collection of premium programming in one app available across thousands of devices. Prime members can customize their viewing experience and find their favorite movies, series, documentaries, and live sports – including Amazon MGM Studios-produced series and movies; licensed fan favorites; and programming from Prime Video add-on subscriptions such as Apple TV+, Max, Crunchyroll and MGM+. All customers, regardless of whether they have a Prime membership or not, can rent or buy titles via the Prime Video Store, and can enjoy even more content for free with ads.
+  
+  
+Are you interested in shaping the future of entertainment? Prime Video's technology teams are creating best-in-class digital video experience.
+  
+  
+As a Prime Video technologist, you’ll have end-to-end ownership of the product, user experience, design, and technology required to deliver state-of-the-art experiences for our customers. You’ll get to work on projects that are fast-paced, challenging, and varied. You’ll also be able to experiment with new possibilities, take risks, and collaborate with remarkable people.
+  
+  
+We’ll look for you to bring your diverse perspectives, ideas, and skill-sets to make Prime Video even better for our customers. With global opportunities for talented technologists, you can decide where a career Prime Video Tech takes you!
+  
+  
+We are looking for a self-motivated, passionate and resourceful Applied Scientist to bring diverse perspectives, ideas, and skill-sets to make Prime Video even better for our customers. You will spend your time as a hands-on machine learning practitioner and a research leader. You will play a key role on the team, building and guiding machine learning models from the ground up. At the end of the day, you will have the reward of seeing your contributions benefit millions of Amazon.com customers worldwide.
+  
+  
+Key job responsibilities
+  
+  
+Develop foundation models for content understanding using state-of-the-art deep learning and multimodal learning techniques to analyze video, audio, and text.
+  
+  
+Build time sequence foundation models to understand and predict customer behavior patterns and viewing trajectories.
+  
+  
+Work closely with engineers and product managers to design, implement and launch solutions end-to-end across various Prime Video experiences.
+  
+  
+Design and conduct offline and online (A/B) experiments to evaluate proposed solutions based on in-depth data analyses.
+  
+  
+Effectively communicate technical and non-technical ideas with teammates and stakeholders.
+  
+  
+Stay up-to-date with advancements and the latest modeling techniques in foundation models, multimodal learning, and time series analysis.
+  
+  
+Publish your research findings in top conferences and journals.
+  
+  
+**About The Team**
+Prime Video Recommendation Science team owns science solution to power recommendation and personalization experience on various Prime Video surfaces and devices. We work closely with the engineering teams to launch our solutions in production.
+  
+  
+**Basic Qualifications**
+
+* 3+ years of building machine learning models for business application experience
+* PhD, or Master's degree and 6+ years of applied research experience
+* Experience programming in Java, C++, Python or related language
+* Experience with neural deep learning methods and machine learning
+
+**Preferred Qualifications**
+
+* Experience with modeling tools such as R, scikit-learn, Spark MLLib, MxNet, Tensorflow, numpy, scipy etc.
+* Experience with large scale distributed systems such as Hadoop, Spark etc.
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+  
+  
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+  
+  
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+  
+  
+The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
+  
+  
+USA, CA, Sunnyvale - 192,200.00 - 260,000.00 USD annually
+  
+  
+USA, NY, New York - 183,800.00 - 248,700.00 USD annually
+  
+  
+USA, WA, SEATTLE - 167,100.00 - 226,100.00 USD annually
+  
+  
+  
+**Company**
+- Amazon.com Services LLC
+  
+  
+Job ID: A10522800</description>
         <pubDate>2026-12-31</pubDate>
     </item>
     
@@ -530,77 +451,42 @@ $230,000—$284,000 USD</description>
     </item>
     
     <item>
-        <title>Staff Product Data Scientist, Expansion - Waymo</title>
-        <link>https://www.linkedin.com/jobs/view/4499630331</link>
-        <description>None</description>
-        <pubDate>2026-12-31</pubDate>
-    </item>
-    
-    <item>
         <title>Principal Applied Scientist, CX Science - Amazon Web Services (AWS)</title>
         <link>https://www.linkedin.com/jobs/view/4500807888</link>
-        <description>None</description>
-        <pubDate>2026-12-31</pubDate>
-    </item>
-    
-    <item>
-        <title>Senior Data and Applied Scientist - SAP</title>
-        <link>https://www.linkedin.com/jobs/view/4498335126</link>
-        <description>None</description>
-        <pubDate>2026-12-31</pubDate>
-    </item>
-    
-    <item>
-        <title>Senior Applied Scientist, AWS Healthcare AI - Amazon Web Services (AWS)</title>
-        <link>https://www.linkedin.com/jobs/view/4469204643</link>
         <description>**Description**
-AWS Applied AI Solutions (AAIS) is building toward a future where every business innovates with Amazon AI teammates. To get there, we build AI solutions that improve human capabilities and transform entire business functions. We create end-to-end products that surprise and delight out-of-the-box, making complex things easy and hard things possible, with no cloud experience required. We start with customers who embrace the future and build bridges to meet the rest where they are. We pursue ambitious opportunities with conviction, and we are looking for builders who share that mindset.
+We are looking for passionate, talented, and inventive Principal Applied Scientist with a strong machine learning background to help build industry-leading Conversational AI Systems. Our mission is to provide a delightful experience to Amazon’s customers by pushing the envelope in Natural Language Understanding (NLU), Dialog Systems including Generative AI with Large Language Models (LLMs) and Applied Machine Learning (ML).
   
   
-At AWS Healthcare AI we're revolutionizing healthcare delivery through AI solutions that serve millions globally. As a pioneer in healthcare technology we're building next-generation services that combine Amazon's world-class AI infrastructure with deep healthcare expertise. Our mission is to accelerate our healthcare businesses by delivering intuitive and differentiated technology solutions that solve enduring business challenges. The AWS Healthcare AI organization includes services such as HealthScribe Comprehend Medical HealthLake and more.
+As part of our team, you will work alongside internationally recognized experts to develop novel algorithms and modeling techniques to advance the state-of-the-art in human language technology. Your work will directly impact millions of our customers in the form of products and services that make use language technology. You will gain hands on experience with Amazon’s heterogeneous text, structured data sources, and large-scale computing resources to accelerate advances in language understanding.
   
   
-Key job responsibilities
+We are hiring in all areas of human language technology: NLU, Dialog Management, Conversational AI, LLMs and Generative AI.
   
   
-
-* To be successful in this mission we are seeking an experienced Applied Scientist to lead pioneering research and development of new highly confidential AI applications that re-imagine experiences for end-customers (e.g.
-* consumers patients) frontline workers (e.g.
-* customer service agents clinicians) and back-office staff (e.g.
-* claims processing medical coding). As a leading subject matter expert in NLU deep learning knowledge representation foundation models and reinforcement learning you will guide a team of scientists to invent novel generative AI-powered experiences. This role involves defining research directions developing new ML techniques conducting rigorous experiments and ensuring research translates to impactful products. You will be a hands-on technical innovator who is passionate about building scalable scientific solutions. You will set the standard for excellence invent scalable scientifically sound solutions across teams define evaluation methods and lead complex reviews. This role wields significant influence across AWS Amazon and the global research community.
-
-**About The Team**
-Amazon values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn't followed a traditional path, or includes alternative experiences, don't let it stop you from applying.
+A day in the life
   
   
-Amazon Web Services (AWS) is the world's most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that's why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.
+The team uses generative AI and foundation models to reimagine the experience of all customers on AWS. We explore new technologies and find creative solutions. Curiosity and an explorative mindset can find a place here to impact the life of engineers around the world.
   
   
-We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why flexible work hours and arrangements are part of our culture. When we feel supported in the workplace and at home, there's nothing we can't achieve in the cloud.
-  
-  
-Here at AWS, it's in our nature to learn and be curious. Our employee-led affinity groups foster a culture of inclusion that empower us to be proud of our differences. Ongoing events and learning experiences, including our Conversations on Race and Ethnicity and AmazeCon conferences, inspire us to never stop embracing our uniqueness.
-  
-  
-We're continuously raising our performance bar as we strive to become Earth's Best Employer. That's why you'll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional.
+If you are excited about this space and want to enlighten your peers with new capabilities, this is the team for you.
   
   
 **Basic Qualifications**
 
-* PhD, or Master's degree and 6+ years of applied research experience
-* 3+ years of building machine learning models for business application experience
+* 5+ years of hands-on work in predictive modeling and analysis experience
+* PhD in Electrical Engineering, Computer Science, Mathematics, or a related technical field
+* Experience working in predictive modeling and analysis
+* Experience distilling informal customer requirements into problem definitions, dealing with ambiguity and competing objectives
 * Experience programming in Java, C++, Python or related language
-* Experience with neural deep learning methods and machine learning
-* 8+ years of building large-scale machine learning and AI solutions at Internet scale experience
+* Experience with leading experienced scientists as well as having a record of developing junior members from academia or industry to a career track in a business environment
 
 **Preferred Qualifications**
 
-* Experience with modeling tools such as R, scikit-learn, Spark MLLib, MxNet, Tensorflow, numpy, scipy etc.
-* Experience in building speech recognition, machine translation and natural language processing systems (e.g., commercial speech products or government speech projects)
-* Experience with large scale machine learning systems such as profiling and debugging and understanding of system performance and scalability
-* Master's degree, or a PhD or equivalent research experience and experience in patents or publications at top-tier peer-reviewed conferences or journals
-* Strong publication record in top-tier journals and conferences.
-* Strong publication record in top-tier journals and conferences.
+* 10+ years of relevant work in industry or academia experience
+* Knowledge of problem solving, algorithm design and complexity analysis
+* Experience creating novel algorithms and advancing the state of the art
+* Have peer-reviewed scientific contributions in premier journals and conferences
 
 Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
   
@@ -614,10 +500,7 @@ Our inclusive culture empowers Amazonians to deliver the best results for our cu
 The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits.
   
   
-USA, CA, Sunnyvale - 192,200.00 - 260,000.00 USD annually
-  
-  
-USA, WA, Seattle - 167,100.00 - 226,100.00 USD annually
+USA, CA, Santa Clara - 228,700.00 - 309,400.00 USD annually
   
   
   
@@ -625,125 +508,68 @@ USA, WA, Seattle - 167,100.00 - 226,100.00 USD annually
 - Amazon.com Services LLC
   
   
-Job ID: A10553626</description>
-        <pubDate>2026-12-31</pubDate>
-    </item>
-    
-    <item>
-        <title>Senior Data Scientist – Commerce Supply Chain Optimization - Fanatics</title>
-        <link>https://www.linkedin.com/jobs/view/4483650872</link>
-        <description>Fanatics Commerce is the global leader in licensed sports merchandise, operating a vertically integrated platform that designs, manufactures, and delivers officially licensed apparel, jerseys, headwear, and collectibles for major leagues, teams, and events worldwide. With more than 900 e-commerce sites and a global omnichannel presence across digital, in-venue, and retail, Fanatics Commerce reaches fans in over 180 countries and powers official fan experiences for many of the world's most iconic sports properties.
-  
-  
-At Fanatics, we bring our BOLD Leadership Principles to life every day - building championship teams, obsessing over fans, acting with entrepreneurial speed, and delivering with a determined and relentless mindset.
-  
-  
-As we continue to scale our global platform, the Senior Data Scientist, Supply Chain &amp; Inventory Optimization will play a critical role in maximizing supply chain efficiency and inventory financial performance through ML-driven modeling, pricing optimization, and demand forecasting.
-  
-  
-**Role Overview**
-This role sits within a high-impact team responsible for product lifecycle modeling, pricing and promotional optimization, clearance management, demand forecasting, network simulation, and inventory sourcing, allocation, and balancing. The Senior Data Scientist will bring a rigorous, ML-driven mindset across operational modeling, forecasting, pricing, and product strategy — moving fluidly across domains in a collaborative, fast-moving team culture with a strong emphasis on delivering measurable business impact amid frequently shifting requirements. The Senior Data Scientist delivers business and fan impact through BOLD leadership and execution excellence, leveraging data, automation, and AI-enabled insights.
-  
-  
-**How Will You Drive Impact**
-Success is measured by the ability to deliver results through BOLD capabilities and measurable outcomes.
-  
-  
-Team &amp; Leadership Impact (Build Championship Teams)
-  
-  
-
-* Partner cross-functionally with engineering, product, and operations teams to frame complex supply chain and inventory problems and translate analytical models into decisions and tools that get adopted.
-* Communicate modeling tradeoffs and results clearly to both technical and non-technical audiences, building trust and shared understanding across teams.
-* Contribute to a collaborative team culture by sharing methodologies, reviewing peers' work, and supporting the growth of junior data scientists.
-
-Fan &amp; Customer Impact (Obsessed with Fans)
-  
-  
-
-* Build demand forecasting and product performance models that ensure the right products are available to fans at the right time and place.
-* Develop pricing and promotional optimization models that improve the fan value experience while protecting financial performance.
-* Support clearance management strategies that minimize inventory surplus without compromising the fan-facing product assortment.
-* Deliver decision-support tools and stakeholder-facing reporting that translate complex models into actionable insights for operations and product teams.
-
-Innovation &amp; Problem Solving (Limitless Entrepreneurial Spirit)
-  
-  
-
-* Design, test, and deploy time series models for demand forecasting, product lifecycle tracking, and performance analytics using both classical (ARIMA, exponential smoothing) and ML-based approaches (XGBoost, LSTM, DeepAR).
-* Build and refine pricing, clearance, and network optimization models using discrete optimization techniques — including MIP, constraint solvers, and genetic algorithms — alongside simulation and heuristic methods.
-* Apply exploratory data analysis and statistical methods to uncover performance drivers, engineer predictive features, and inform model design decisions.
-* Develop scalable pipelines and automation tools using Python, Spark, and cloud infrastructure to operationalize models at scale.
-
-Ownership &amp; Execution (Determined &amp; Relentless Mindset)
-  
-  
-
-* Own the full model development lifecycle — from problem framing and data engineering through training, evaluation, deployment, and monitoring — across supply chain and inventory initiatives.
-* Develop and maintain predictive models spanning forecasting, classification, regression, clustering, and segmentation in a production or operational environment.
-* Deliver consistently against business objectives in a fast-paced environment with frequently shifting priorities and requirements.
-* Take accountability for the measurable business impact of deployed models, tracking outcomes and iterating based on real-world performance.
-
-AI &amp; DIGITAL CAPABILITY
-  
-  
-We are building a future-ready organization. This role is expected to:
-  
-  
-
-* Apply AI and technology to improve efficiency, quality, and outcomes
-* Use data and digital tools to inform decisions and enhance performance
-* Demonstrate curiosity and adaptability in adopting new technologies and ways of working
-* Contribute to a culture of innovation and continuous improvement
-
-**Required Qualifications**
-CAPABILITIES &amp; EXPERIENCE YOU BRING
-  
-  
-
-* 6+ years of experience building and deploying predictive models — spanning supervised learning (regression, classification), unsupervised learning (clustering, dimensionality reduction), and time series forecasting — in a production or operational environment.
-* Strong proficiency in Python (Pandas, Scikit-learn, NumPy) and SQL, with hands-on experience using Spark or another distributed computing framework for scalable data processing.
-* Deep expertise in time series forecasting using both classical methods (ARIMA, exponential smoothing) and ML-based approaches (XGBoost, LSTM, DeepAR), including rigorous model evaluation practices.
-* Demonstrated experience applying discrete optimization techniques — including mixed-integer programming, constraint solvers, and genetic algorithms — to real-world business problems such as pricing, clearance, or network design.
-* Familiarity with simulation-based modeling and tradeoff analysis for operational or supply chain decision-making.
-* Experience with feature engineering and EDA-driven insight development to inform model design and uncover business performance drivers.
-* Strong communication skills with the ability to clearly explain modeling tradeoffs and results to both technical and non-technical stakeholders.
-
-**Nice To Have**
-
-* Experience with data visualization and BI tools such as Superset or Tableau for stakeholder-facing reporting.
-* Prior experience in retail, e-commerce, or supply chain domains.
-* Experience mentoring or guiding junior data scientists.
-
-**Education**
-Bachelor's or Master's degree in Data Science, Computer Science, Statistics, Operations Research, or a related field.
-  
-  
-**Where You’ll Work And What’s Required**
-
-* Location: Redwood City, CA Office
-* Hybrid work environment flexibility, with Tuesdays, Wednesdays, and Thursdays in office; Mondays and Fridays remote.
-* Ability to travel up to 10% of the time for partner meetings, events, and other related activities.
-
-The salary range represents base pay only and does not include short-term or long-term incentive compensation. When determining base pay as part of a final compensation package, we consider several factors such as location, experience, qualifications, and training. For information about our benefits, please visit https://benefitsatfanatics.com/
-  
-  
-Salary Range
-  
-  
-$170,000—$210,000 USD
-  
-  
-*At Fanatics, we operate with a BOLD mindset - We Build Championship Teams, we’re Obsessed with Fans, we embrace a Limitless Entrepreneurial Spirit, and we approach every challenge with a Determined and Relentless Mindset. If you’re ready to contribute to a dynamic, fast-paced environment that thrives on collaboration and growth, we want you to be part of our team.*
-**About Us**
-*Fanatics is a leading global sports platform redefining how fans connect with the teams, players and moments they love. Our businesses — Fanatics Commerce, Fanatics Collectible</description>
+Job ID: A10531329</description>
         <pubDate>2026-12-31</pubDate>
     </item>
     
     <item>
         <title>Lead Data Scientist - Air</title>
         <link>https://www.linkedin.com/jobs/view/4491436575</link>
-        <description>None</description>
+        <description>**Company Description**
+Air is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for government agencies and industrial suppliers. By revealing true capacity, exposing real constraints, coordinating resources, and executing at the speed of operational demands, the front line gets what it needs to succeed.
+  
+  
+**Job Description**
+We are seeking an exceptional Applied AI modeling leader to technically lead and own major areas of Air’s Applied AI and Data Science, advancing the modeling, algorithms, and scientific foundations that power our products, including the data science behind Enterprise Readiness. This role will develop foundational AI capabilities that become core building blocks of Air’s products and can be leveraged by Forward Deployed Data Science teams across dozens of deployments and clients.
+  
+  
+This leader will set the strategic direction for Core Data Science and Applied AI, identify and prioritize high-impact technical opportunities, and drive the development of reusable modeling capabilities. The role will own the end-to-end Data Science lifecycle, from problem formulation and model development and training through evaluation and validation in real-world, end-to-end use cases. We are seeking a leader who can combine deep technical expertise with strong organizational leadership to build a high-impact core science function and translate advanced Data Science into capabilities that scale across the company.
+  
+  
+In order to do this job well, you should have a broad foundation across AI modeling and Data Science and deep expertise in one or more core areas such as optimization, simulation, forecasting, reinforcement learning, causal inference, or foundation modeling. You should be able to lead large-scale Data Science initiatives end to end, from identifying opportunities and working directly with clients, through partnering with Forward Deployed Data Science teams to understand their needs, to model development, evaluation, and deployment aligned with client outcomes. You should be comfortable leading cross-functional efforts spanning Data Science, platforms, Agentic AI, and data engineering, bringing together diverse technical disciplines to solve complex problems. You will also drive the scientific roadmap for the areas you own, establish technical direction and best practices, and mentor and develop other Data Scientists to build deep expertise and advance the organization’s scientific capabilities.
+  
+  
+This role is a full-time position located out of our office in Arlington, VA / Pittsburgh, PA / San Francisco, CA.
+  
+  
+This role may require up to 10% travel
+  
+  
+Scope of Responsibilities
+  
+  
+
+* Lead Applied AI Science Strategy: Define and drive the technical roadmap for core Applied AI and Data Science capabilities, translating complex client and business challenges into scalable data science and Applied AI across the Air Enterprise readiness.
+* Set Scientific Standards and Drive Innovation: Establish best practices for model architecture, experimentation, evaluation, and deployment; assess emerging research and technologies; and translate scientific advances into robust, cost-effective, production-ready capabilities.
+* Advance Core Modeling Capabilities: Drive the development of state-of-the-art methods across specialized areas such as simulation, optimization, forecasting, predictive modeling, reinforcement learning, and foundation models, applying deep expertise in one or more domains.
+* Own End-to-End Scientific Execution: Lead large-scale Data Science projects from problem formulation and ideation through model development, training, evaluation, and production deployment, ensuring solutions deliver measurable client impact.
+* Build Scalable Decision Intelligence Platforms: Working together with MLOps team, guide the development of reusable modeling capabilities that integrate with data platforms, Agentic AI systems, and client workflows to power complex decision intelligence solutions across diverse defense use cases.
+* Drive Cross-Functional Technical Leadership: Align Data Science, Applied AI, Forward Deployed Data Science, Product, Platform, and Engineering teams on scientific priorities, technical architecture, project execution, and evaluation criteria tied to client and product objectives.
+* Develop Talent and Organizational Excellence: Mentor and develop Data Scientists across experience levels, foster deep expertise in core scientific disciplines, and cultivate a culture of technical excellence, rigorous experimentation, knowledge sharing, and continuous learning.
+
+**Qualifications**
+
+* U.S. Citizenship is required
+
+**Required Skills**
+
+* 7+ years of experience in Data Science or Applied AI, with a proven track record of leading large-scale, company-wide Data Science initiatives from ideation to production and delivering significant impact on products and business outcomes.
+* Broad understanding of Data Science foundations, with deep expertise in one or more core areas such as optimization, simulation, reinforcement learning, forecasting, causal inference, computer vision, natural language processing, decision science, and/or foundation model training.
+* Proven ability to lead complex Data Science projects end to end, define scientific roadmaps, establish technical direction, and drive execution from problem formulation and model development through evaluation and production deployment.
+* Strong understanding of AI system architectures and internals, including agentic systems, with the ability to design and implement customized, scalable, and highly optimized solutions.
+* Experience with AI-assisted software development tools such as Claude Code to accelerate development, improve engineering productivity, and scale the delivery capacity of Data Science and Applied AI teams.
+* Demonstrated ability to lead cross-functional initiatives involving Data Science, AI Research, Data Engineering, Software Engineering, Platform, and Product teams, translating product requirements into technical roadmaps, robust architectures, and production-ready solutions integrated with client data platforms and workflows.
+* Strong technical leadership and communication skills, with the ability to align AI strategy with client and business needs, drive timely delivery, mentor and develop Data Scientists, and promote technical excellence, innovation, and continuous learning across the organization.
+* Demonstrated ability to influence technical strategy across organizational boundaries, build alignment among senior technical and product stakeholders, and establish standards adopted across multiple teams.
+
+**Desired Skills**
+
+* Current possession of a U.S. security clearance, or the ability to obtain one with our sponsorship
+* Experience in or exposure to the nuances of a startup or other entrepreneurial environment
+* Experience developing and deploying advanced AI models for logistics operations, including demand forecasting, supply chain optimization, inventory management, resource allocation, transportation planning, and predictive analytics. Ability to combine machine learning, optimization, simulation, and foundation models to improve end-to-end logistics planning and execution.
+* Experience building and scaling reusable AI modeling and Data Science capabilities and modeling platforms that support multiple products, clients, and deployment environments.
+* Experience designing and evaluating agentic AI systems, including tool use, orchestration, long-horizon execution, retrieval, and integration with specialized models and analytical tools.
+* Familiarity with modern AI research and development practices, including</description>
         <pubDate>2026-12-30</pubDate>
     </item>
     
@@ -757,68 +583,7 @@ $170,000—$210,000 USD
     <item>
         <title>Data Scientist, Ads Marketplace - Unity</title>
         <link>https://www.linkedin.com/jobs/view/4499004657</link>
-        <description>**The opportunity**
-We're growing the Data Science team behind Unity's ads business, transforming large-scale data into actionable insights. The team informs every stage of the ads product lifecycle: from identifying opportunities to evaluating performance and shaping long-term strategy across supply, demand, and customer insights. We do that in partnership with PM, Engineering, Sales, and Finance, and directly with the C-level leaders who set direction for Ads and AI.
-  
-  
-As a Staff or Principal Data Scientist, you'll take ownership of the questions that matter most to Unity's ads business. Working across Vector initiatives, supply-side analytics, and sales insights, you'll turn complex data into recommendations that move revenue and inform C-level decisions. You'll take ownership of high-impact ML products, define how success is measured, and shape how data drives decisions across Ads and AI. As a technical role model, you'll also mentor fellow Data Scientists and raise the bar for analytical and ML rigor, without managing a team.
-  
-  
-**What You’ll Be Doing**
-
-* Own the analysis behind Unity's ads business, across supply, demand, and advertiser outcomes, staying hands-on in the data on the highest-impact work
-* Set the quality bar for analytical and ML work, and serve as a mentor and subject matter expert on complex questions
-* Present analysis and recommendations directly to C-level and executive leaders, and shape the decisions that follow
-* Collaborate closely with PM, Engineering, Sales, and other cross-functional leaders to inform strategy and support decisions
-* Transform large-scale datasets into actionable insights, using quantitative analysis, experimentation, and data mining to support product and business success
-* Define success metrics, track performance, and measure the impact of ML and product initiatives
-* Guide product decisions by uncovering trends, identifying opportunities, and providing data-driven recommendations that influence product roadmaps
-
-**What We’re Looking For**
-
-* 8+ years of experience in data science, including significant time in AdTech or a two-sided marketplace
-* Track record of owning complex, end-to-end analytical workstreams and mentoring other Data Scientists, with the ability to influence direction without formal authority
-* Deep experience in AdTech, analyzing an advertising business or a two-sided marketplace, with the ability to reason about how supply, demand, and advertiser behavior interact in an ads ecosystem
-* Experience presenting analysis and recommendations directly to C-level and executive leaders, and influencing decisions at that level
-* Strong statistical analysis and experimentation practice in Python, R, or equivalent, applied to large-scale data and user behavior
-* Advanced degree in Computer Science, Machine Learning, Statistics, Mathematics, or a related field, or equivalent practical experience
-
-**You might also have**
-
-* Modeling experience in production environments, including developing, deploying, or analyzing ML products and models
-* Solid grasp of the full ads delivery process (e.g., auction mechanics, bidding, pacing, ranking)
-* Hands-on work with agentic or LLM-based analytics tooling
-
-**Additional Information**
-Annual Gross Pay: USD $ $168,900 – $278,700
-  
-  
-*This range reflects the anticipated base salary for this position. Beyond base salary, this role may be eligible for equity awards and participation in our company incentive plans (such as annual discretionary bonuses or sales commissions). The final offer amount will depend on several factors, including geographic location and the candidate’s relevant experience, professional background, and skill set.*
-**Benefits**
-At Unity, we want our team members to thrive. We offer a wide range of benefits designed to support well-being and work-life balance.
-  
-  
-Please note: Benefits eligibility, specific offerings, and coverage vary based on the country and employment status.
-  
-  
-While specific benefits vary, here are some of the ways we strive to take care of our eligible team members globally: Comprehensive health, life, and disability insurance | Commute subsidy | Employee stock ownership | Competitive retirement/pension plans | Generous vacation and personal days | Support for new parents through leave and family-care programs | Office food snacks | Mental Health and Wellbeing programs and support | Employee Resource Groups | Global Employee Assistance Program | Training and development programs | Volunteering and donation matching program
-  
-  
-**Life at Unity**
-Unity [NYSE: U] is the world’s leading game engine, powering play for more than 3 billion consumers each month. The top mobile games in the world, the most played PC indie titles, the most innovative console games, and virtually all of the top XR and Web Games are developed, deployed, and grown in Unity. Unity also enables teams across industries like automotive, manufacturing, and healthcare to design, simulate, and collaborate in 3D — closing the gap between ideas and reality. For more information, please visit www.unity.com.
-  
-  
-*Unity is a proud equal opportunity employer. We are committed to fostering an inclusive, innovative environment and celebrate our employees across age, race, color, ancestry, national origin, religion, disability, sex, gender identity or expression, sexual orientation, or any other protected status in accordance with applicable law. Our differences are strengths that enable us to support the growing and evolving needs of our customers, partners, and collaborators. If you have a disability that means there are preparations or accommodations we can make to help ensure you have a comfortable and positive interview experience, please fill out*
-*this form*
-*to let us know.*
-*Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.*
-*This position requires the incumbent to have a sufficient knowledge of English to have professional verbal and written exchanges in this language since the performance of the duties related to this position requires frequent and regular communication with colleagues and partners located worldwide and whose common language is English.*
-*Headhunters and recruitment agencies may not submit resumes/CVs through this Web site or directly to managers. Unity does not accept unsolicited headhunter and agency resumes. Unity will not pay fees to any third-party agency or company that does not have a signed agreement with Unity.*
-*Your privacy is important to us. Please take a moment to review our*
-*Prospect*
-*and*
-*Applicant*
-*Privacy Policies. Should you have any concerns about your privacy, please contact us at DPO@unity.com.*</description>
+        <description>None</description>
         <pubDate>2026-12-30</pubDate>
     </item>
     
@@ -877,239 +642,9 @@ Google is proud to be an equal opportunity workplace and is an affirmative actio
     </item>
     
     <item>
-        <title>Senior Data Scientist, Medical Imaging - Heartflow</title>
-        <link>https://www.linkedin.com/jobs/view/4468777775</link>
-        <description>Heartflow is a medical technology company advancing the diagnosis and management of coronary artery disease, the #1 cause of death worldwide, using cutting-edge technology. The flagship product—an AI-driven, non-invasive cardiac test supported by the ACC/AHA Chest Pain Guidelines called the Heartflow FFRCT Analysis—provides a color-coded, 3D model of a patient’s coronary arteries indicating the impact blockages have on blood flow to the heart. Heartflow is the first AI-driven non-invasive integrated heart care solution across the CCTA pathway that helps clinicians identify stenoses in the coronary arteries (RoadMap™Analysis), assess coronary blood flow (FFRCT Analysis), and characterize and quantify coronary atherosclerosis (Plaque Analysis). Our pipeline of products is growing and so is our team; join us in helping to revolutionize precision heartcare.
-  
-  
-Heartflow is a publicly traded company (HTFL) that has received international recognition for exceptional strides in healthcare innovation, is supported by medical societies around the world, cleared for use in the US, UK, Europe, Japan and Canada, and has been used for more than 750,000 patients worldwide.
-  
-  
-We are looking for a Senior Data Scientist with a strong foundation in both statistical data analysis and deep learning to drive our data-centric AI initiatives. In this role, you will be at the forefront of understanding how diverse real-world imaging conditions and technical variables affect image appearance and, in turn, the accuracy and reproducibility of deep learning algorithms.
-  
-  
-You will own the analytical pipeline to quantify these effects and explore data-driven methods to address them. You will work cross-functionally to translate these insights into downstream algorithm development and product decision-making, including development of annotation protocols to curate high quality annotations for training and validation. If you are drawn to deriving insight from large and messy real-world imaging data, and to communicating and crystalizing solutions from these insights, this is the role for you.
-  
-  
-**Key Responsibilities**
-
-* Tooling &amp; Pipelines: Build robust, reproducible analytical pipelines and visualizations over population-scale data, to characterise dataset distributions and model vulnerabilities across diverse patient populations.
-* Correction &amp; Harmonization: Explore, develop, and validate methods for harmonizing complex data-related factors and image variations.
-* Data-Centric Deep Learning: Translate findings about data variance and model behaviour into actionable data curation requirements, training-time robustness strategies, and architectural recommendations for downstream algorithm development.
-* Data Curation and Annotation: Develop annotation protocols for algorithm training and validation for internal product development and FDA submissions.
-* Cross-Functional Collaboration and Communication: Partner with Research Scientists, Machine Learning Engineers, Systems Engineers, Process Engineers, Product and Regulatory teams. Derive and present clear analyses from messy data to drive decision-making, and provide artifacts other functions consume.
-
-**Required Qualifications**
-
-* Education: Masters or PhD Degree in Data Science, Computer Science, Medical Image Analysis, Statistics, Biomedical Engineering, or a related quantitative field.
-* Experience: 5+ years (or 3+ with a PhD) of industry experience in Data Science, Machine Learning, or Image Analysis.
-* Measurement Science: Working command of reproducibility and agreement statistics — variance components, Gage R&amp;R, intraclass correlation, repeatability and reproducibility coefficients, Bland-Altman — and the judgement to separate correctable bias from irreducible variance.
-* Medical Imaging Expertise: Deep understanding of medical image data structures and the physical/clinical realities of imaging. Familiarity with image processing tools and building algorithms for medical imaging data.
-* Data Analysis &amp; Statistics: Expert proficiency in Python and statistical data analysis ecosystems (e.g., pandas, scipy, statsmodels, seaborn/matplotlib). Proven ability with large, complex, and messy datasets.
-* Deep Learning Experience: Hands-on experience developing or fine-tuning deep learning algorithms (preferably using PyTorch) for computer vision tasks (segmentation, classification, detection) applied to medical images.
-* AI-Augmented Workflow: Demonstrated proficiency using modern agentic tools and LLMs (e.g., GitHub Copilot, Gemini, Claude) as a daily force multiplier to accelerate software development, rapidly prototype data solutions, and build reproducible pipelines.
-* Communication: Exceptional ability to distill complex, multi-dimensional data analyses into clear, strategic insights for cross-functional stakeholders.
-
-**Preferred Qualifications**
-
-* Published research specifically related to domain generalization, image harmonization, or out-of-distribution (OOD) detection in medical imaging.
-* Experience working with large multi-vendor CT imaging datasets, with an understanding of acquisition and reconstruction protocols.
-* Proven track-record in diagnosing data- and annotation-related algorithm performance gaps, and designing data-driven solutions.
-* Experience with large-scale data querying and cloud storage (e.g., AWS, SQL).
-* Experience developing SaMD products and contributing to regulatory filings.
-* Experience with biostats to support FDA submissions.
-
-**A reasonable estimate of the base salary compensation range is*
-*$170,000 to*
-
-*$240,000, bonus, and equity.**
-Heartflow is an Equal Opportunity Employer. We are committed to a work environment that supports, inspires, and respects all individuals and do not discriminate against any employee or applicant because of race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, genetic information, gender, sexual orientation, gender identity or expression, veteran status, or any other status protected under federal, state, or local law. This policy applies to every aspect of employment at Heartflow, including recruitment, hiring, training, relocation, promotion, and termination.
-  
-  
-Positions posted for Heartflow are not intended for or open to third party recruiters / agencies. Submission of any unsolicited resumes for these positions will be considered to be free referrals.
-  
-  
-Heartflow has become aware of a fraud where unknown entities are posing as Heartflow recruiters in an attempt to obtain personal information from individuals as part of our application or job offer process. Before providing any personal information to outside parties, please verify the following: A) all legitimate Heartflow recruiter email addresses end with “@heartflow.com” and B) the position described is found on our careers site at www.heartflow.com/about/careers/.</description>
-        <pubDate>2026-12-30</pubDate>
-    </item>
-    
-    <item>
-        <title>Data Scientist - Prologis</title>
-        <link>https://www.linkedin.com/jobs/view/4500226084</link>
-        <description>None</description>
-        <pubDate>2026-12-30</pubDate>
-    </item>
-    
-    <item>
         <title>Lead Principal Applied Scientist - Robotics - Oracle</title>
         <link>https://www.linkedin.com/jobs/view/4496807082</link>
-        <description>**Job Description**
-Partners with science, engineering, and product experts and leaders to identify strategic business and product needs, and drives and plans the identification of solutions to address product and/or business problems. Leads the design and execution of research programs; surveying state of the art, preparing high-quality datasets, running POCs/experiments, and designing, training, and optimizing ML/AI models and solution architectures. Guides technical teams to deliver and deploy solutions into production, and ensures delivered solutions successfully solve product and/or business problems. Participates in the research community by publishing and presenting research findings and serving as a keynote speaker.
-  
-  
-**Responsibilities**
-**Key Responsibilities**
-**Solution Identification:**
-–Partners with science, engineering, and product experts and leaders to establish processes for teams to identify and address strategic business and product needs related to the use of machine learning (ML) and/or artificial intelligence (AI).
-  
-  
-–Evaluates the literature and market to understand the difficulty and scope of problems. Leverages understanding and expertise to break down problems for others.
-  
-  
-–Sets science quality standards for the Line of Business (LOB), and leads the end-to-end execution of science strategy to address product and/or business problems.
-  
-  
-–Drives and plans the identification and prioritization of solutions based on the scientific process (e.g., including modeling approaches, evaluation techniques, data collections).
-  
-  
-–Identifies opportunities to apply delivered solutions across product and/or business problems.
-  
-  
-**Solution Development – Applied Research:**
-–Ensures research proofs-of-concept (POCs) or research experiments are designed to validate proposed solutions, gather robust supporting evidence, and assess the risks and rewards of solutions. Gains buy-in for applied research.
-  
-  
-–Leverages subject matter expertise to establish criteria used to select and prepare datasets for use in applied research. Provides expert review of datasets to ensure high quality data is being leveraged and addresses gaps in the data.
-  
-  
-–Leads the design and execution of research programs on new theories, tools, and methodologies to transfer and apply state-of-the-art technologies into products and services or make advancements in the field.
-  
-  
-**Solution Development:**
-–Guides the design, development, and optimization of ML and AI technologies, such as model training/fine-tuning and computation optimizations.
-  
-  
-–Leverages subject matter expertise to refine the architecture of ML and AI solutions, such as data, model, training, and evaluation, employing best practices.
-  
-  
-**Solution Development – Articulating Research Insights:**
-–Identifies meaningful insights from highly complex data and metadata sources from analysis and experiments.
-  
-  
-–Interprets and communicates insights and findings throughout Oracle.
-  
-  
-–Leads the creation of patents, white papers, or other technical documentation related to applied research outcomes.
-  
-  
-**Solution Delivery – Coding and Documentation:**
-–Evaluates and offers guidance on high-complexity code written by team and properly maintains and organizes existing codebase.
-  
-  
-–Establishes best practices for version control, code review, and code delivery/deployment and guides less experienced team members.
-  
-  
-–Builds, maintains, and reviews professional documentation for technical processes (experimentation, data collection and analyses, model building).
-  
-  
-–Owns the repository for the team.
-  
-  
-**Solution Delivery:**
-–Guides technical teams to ensure the successful and timely delivery of solutions and integration of services.
-  
-  
-–Ensures successful collaboration with software engineers and/or machine learning engineers to deploy solutions into production environments.
-  
-  
-–Leads the peer review of solutions prior to delivery.
-  
-  
-–Coordinates the delivery of solutions with applied science team members.
-  
-  
-–Ensures delivered solutions successfully solve product and/or business problems.
-  
-  
-–Guides the definition of operational and user feedback metrics and analyzes metrics to inform the technical strategy of the LOB.
-  
-  
-–Facilitates partnerships with operational teams to evaluate and monitor solutions in production.
-  
-  
-**Building Research Capability – Research Excellence:**
-–Demonstrates expertise and thought leadership within Oracle in at least one business-critical applied research technology area.
-  
-  
-–Leverages subject matter expertise to apply and guide others to apply domain knowledge and industry best practices to applied research.
-  
-  
-**Building Research Capability – Research Community Presence:**
-–Leads the publication, presentation, and review of research findings and papers in top-tier conferences, research and industry outlets, etc.
-  
-  
-–Serves as a keynote speaker in conferences or panels.
-  
-  
-–Participates in the scientific community by providing peer review and feedback.
-  
-  
-–Establishes collaboration with external research labs in industry, where plausible, or academia.
-  
-  
-**Core Responsibilities**
-**Planning &amp; Execution:**
-–Manages and provides direction on timelines, deliverables, and budgets when applicable for critical high-impact projects or initiatives that impact the line of business, ensuring timely completion and adherence to requirements.
-  
-  
-–Anticipates and plans for shifts in resources or timelines based on changing business priorities, ensuring optimal outcomes.
-  
-  
-**Collaboration &amp; Partnership:**
-–Influences cross-functional leaders and external stakeholders to gain alignment on strategic objectives.
-  
-  
-–Fosters partnerships with key business leaders, stakeholders, and/or customers, identifying opportunities for expanding partnerships and promoting long-term organizational success.
-  
-  
-–Champions transparency and inclusivity by actively seeking, listening to, and incorporating diverse perspectives.
-  
-  
-**Problem Solving:**
-–Leads specialized, advanced problem-solving efforts, serving as an escalation point for complex issues.
-  
-  
-–Guides others to leverage innovative data-driven techniques to address ambiguous or novel issues, identify root causes, and drives the implementation of solutions that prevent future issues.
-  
-  
-**Continuous Learning:**
-–Leverages deep industry knowledge and expertise to serve as a thought leader within the organization.
-  
-  
-–Contributes to the advancement of the field or industry through thought leadership (e.g., conference presentations, white papers, research contributions).
-  
-  
-–Maintains and evolves expertise in relevant areas by proactively monitoring emerging trends, technologies, and industry standards, ensuring the organization remains current with best practices.
-  
-  
-–Champions continuous learning and knowledge sharing, promoting professional development across teams.
-  
-  
-–Applies new knowledge to drive advancement and mentors others to do the same.
-  
-  
-**Continuous Improvement:**
-–Develops innovative solutions and drives the implementation of ideas that increase the efficiency and effectiveness of processes, protocols, and workflows across the organization.
-  
-  
-–Evaluates effectiveness of updated approaches and methods for continued improvement to enhance efficiencies and ensure changes align with organizational goals.
-  
-  
-–Designs and develops metrics to measure success of improvement initiatives.
-  
-  
-**Performance and Development:**
-–Serves as a subject matter expert regarding talent needs and organizational talent strategy.
-  
-  
-–Imparts leadership and expert knowledge throughout the talent development pipeline including candidate interviews, candidate assessment, and hiring decisions, ensuring alignment with organizational talent strategy.
-  
-  
-**Qualifications**
-Disclaimer:
-  
-  
-**Certain U.S. based or U.S. cust</description>
+        <description>None</description>
         <pubDate>2026-12-29</pubDate>
     </item>
     
@@ -1477,76 +1012,6 @@ Walmart and its subsidiaries are committed to maintaining a drug-free workplace 
     </item>
     
     <item>
-        <title>Principal Data Scientist - Safety - Roblox</title>
-        <link>https://www.linkedin.com/jobs/view/4474667711</link>
-        <description>None</description>
-        <pubDate>2026-12-29</pubDate>
-    </item>
-    
-    <item>
-        <title>Sr. Data Scientist, Outcomes Research - Tempus AI</title>
-        <link>https://www.linkedin.com/jobs/view/4483271595</link>
-        <description>None</description>
-        <pubDate>2026-12-29</pubDate>
-    </item>
-    
-    <item>
-        <title>Data Scientist (Technical Leadership) - Meta</title>
-        <link>https://www.linkedin.com/jobs/view/4434848978</link>
-        <description>Meta's products are designed to bring people closer together and make it easier for them to share information, ideas, and experiences. We are hiring experienced Data Scientist across a variety of our product areas including Facebook, Instagram, Monetization, Integrity, Gen AI, Messenger, Reality Labs, Whatsapp, and others!As a Data Scientist, you will collaborate on a wide array of product and technical problems with a wide range of cross-functional partners across Product, Engineering, Research, Data Engineering, Finance and others. You will use data and analysis to identify and solve product development’s biggest challenges. You will influence product strategy and investment decisions with data, be focused on impact, and collaborate with other teams. By joining Meta, you will become part of a analytics community dedicated to skill development and career growth in analytics and beyond.Product leadership: You will use data to shape development, quantify new opportunities, identify upcoming challenges, and ensure the products we build bring value to people, businesses, and Meta. You will help your partner teams prioritize what to build, set goals, and understand their product’s ecosystem.Analytics: You will guide teams using data and insights. You will focus on developing hypotheses and employ a varied toolkit of rigorous analytical approaches, different methodologies, frameworks, and technical approaches to test them.Communication and influence: You won’t simply present data, but tell data-driven stories. You will convince and influence your partners using clear insights and recommendations. You will build credibility through structure and clarity, and be a trusted strategic partner.
-  
-  
-Data Scientist (Technical Leadership) Responsibilities:
-  
-  
-
-* Work with large and complex data sets to solve a wide array of challenging problems using different analytical and statistical approaches
-* Apply technical expertise with quantitative analysis, experimentation, data mining, and the presentation of data to develop strategies for our products that serve billions of people and hundreds of millions of businesses
-* Identify and measure success of product efforts through goal setting, forecasting, and monitoring of key product metrics to understand trends
-* Understand and identify opportunities to more responsibly leverage cutting edge technology
-* Define, understand, and test opportunities and levers to improve the product, and drive roadmaps through your insights and recommendations
-* Partner with Product, Engineering, and cross-functional teams to inform, influence, support, and execute product strategy and investment decisions
-* Navigate ambiguity and complexity by forming clear hypotheses, making data-driven decisions, and proactively identifying areas for deeper investigation
-
-Minimum Qualifications:
-  
-  
-
-* Bachelor's degree in Computer Science, Computer Engineering, relevant technical field, or equivalent practical experience
-* 8+ years of experience in data science or analytics, leading analytics work in an IC capacity, working collaboratively with Engineering and cross-functional partners, and guiding data-influenced product planning, prioritization and strategy development
-* Experience working effectively with multiple stakeholders and cross-functional teams, including Engineering, PM/TPM, Analytics and Finance
-* Experience framing and communication skills
-
-Preferred Qualifications:
-  
-  
-
-* Demonstrated ability to integrate AI tools to optimize/redesign workflows and drive measurable impact (e.g., efficiency gains, quality improvements)
-* Masters or Ph.D. Degree in a quantitative field
-* Demonstrated ongoing AI skill development (e.g., prompt/context engineering, agent orchestration) and staying current with emerging AI technologies
-* Experience with predictive modeling, machine learning, and experimentation/causal inference methods
-* Experience adhering to and implementing responsible, ethical AI practices (e.g., risk assessment, bias mitigation, quality and accuracy reviews)
-
-About Meta:
-  
-  
-Meta builds technologies that help people connect, find communities, and grow businesses. When Facebook launched in 2004, it changed the way people connect. Apps like Messenger, Instagram and WhatsApp further empowered billions around the world. Now, Meta is moving beyond 2D screens toward immersive experiences like augmented and virtual reality to help build the next evolution in social technology. People who choose to build their careers by building with us at Meta help shape a future that will take us beyond what digital connection makes possible today—beyond the constraints of screens, the limits of distance, and even the rules of physics.
-  
-  
-Meta is proud to be an Equal Employment Opportunity and Affirmative Action employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Meta participates in the E-Verify program in certain locations, as required by law. Please note that Meta may leverage artificial intelligence and machine learning technologies in connection with applications for employment.
-  
-  
-Meta is committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance or accommodations due to a disability, please let us know at accommodations-ext@meta.com.
-  
-  
-$210,000/year to $281,000/year + bonus + equity + benefits
-  
-  
-Individual compensation is determined by skills, qualifications, experience, and location. Compensation details listed in this posting reflect the base hourly rate, monthly rate, or annual salary only, and do not include bonus, equity or sales incentives, if applicable. In addition to base compensation, Meta offers benefits. Learn more about benefits at Meta.</description>
-        <pubDate>2026-12-29</pubDate>
-    </item>
-    
-    <item>
         <title>Principal Data Scientist (AI-ML Data Science - ADEM) - Palo Alto Networks</title>
         <link>https://www.linkedin.com/jobs/view/4496428538</link>
         <description>**Our Mission**
@@ -1622,281 +1087,6 @@ Is role eligible for Immigration Sponsorship?: Yes</description>
         <link>https://www.linkedin.com/jobs/view/4505811527</link>
         <description>None</description>
         <pubDate>2026-12-28</pubDate>
-    </item>
-    
-    <item>
-        <title>Staff Data Scientist– Pricing Science - CSC Generation</title>
-        <link>https://www.linkedin.com/jobs/view/4370032685</link>
-        <description>CSC Generation is the AI-native holding company re-engineering omnichannel retail. We acquire iconic brands and transform them with Genesis, our operating platform combining a Data Fabric, Automation Engine, proprietary tools, and shared services to modernize operations, elevate customer experience, and expand margins. With $1B+ in revenue across 13 brands, our portfolio includes Sur La Table, Backcountry, One Kings Lane, and others that serve as real-world innovation labs.
-  
-  
-**Reports to**
-: Director of Finance and Business Intelligence
-  
-  
-**Location:**
-Remote — US or Canada
-  
-  
-**About The Role**
-As our
-**Staff Data Scientist**
-, you will design and ship
-**production pricing systems**
-such as demand forecasting, price elasticity modeling, dynamic pricing and the experimentation infrastructure needed to measure whether they actually work.
-  
-  
-This is a hard, high-stakes problem: your models will directly influence margin and revenue decisions across a portfolio of brands operating at scale. You will own the full arc from framing ambiguous business problems as well-defined ML tasks through to monitoring models that hold up in production.
-  
-  
-At six months, success looks like at least one pricing model shipped to production with measurable business impact and an experimentation framework in place that your stakeholders trust. If you have spent time building pricing systems from the ground up, not just consuming them, and you care deeply about rigorous causal inference and honest model evaluation, this role was written for you.
-  
-  
-**What You'll Do**
-
-* Design and build production ML systems for pricing, demand forecasting, and related revenue problems
-* Frame ambiguous business problems as well-defined ML tasks with clear success criteria and measurable outcomes
-* Set the standard for model evaluation, validation, and monitoring — including knowing when CV metrics are misleading and when holdout testing is the only honest answer
-* Build robust predictive models across classification, regression, time series, and causal inference
-* Identify and prevent data leakage, overfitting, and other failure modes before they reach production
-* Design and analyze experiments to measure causal impact of pricing decisions
-* Debug models that fail in production — understand why they fail, not just that they do
-* Translate model limitations, uncertainty, and risk clearly to both technical and non-technical stakeholders
-* Partner with product, engineering, and business teams to ensure ML solutions solve real problems
-
-**Required Qualifications**
-
-* 7+ years of applied ML / data science experience with a track record of production systems that delivered measurable business impact.
-* Deep experience in pricing, demand forecasting, or revenue optimization — you have built these models end-to-end, not just consumed them.
-* Expert-level Python and SQL.
-* Deep understanding of ML fundamentals beyond API-level usage, including model evaluation, validation, and failure mode diagnosis.
-* Strong grounding in causal inference and experimental design, including the ability to distinguish correlation from causal result.
-* Ability to work with messy, real-world data and make pragmatic tradeoffs under ambiguity.
-* Familiarity with cloud ML platforms (GCP/Vertex AI or AWS/SageMaker).
-* MS or PhD in Statistics, Computer Science, Operations Research, or a related quantitative field.
-
-**Preferred Qualifications**
-
-* Experience in e-commerce, retail, marketplace, or pricing-intensive industries such as airlines, ride-sharing, or fintech.
-
-**Why Join**
-The people who do best here are builders. They take ownership, move fast, and want to see the direct impact of their work.
-  
-  
-
-* Portfolio-Level Impact: Your models will influence pricing and margin decisions across a $1B+ portfolio of brands — the output of your work is visible at the executive level from day one.
-* AI-First Skill Building: Get hands-on with production ML infrastructure, causal inference at scale, and the Genesis platform — building a modern, applied ML skill set on real retail data problems.
-* Ownership: You will own the full problem from framing through production, with the autonomy to make technical decisions and the stakeholder access to see them through.
-* Competitive Benefits (CAN): Comprehensive benefits including paid time off, RRSP match, group benefits, and employee discounts across portfolio brands.
-* Competitive Benefits (US): Comprehensive benefits including paid time off, 401(k) match, medical, dental, vision, supplemental coverage, and employee discounts across portfolio brands.
-
-**Interview Process**
-
-* Recruiter Screen: 30-minute call to cover your background, the role, and logistics.
-* Hiring Manager Interview: Conversation with the Director of Finance and Business Intelligence focused on your pricing science experience, approach to ambiguous ML problems, and how you've driven production impact.
-* Technical / Case Discussion: Deep dive into a pricing or demand forecasting problem — expect questions on model evaluation, causal inference, and production failure modes. Cross-functional stakeholders may join.
-* Executive Interview: Final conversation with senior leadership.
-* Reference Checks: Conducted in parallel with the final stages where possible.
-* Offer: We move quickly for the right candidate.
-
-Interview process is subject to change. Any updates will be shared promptly and clearly.
-  
-  
-**Please Note**
-
-* Part of our interview process is a mandatory in-person interview with someone on our team prior to an offer. Candidates that are unwilling or unable to meet for an in-person interview will be removed from consideration immediately.
-* Due to a high volume of fraudulent applications, you must share a valid LinkedIn profile URL in the application questions below to be considered. If you do not have a LinkedIn profile, you must provide a credible reason in that field and supply alternative evidence of your professional background to verify your identity.
-
-CSC Generation is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other characteristic protected by law.
-  
-  
-The CSC Generation family of brands is committed to providing reasonable accommodations for qualified individuals with disabilities in our job application procedures. If you need assistance or accommodation due to a disability, please contact [email protected] .
-  
-  
-For US-based candidates, this posting is intended for candidates that reside in the following states:
-  
-  
-AZ, DE, FL, GA, IN, LA, MI, MS, MO, NV, NC, OK, PA, TN, TX, UT, WV, WI, and WY.
-  
-  
-CSC Generation will conduct an exhaustive background check including verifying dates of employment directly with your former employer.
-  
-  
-We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.</description>
-        <pubDate>2026-12-27</pubDate>
-    </item>
-    
-    <item>
-        <title>Principal Data Scientist, User Ecosystem - Reddit, Inc.</title>
-        <link>https://www.linkedin.com/jobs/view/4482136144</link>
-        <description>Reddit is a community of communities. It's built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet's largest sources of information. For more information, visit www.redditinc.com.
-  
-  
-Reddit is a complex consumer ecosystem where users, content, communities, and conversations interact over time. We are looking for a very senior data science thought leader to shape how Reddit understands and improves that ecosystem for the user / consumer flywheel.
-  
-  
-This role will define the measurement, modeling, and experimentation strategy for major Consumer questions: how users discover value, form habits, and deepen engagement; how we understand and serve user intent; how content and communities evolve; and how our systems create durable value for users, contributors, communities, and Reddit.
-  
-  
-The ideal candidate will bring deep expertise in one or more areas of consumer science, such as:
-  
-  
-
-* Recommender systems and information retrieval
-* User modeling, personalization, lifecycle, LTV, or optimization
-* Content, community, or ecosystem modeling
-* Knowledge graphs and representations of users, content, and communities
-* Causal inference, experimentation, and long-term consumer measurement
-
-You will partner with leaders across Product, Engineering, Research, and Community to turn ambiguous consumer problems into clear scientific questions, durable analytical systems, and decisions that improve Reddit at scale.
-  
-  
-**What you'll do**
-
-* Set the scientific direction for high-impact Consumer problems spanning discovery, relevance, personalization, user growth, retention, content, and communities.
-* Build a durable understanding of users, their intent, their needs, and the behaviors that lead to lasting value
-* Develop models and frameworks that represent users, content, communities, and their relationships over time for use in systems that operate at scale
-* Determine how to measure consumer and ecosystem health when objectives compete and short-term engagement may differ from long-term value.
-* Set learning agendas and steer experimentation strategy to distinguish durable improvement from temporary metric movement.
-* Build state-of-the-art measurement systems to evaluate heterogeneous effects across user personas, acquisition cohorts, platforms, content types, and community stages, and guide their actionability in production environments
-* Ensure coherence around ecosystem interactions including feedback loops, selection effects, interference, distribution shift, content supply, and other ecosystem risks.
-* Translate complex technical findings into clear product and business decisions.
-* Develop exceptional scientists through mentoring and influence data science org health and direction
-
-**Requirements**
-
-* Deep expertise in at least one relevant area, with the breadth and curiosity to work across adjacent domains.
-* A deep understanding of how to model and optimize systems involving users, content, communities, and feedback loops.
-* Ability to frame and lead the most ambiguous questions, identify the most important uncertainties, and develop a rigorous path from evidence to action.
-* Exceptional technical judgment across model design, objective selection, validation, experimentation, and production tradeoffs.
-* Advanced knowledge of modern machine-learning methods for behavioral and content data, including representation learning and sequential or contextual models. Experience with deep-learning frameworks such as PyTorch or JAX.
-* Experience working across Product, Engineering, Research, and other partner teams.
-* Excellent written and verbal communication, with the ability to influence senior stakeholders and explain technical ideas clearly.
-* Significant experience applying data science, machine learning, statistics, experimentation, or causal inference to complex consumer products.
-
-**Benefits**
-
-* Comprehensive Healthcare Benefits and Income Replacement Programs
-* 401k with Employer Match
-* Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support
-* Family Planning Support
-* Gender-Affirming Care
-* Mental Health &amp; Coaching Benefits
-* Flexible Vacation &amp; Paid Volunteer Time Off
-* Generous Paid Parental Leave
-
-**Pay Transparency:**
-This job posting may span more than one career level.
-  
-  
-In addition to base salary, this job is eligible to receive equity in the form of restricted stock units, and depending on the position offered, it may also be eligible to receive a commission. Additionally, Reddit offers a wide range of benefits to U.S.-based employees, including medical, dental, and vision insurance, 401(k) program with employer match, generous time off for vacation, and parental leave. To learn more, please visit https://www.redditinc.com/careers/.
-  
-  
-To provide greater transparency to candidates, we share base salary ranges for all US-based job postings regardless of state. We set standard base pay ranges for all roles based on function, level, and country location, benchmarked against similar stage growth companies. Final offer amounts are determined by multiple factors including, skills, depth of work experience and relevant licenses/credentials, and may vary from the amounts listed below.
-  
-  
-The base salary range for this position is:
-  
-  
-$313,000—$365,100 USD
-  
-  
-In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.
-  
-  
-During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our Candidate Privacy Policy for Potential Employees and Contractors.
-  
-  
-*Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.*</description>
-        <pubDate>2026-12-26</pubDate>
-    </item>
-    
-    <item>
-        <title>Distinguished, Data Scientist - Walmart Global Tech</title>
-        <link>https://www.linkedin.com/jobs/view/4470243722</link>
-        <description>Position Summary...
-  
-  
-What you'll do...Walmart Ads is investing heavily in creative intelligence — the AI systems that generate, evaluate, understand, and continuously improve the ad creative advertisers use to reach customers, spanning static image and copy formats as well as video ads.
-  
-  
-As a Distinguished Data Scientist, you will set technical direction for this space: building / leveraging generative models that produce high-quality ad assets at scale, the automated evaluation systems that judge and improve them, and the structured understanding of creative content that powers downstream targeting, measurement, and personalization.
-  
-  
-About Team:
-  
-  
-At Walmart Global Tech, the Walmart Ads Data Science team drives innovation in digital advertising by powering a fast-growing, multi-billion-dollar ads business across Sponsored Products, Display, and agentic buying experiences. The team builds the intelligence behind recommendations, bidding, and generative ad creative that help advertisers reach the right customers and grow their business on Walmart. Leveraging real-time signals, generative AI, and deep integration across Walmart’s advertiser and customer platforms, the team turns advertiser intent into measurable performance at scale.
-  
-  
-What you'll do:
-  
-  
-
-* Set the technical vision and roadmap for generative ad creative systems — producing images, copy, video and other ad assets that are high-quality, on-brand, compliant and performant at Walmart's advertiser scale.
-* Design and own automated systems that evaluate generated creative quality — using models to judge model output — including calibration against human/advertiser preference and defenses against common failure modes (distortion, hallucination, policy violations).
-* Build structured representations of creative content (attributes, categories, quality signals) that other teams can consume as reusable signals for targeting, recommendations, and performance measurement.
-* Drive advances in automated content composition and adaptation — combining computer vision and generative techniques to produce creative assets across many formats and placements without manual production effort.
-* Architect shared infrastructure — evaluation harnesses, generation pipelines, quality signals — so creative-AI capabilities compound across use cases instead of being rebuilt per project.
-* Partner closely with Product and Engineering leadership to translate ambiguous, evolving creative-product goals into a concrete, sequenced technical roadmap.
-
-What you'll bring:
-  
-  
-
-* 10+ years of applied ML/DS experience, with deep, hands-on expertise in generative AI (image generation, text generation, video generation or multi-modal generation) and computer vision
-* Proven experience designing automated model-evaluation systems (e.g., model-as-judge approaches) for generative output — including calibration, drift detection, and reliability at production scale.
-* Strong computer vision background — image understanding, composition, matching/cropping, or artifact/distortion detection.
-* A track record of taking generative ML systems from prototype to production at scale, with safety, moderation, and policy constraints designed in from the start.
-* Demonstrated technical leadership at Distinguished scope — setting direction across multiple workstreams, influencing without direct authority, and operating effectively amid ambiguous and evolving requirements.
-* Excellent communication skills; able to translate deep technical tradeoffs for senior product and business audiences.
-
-At Walmart, we offer competitive pay as well as performance-based bonus awards and other great benefits for a happier mind, body, and wallet. Health benefits include medical, vision and dental coverage. Financial benefits include 401(k), stock purchase and company-paid life insurance. Paid time off benefits include PTO (including sick leave), parental leave, family care leave, bereavement, jury duty, and voting. Other benefits include short-term and long-term disability, company discounts, Military Leave Pay, adoption and surrogacy expense reimbursement, and more. You will also receive PTO and/or PPTO that can be used for vacation, sick leave, holidays, or other purposes. The amount you receive depends on your job classification and length of employment. It will meet or exceed the requirements of paid sick leave laws, where applicable. For information about PTO, see https://one.walmart.com/notices. Live Better U is a Walmart-paid education benefit program for full-time and part-time associates in Walmart and Sam's Club facilities. Programs range from high school completion to bachelor's degrees, including English Language Learning and short-form certificates. Tuition, books, and fees are completely paid for by Walmart.
-  
-  
-Eligibility requirements apply to some benefits and may depend on your job classification and length of employment. Benefits are subject to change and may be subject to a specific plan or program terms.
-  
-  
-**For Information About Benefits And Eligibility, See One.Walmart.**
-The annual salary range for this position is $169,000.00 - $338,000.00 Additional compensation includes annual or quarterly performance bonuses. Additional compensation for certain positions may also include :
-  
-  
-
-* Stock
-
-ㅤ
-  
-  
-ㅤ
-  
-  
-ㅤ
-  
-  
-ㅤ
-  
-  
-‎
-  
-  
-**Minimum Qualifications...**
-**Outlined below are the required minimum qualifications for this position. If none are listed, there are no minimum qualifications.**
-Option 1: Bachelor’s degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 6 years' experience in an analytics related field. Option 2: Master’s degree in Statistics, Economics, Analytics, Mathematics, Computer Science, Information Technology or related field and 4 years' experience in an analytics related field. Option 3: 8 years' experience in an analytics or related field.
-  
-  
-**Preferred Qualifications...**
-**Outlined below are the optional preferred qualifications for this position. If none are listed, there are no preferred qualifications.**
-Data science, machine learning, optimization models, PhD in Machine Learning, Computer Science, Information Technology, Operations Research, Statistics, Applied Mathematics, Econometrics, Publications or active peer reviewer in related journals or conference, Successful completion of one or more assessments in Python, Spark, Scala, or R, Using open source frameworks (for example, scikit learn, tensorflow, torch), We value candidates with a background in creating inclusive digital experiences, demonstrating knowledge in implementing Web Content Accessibility Guidelines (WCAG) 2.2 AA standards, assistive technologies, and integrating digital accessibility seamlessly. The ideal candidate would have knowledge of accessibility best practices and join us as we continue to create accessible products and services following Walmart’s accessibility standards and guidelines for supporting an inclusive culture.
-  
-  
-Primary Location...
-  
-  
-1275 Crossman Ave, Sunnyvale, CA 94089-1103, United States of America
-  
-  
-Walmart and its subsidiaries are committed to maintaining a drug-free workplace and has a no tolerance policy regarding the use of illegal drugs and alcohol on the job. This policy applies to all employees and aims to create a safe and productive work environment.</description>
-        <pubDate>2026-12-26</pubDate>
     </item>
     
 </channel>
